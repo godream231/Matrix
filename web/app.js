@@ -10,6 +10,12 @@ const progress = document.querySelector("#progress");
 const resumeButton = document.querySelector("#resume");
 const stopButton = document.querySelector("#stop");
 const playbackMessage = document.querySelector("#playback-message");
+const reader = document.querySelector("#reader");
+const readerTitle = document.querySelector("#reader-title");
+const readerContent = document.querySelector("#reader-content");
+const readerClose = document.querySelector("#reader-close");
+const readerStop = document.querySelector("#reader-stop");
+const readerResume = document.querySelector("#reader-resume");
 const pluralRules = new Intl.PluralRules("ru");
 const recordings = new Map();
 const archives = new Map();
@@ -122,7 +128,7 @@ function recordingNote(recording) {
   return labels.join(" · ") || "Пустая запись";
 }
 
-function renderNavigation(recording, item) {
+function renderNavigation(recording, item, entries = []) {
   const home = link("Библиотека", "#library", "nav-link");
   home.prepend(icon("library"));
   if (!recording) home.setAttribute("aria-current", "page");
@@ -134,8 +140,21 @@ function renderNavigation(recording, item) {
     group.append(label);
     for (const entry of course.recordings) {
       const anchor = link(entry.name, routeFor(entry), "nav-link nav-recording");
-      if (entry === recording) anchor.setAttribute("aria-current", item ? "location" : "page");
       group.append(anchor);
+      if (entry !== recording) continue;
+
+      anchor.setAttribute("aria-current", item ? "location" : "page");
+      if (!entries.length) continue;
+      const list = el("ul", "nav-dialogs");
+      for (const dialog of entries) {
+        const row = el("li");
+        const title = dialog.statementShortID ? `${dialog.title} · ${dialog.description}` : dialog.title;
+        const dialogLink = link(title, routeFor(entry, dialog), "nav-link nav-dialog");
+        if (dialog === item) dialogLink.setAttribute("aria-current", "page");
+        row.append(dialogLink);
+        list.append(row);
+      }
+      group.append(list);
     }
     navigation.append(group);
   }
@@ -215,7 +234,14 @@ function duration(seconds) {
 function renderDetail(recording, item) {
   const parts = item.matrixParts ?? [];
   const panel = el("section", "panel");
-  panel.append(el("h2", "section-title", "Фрагменты"));
+  const fragmentHeading = el("div", "section-heading fragment-heading");
+  const readerButton = el("button", "reader-button", "Весь текст");
+  readerButton.type = "button";
+  readerButton.hidden = true;
+  readerButton.setAttribute("aria-haspopup", "dialog");
+  readerButton.addEventListener("click", openReader);
+  fragmentHeading.append(el("h2", "section-title", "Фрагменты"), readerButton);
+  panel.append(fragmentHeading);
   const list = el("div", "fragments");
   for (const [index, part] of parts.entries()) {
     const button = el("button", "fragment");
@@ -238,10 +264,9 @@ function renderDetail(recording, item) {
   if (parts.length) panel.append(list);
   else panel.append(el("p", "notice", "Для этого текста пока нет аудиофрагментов."));
 
-  const transcript = el("section", "panel");
+  const transcript = el("section", "panel transcript-panel");
   transcript.hidden = true;
   const heading = el("div", "section-heading transcript-heading");
-  const transcriptTitle = el("h2", "", "Текст");
   const modes = el("div", "language-tabs");
   modes.setAttribute("role", "group");
   modes.setAttribute("aria-label", "Язык текста");
@@ -253,10 +278,10 @@ function renderDetail(recording, item) {
     modes.append(button);
   }
   const rows = el("ol", "transcript-rows");
-  heading.append(transcriptTitle, modes);
+  heading.append(el("h2", "transcript-title", "Текст"), modes);
   transcript.append(heading, rows);
   main.replaceChildren(titleBlock(item.title, item.description), panel, transcript);
-  view = { recording, item, list, transcript, transcriptTitle, modes, rows, language: "both" };
+  view = { item, list, transcript, readerButton, modes, rows, language: "both" };
   const part = selected?.recording === recording && selected.item === item ? selected.part : null;
   if (part || !parts.some((entry) => entry.audioFile)) renderTranscript(part);
   updatePlayer();
@@ -267,23 +292,29 @@ function renderTranscript(part) {
     ? view.item.sentences.filter((sentence) => sentence.matrixPartID === part.matrixPartID)
     : view.item.sentences;
   const nodes = [];
-  let speaker = "";
+  let speaker;
   for (const sentence of rows) {
     const line = el("li", "sentence");
-    if (sentence.personName && sentence.personName !== speaker) {
-      line.append(el("div", "speaker", sentence.personName));
-    }
-    speaker = sentence.personName;
     const german = el("p", "original", sentence.sentence);
     german.lang = "de";
     const russian = el("p", "translation", sentence.translationRu);
     russian.lang = "ru";
+    const currentSpeaker = sentence.personName || sentence.person;
+    if (currentSpeaker !== speaker) {
+      if (speaker !== undefined) line.classList.add("turn-start");
+      if (sentence.personName) {
+        for (const paragraph of [german, russian]) {
+          paragraph.prepend(el("span", "speaker", sentence.personName), " ");
+        }
+      }
+    }
+    speaker = currentSpeaker;
     line.append(german, russian);
     nodes.push(line);
   }
   view.rows.replaceChildren(...nodes);
-  view.transcriptTitle.textContent = "Текст";
   view.transcript.hidden = false;
+  view.readerButton.hidden = rows.length === 0;
   setLanguage(view.language);
 }
 
@@ -295,6 +326,7 @@ function setLanguage(mode) {
   for (const line of view.rows.querySelectorAll("p[lang]")) {
     line.hidden = mode !== "both" && mode !== line.lang;
   }
+  fitReader();
 }
 
 async function renderRoute() {
@@ -303,6 +335,7 @@ async function renderRoute() {
   const params = new URLSearchParams(hash.slice(1));
   const recording = recordings.get(params.get("recording"));
   const itemId = params.get("dialog");
+  if (reader.open) closeReader();
   view = null;
   document.title = "Матрица";
   if (!recording) {
@@ -318,8 +351,8 @@ async function renderRoute() {
     if (version !== currentRoute) return;
     const item = entries.find((entry) => entry.id === itemId);
     document.title = `${item?.title ?? recording.name} · Матрица`;
+    renderNavigation(recording, item, entries);
     if (item) {
-      renderNavigation(recording, item);
       renderDetail(recording, item);
       saveRoute(recording, item);
     } else {
@@ -329,6 +362,42 @@ async function renderRoute() {
   } catch {
     if (version === currentRoute) main.replaceChildren(el("p", "notice", "Запись не загрузилась. Проверьте подключение и обновите страницу."));
   }
+}
+
+function openReader() {
+  const fragment = selected?.item === view.item ? selected.label : "";
+  readerTitle.textContent = [view.item.title, fragment].filter(Boolean).join(" · ");
+  readerContent.append(view.transcript);
+  reader.showModal();
+  fitReader();
+}
+
+function closeReader() {
+  reader.close();
+  view.rows.style.removeProperty("--reader-font-size");
+  main.append(view.transcript);
+  view.readerButton.focus({ preventScroll: true });
+}
+
+function fitReader() {
+  if (!reader.open) return;
+  const { rows } = view;
+  // Measure the bilingual text in the available viewport after layout.
+  const largest = window.matchMedia("(max-width: 680px)").matches ? 17 : 20;
+  let low = 16;
+  let high = largest * 2;
+  let fitted = low;
+  while (low <= high) {
+    const size = Math.floor((low + high) / 2);
+    rows.style.setProperty("--reader-font-size", `${size / 2}px`);
+    if (rows.scrollHeight <= rows.clientHeight && rows.scrollWidth <= rows.clientWidth) {
+      fitted = size;
+      low = size + 1;
+    } else {
+      high = size - 1;
+    }
+  }
+  rows.style.setProperty("--reader-font-size", `${fitted / 2}px`);
 }
 
 function startPart(recording, item, part, index) {
@@ -364,13 +433,17 @@ function stopPlayback() {
   hidePlaybackMessage();
   setMediaMetadata();
   updatePlayer();
-  if (part && view?.item === selected?.item) {
+  if (reader.open) {
+    readerClose.focus();
+  } else if (part && view?.item === selected?.item) {
     [...view.list.children].find((button) => button.dataset.part === part.matrixPartID)?.focus();
   }
 }
 
 function updatePlayer() {
   miniPlayer.hidden = !active;
+  readerStop.hidden = !active;
+  readerResume.hidden = !active || !audio.paused;
   if (active) {
     miniTitle.textContent = `${active.item.title} · ${active.label}`;
     miniTitle.href = routeFor(active.recording, active.item);
@@ -416,6 +489,14 @@ function hidePlaybackMessage() {
 document.querySelector("#mini-icon").append(icon("loop"));
 resumeButton.addEventListener("click", requestPlay);
 stopButton.addEventListener("click", stopPlayback);
+readerResume.addEventListener("click", requestPlay);
+readerStop.addEventListener("click", stopPlayback);
+readerClose.addEventListener("click", closeReader);
+reader.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  closeReader();
+});
+window.addEventListener("resize", fitReader);
 for (const event of ["play", "playing", "pause", "loadedmetadata", "emptied"]) {
   audio.addEventListener(event, updatePlayer);
 }

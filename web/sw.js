@@ -1,5 +1,5 @@
 const scope = self.registration.scope;
-const cacheName = `matrix-shell:${scope}:v1`;
+const cacheName = `matrix-shell:${scope}:v2`;
 const shell = [
   "./index.html", "./app.js", "./styles.css", "./manifest.webmanifest",
   "./icons/matrix-192.png", "./icons/matrix-512.png",
