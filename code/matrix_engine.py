@@ -1,6 +1,7 @@
 import json
 import re
 import subprocess
+from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from math import isfinite
@@ -78,13 +79,14 @@ Use the full dialogue and any confirmed corrections to resolve meaning, terms
 of address, and formality.
 """
 
-_MATRIX_BOUNDARY_PROMPT = """Assess possible audio cuts in one language-learning dialogue.
-Read the complete dialogue, including adjacent rows with the same segmentID.
+_MATRIX_BOUNDARY_PROMPT = """Assess possible audio cuts in one language-learning text.
+Read the complete dialogue or statement, including adjacent rows with the same segmentID.
 Rate each candidate exactly once, using its supplied afterSegmentID.
 
 Use "complete" when the preceding exchange has reached a natural stopping
 point, for example after an answer and its immediate follow-up, or before a
-new topic. Use "connected" when the thought is complete but the following
+new topic. In a statement, prefer the end of a complete example or explanation.
+Use "connected" when the thought is complete but the following
 speech is closely related. Use "unfinished" when the cut would separate a
 question or request from its answer, interrupt a sentence or a train of
 thought, or leave a listener with a reference they cannot follow. Read
@@ -130,12 +132,21 @@ class _MatrixParts(TypedDict, total=False):
     matrixParts: list[MatrixPart]
 
 
-class Dialog(AudioRange, _MatrixParts):
+class _MatrixText(AudioRange, _MatrixParts):
+    sentences: list[TranscriptSentence]
+    audioRanges: list[AudioRange]
+
+
+class Dialog(_MatrixText):
     dialogShortID: str
     dialogName: str
     dialogDescription: str
-    sentences: list[TranscriptSentence]
-    audioRanges: list[AudioRange]
+
+
+class Statement(_MatrixText):
+    statementShortID: str
+    topic: str
+    taskLabel: str
 
 
 class _SegmentRange(BaseModel):
@@ -226,16 +237,16 @@ def build_matrix(
     return dialogs
 
 
-def add_matrix_parts_to_archive(archive_path: str | Path) -> list[Dialog]:
+def add_matrix_parts_to_archive(archive_path: str | Path) -> list[Dialog | Statement]:
     """Plan matrix parts for an existing archive using its stored transcript."""
     path = Path(archive_path).expanduser()
     data = json.loads(path.read_text(encoding="utf-8"))
-    dialogs: list[Dialog] = data["dialogs"]
-    if dialogs:
+    items: list[Dialog | Statement] = [*data["dialogs"], *data.get("statements", [])]
+    if items:
         with OpenAI(api_key=_load_api_key()) as client:
-            _add_matrix_parts(client, dialogs)
+            _add_matrix_parts(client, items)
         _write_archive(path, data)
-    return dialogs
+    return items
 
 
 def export_matrix_audio(archive_path: str | Path) -> list[Path]:
@@ -243,13 +254,15 @@ def export_matrix_audio(archive_path: str | Path) -> list[Path]:
     path = Path(archive_path).expanduser()
     data = json.loads(path.read_text(encoding="utf-8"))
     source = path.parent / Path(data["sourceMp3"]).expanduser()
-    return _write_matrix_audio(source, path.parent, data["dialogs"])
+    return _write_matrix_audio(source, path.parent, [*data["dialogs"], *data.get("statements", [])])
 
 
-def _write_matrix_audio(source: Path, folder: Path, dialogs: list[Dialog]) -> list[Path]:
+def _write_matrix_audio(
+    source: Path, folder: Path, items: Sequence[Dialog | Statement]
+) -> list[Path]:
     outputs: dict[Path, list[AudioRange]] = {}
-    for dialog in dialogs:
-        for part in dialog["matrixParts"]:
+    for item in items:
+        for part in item.get("matrixParts", []):
             part_id = part["matrixPartID"]
             if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", part_id):
                 raise ValueError(f"Invalid matrix part ID: {part_id!r}.")
@@ -592,28 +605,29 @@ def _translated_sentences(
     return sentences
 
 
-def _add_matrix_parts(client: OpenAI, dialogs: list[Dialog]) -> None:
+def _add_matrix_parts(client: OpenAI, items: Sequence[Dialog | Statement]) -> None:
     with ThreadPoolExecutor(max_workers=4) as executor:
-        plans = executor.map(lambda dialog: _plan_matrix_parts(client, dialog), dialogs)
-        for dialog, (parts, line_ends) in zip(dialogs, plans):
-            dialog["matrixParts"] = parts
+        plans = executor.map(lambda item: _plan_matrix_parts(client, item), items)
+        for item, (parts, line_ends) in zip(items, plans):
+            item["matrixParts"] = parts
             first_line = 0
             for part, line_end in zip(parts, line_ends):
-                for sentence in dialog["sentences"][first_line:line_end]:
+                for sentence in item["sentences"][first_line:line_end]:
                     sentence["matrixPartID"] = part["matrixPartID"]
                 first_line = line_end
 
 
 def _plan_matrix_parts(
-    client: OpenAI, dialog: Dialog
+    client: OpenAI, item: Dialog | Statement
 ) -> tuple[list[MatrixPart], list[int]]:
-    sentences = dialog["sentences"]
+    sentences = item["sentences"]
     if not sentences:
         return [], []
 
+    item_id = item["dialogShortID"] if "dialogShortID" in item else item["statementShortID"]
     ranges: list[AudioRange] = []
-    for interval in dialog.get("audioRanges") or [
-        AudioRange(startTime=dialog["startTime"], endTime=dialog["endTime"])
+    for interval in item.get("audioRanges") or [
+        AudioRange(startTime=item["startTime"], endTime=item["endTime"])
     ]:
         if ranges and interval["startTime"] <= ranges[-1]["endTime"]:
             ranges[-1]["endTime"] = max(ranges[-1]["endTime"], interval["endTime"])
@@ -622,7 +636,7 @@ def _plan_matrix_parts(
 
     duration = sum(interval["endTime"] - interval["startTime"] for interval in ranges)
     if duration <= 0:
-        raise ValueError(f"Dialogue {dialog['dialogShortID']} has no playable audio.")
+        raise ValueError(f"Matrix text {item_id} has no playable audio.")
 
     boundaries = [_PartBoundary(0, 0)]
     if duration > 30:
@@ -654,7 +668,7 @@ def _plan_matrix_parts(
         audio_ranges = _slice_audio_ranges(ranges, first.audio_offset, last.audio_offset)
         parts.append(
             MatrixPart(
-                matrixPartID=f"{dialog['dialogShortID']}-m{index:02d}",
+                matrixPartID=f"{item_id}-m{index:02d}",
                 startTime=audio_ranges[0]["startTime"],
                 endTime=audio_ranges[-1]["endTime"],
                 durationSeconds=round(
