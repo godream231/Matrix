@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.venv/
+source_mp3
+.site/
