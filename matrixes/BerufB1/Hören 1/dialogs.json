@@ -1,0 +1,4037 @@
+{
+  "sourceMp3": "/Users/KonstantinK/Desktop/Projects/Matrix/source_mp3/BerufB1/Hören 1.mp3",
+  "dialogs": [
+    {
+      "dialogShortID": "d01",
+      "dialogName": "Диалог 1",
+      "dialogDescription": "Коллеги ищут тонер для принтера.",
+      "startTime": 26.462,
+      "endTime": 109.41,
+      "sentences": [
+        {
+          "segmentID": 9,
+          "sentence": "Guten Morgen,",
+          "person": "01:B",
+          "personName": "Lea",
+          "translationRu": "Доброе утро,",
+          "startTime": 26.462,
+          "endTime": 27.112,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 10,
+          "sentence": "Eric.",
+          "person": "01:B",
+          "personName": "Lea",
+          "translationRu": "Эрик.",
+          "startTime": 27.212,
+          "endTime": 27.412,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 11,
+          "sentence": "Sag mal,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Слушай,",
+          "startTime": 28.398,
+          "endTime": 28.948,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 12,
+          "sentence": "hast du vielleicht noch etwas Toner für den Drucker?",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "у тебя случайно ещё остался тонер для принтера?",
+          "startTime": 29.298,
+          "endTime": 31.698,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 13,
+          "sentence": "Ich wollte gerade den Monatsbericht ausdrucken,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Я как раз хотела распечатать месячный отчёт,",
+          "startTime": 33.098,
+          "endTime": 35.848,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 14,
+          "sentence": "aber der Drucker zeigt an,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "но принтер показывает,",
+          "startTime": 35.998,
+          "endTime": 37.498,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 15,
+          "sentence": "daß der Toner fast leer ist.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "что тонер почти закончился.",
+          "startTime": 37.648,
+          "endTime": 39.348,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 16,
+          "sentence": "Morgen, Lea.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Доброе утро, Леа.",
+          "startTime": 40.298,
+          "endTime": 41.348,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 17,
+          "sentence": "Hm,",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Хм,",
+          "startTime": 41.948,
+          "endTime": 42.148,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 18,
+          "sentence": "ich glaube, ich habe gestern die letzte Kartusche aus dem Lager geholt; ich wollte heute eigentlich neue bestellen.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "кажется, вчера я забрал из склада последний картридж; вообще-то сегодня я собирался заказать новые.",
+          "startTime": 42.348,
+          "endTime": 48.548,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 19,
+          "sentence": "Oh nein,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "О нет,",
+          "startTime": 48.998,
+          "endTime": 49.548,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 20,
+          "sentence": "ich brauche den Bericht spätestens um zehn; die Geschäftsleitung wartet schon.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "мне нужен отчёт самое позднее к десяти; руководство уже ждёт.",
+          "startTime": 50.198,
+          "endTime": 54.998,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 21,
+          "sentence": "Warte mal,",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Подожди,",
+          "startTime": 56.348,
+          "endTime": 56.898,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 22,
+          "sentence": "vielleicht hat das Sekretariat oben noch 'ne Reserve.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "возможно, наверху в секретариате ещё есть запас.",
+          "startTime": 57.248,
+          "endTime": 59.648,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 23,
+          "sentence": "Frag mal bei Frau Krueger.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Спроси у госпожи Крюгер.",
+          "startTime": 60.098,
+          "endTime": 61.198,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 24,
+          "sentence": "Gute Idee; ich hoffe nur,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Хорошая идея; я только надеюсь,",
+          "startTime": 61.698,
+          "endTime": 63.848,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 25,
+          "sentence": "daß der Drucker da oben a drei drucken kann; ich brauche nämlich auch die große Version mit dem Diagramm.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "что принтер наверху умеет печатать на A3; мне ведь ещё нужна большая версия с диаграммой.",
+          "startTime": 63.948,
+          "endTime": 70.498,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 26,
+          "sentence": "Stimmt,",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Верно,",
+          "startTime": 71.898,
+          "endTime": 72.298,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 27,
+          "sentence": "das wird sonst schwierig.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "иначе будет сложно.",
+          "startTime": 72.698,
+          "endTime": 73.548,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 28,
+          "sentence": "Wenn's gar nicht klappt,",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Если совсем не получится,",
+          "startTime": 74.048,
+          "endTime": 74.998,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 29,
+          "sentence": "könntest du das Dokument auch am Bildschirm zeigen.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "ты мог бы показать документ и на экране.",
+          "startTime": 75.448,
+          "endTime": 77.498,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 30,
+          "sentence": "Ja,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Да,",
+          "startTime": 78.222,
+          "endTime": 78.522,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 31,
+          "sentence": "aber der Chef besteht meistens auf die gedruckte Version.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "но шеф обычно настаивает на распечатанной версии.",
+          "startTime": 78.722,
+          "endTime": 81.972,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 32,
+          "sentence": "Er will gerne Notizen darauf machen.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Он любит делать на ней пометки.",
+          "startTime": 82.622,
+          "endTime": 84.622,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 33,
+          "sentence": "Ich verstehe.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Понимаю.",
+          "startTime": 85.572,
+          "endTime": 86.572,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 34,
+          "sentence": "Ich rufe schnell bei Frau Krüger an und frage nach.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Я быстро позвоню госпоже Крюгер и спрошу.",
+          "startTime": 87.022,
+          "endTime": 89.222,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 35,
+          "sentence": "Das wäre super!",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Это было бы здорово!",
+          "startTime": 89.622,
+          "endTime": 90.472,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 36,
+          "sentence": "Glück gehabt,",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Повезло,",
+          "startTime": 92.072,
+          "endTime": 92.872,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 37,
+          "sentence": "sie hat tatsächlich noch einen Toner da.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "у неё действительно ещё есть тонер.",
+          "startTime": 93.272,
+          "endTime": 94.822,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 38,
+          "sentence": "Du bist ein Schatz,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Ты просто золото,",
+          "startTime": 95.622,
+          "endTime": 96.772,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 39,
+          "sentence": "ich renne gleich rauf und hol ihn mir.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "я сейчас же сбегаю наверх и заберу его.",
+          "startTime": 97.172,
+          "endTime": 98.972,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 40,
+          "sentence": "Kein Problem.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "Без проблем.",
+          "startTime": 100.172,
+          "endTime": 100.822,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 41,
+          "sentence": "Und ich setze die Bestellung für Nachschub gleich heute früh auf die Liste.",
+          "person": "01:D",
+          "personName": "Eric",
+          "translationRu": "А я сразу сегодня утром внесу заказ на пополнение в список.",
+          "startTime": 101.522,
+          "endTime": 104.222,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 42,
+          "sentence": "Perfect; then can I the Bericht gleich fertig machen.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Отлично; тогда я смогу сразу закончить отчёт.",
+          "startTime": 104.66,
+          "endTime": 108.36,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 43,
+          "sentence": "Danke,",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Спасибо,",
+          "startTime": 108.76,
+          "endTime": 109.11,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 44,
+          "sentence": "Eric.",
+          "person": "01:C",
+          "personName": "Lea",
+          "translationRu": "Эрик.",
+          "startTime": 109.21,
+          "endTime": 109.41,
+          "matrixPartID": "d01-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 26.462,
+          "endTime": 109.41
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d01-m01",
+          "startTime": 26.462,
+          "endTime": 48.773,
+          "durationSeconds": 22.311,
+          "audioRanges": [
+            {
+              "startTime": 26.462,
+              "endTime": 48.773
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d01-m02",
+          "startTime": 48.773,
+          "endTime": 77.86,
+          "durationSeconds": 29.087,
+          "audioRanges": [
+            {
+              "startTime": 48.773,
+              "endTime": 77.86
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d01-m03",
+          "startTime": 77.86,
+          "endTime": 109.41,
+          "durationSeconds": 31.55,
+          "audioRanges": [
+            {
+              "startTime": 77.86,
+              "endTime": 109.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d02",
+      "dialogName": "Диалог 2",
+      "dialogDescription": "Обсуждение срочного командного собрания.",
+      "startTime": 126.09,
+      "endTime": 207.304,
+      "sentences": [
+        {
+          "segmentID": 46,
+          "sentence": "Hallo,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Здравствуйте,",
+          "startTime": 126.09,
+          "endTime": 126.44,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 47,
+          "sentence": "David!",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Давид!",
+          "startTime": 126.59,
+          "endTime": 126.89,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 48,
+          "sentence": "Du sitzt ja am Platz von Frau Hess?",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Ты ведь сидишь на месте госпожи Хесс?",
+          "startTime": 127.59,
+          "endTime": 129.44,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 49,
+          "sentence": "Ja,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Да,",
+          "startTime": 130.34,
+          "endTime": 130.89,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 50,
+          "sentence": "hey,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "эй,",
+          "startTime": 131.24,
+          "endTime": 131.39,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 51,
+          "sentence": "Jana,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Яна,",
+          "startTime": 131.49,
+          "endTime": 131.74,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 52,
+          "sentence": "sie ist heute krank,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "она сегодня заболела,",
+          "startTime": 132.14,
+          "endTime": 132.99,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 53,
+          "sentence": "und ich soll sie vertreten,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "и я должен её заменить,",
+          "startTime": 133.09,
+          "endTime": 133.99,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 54,
+          "sentence": "zumindestens für das heutige Teammeeting.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "по крайней мере на сегодняшнем совещании команды.",
+          "startTime": 134.44,
+          "endTime": 135.94,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 55,
+          "sentence": "Ach so,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "А, понятно,",
+          "startTime": 136.54,
+          "endTime": 136.99,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 56,
+          "sentence": "das Meeting ist doch heute um halb elf,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "совещание ведь сегодня в половине одиннадцатого,",
+          "startTime": 137.19,
+          "endTime": 139.24,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 57,
+          "sentence": "oder?",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "да?",
+          "startTime": 139.34,
+          "endTime": 139.49,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 58,
+          "sentence": "Genau,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Да,",
+          "startTime": 140.94,
+          "endTime": 141.29,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 59,
+          "sentence": "und ich soll es leiten,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "и я должен его вести,",
+          "startTime": 142.44,
+          "endTime": 143.59,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 60,
+          "sentence": "das Protokoll schreiben,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "составить протокол,",
+          "startTime": 143.69,
+          "endTime": 144.69,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 61,
+          "sentence": "und auch die Präsentation halten.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "и ещё провести презентацию.",
+          "startTime": 144.79,
+          "endTime": 146.14,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 62,
+          "sentence": "Wow,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Ого,",
+          "startTime": 146.74,
+          "endTime": 147.34,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 63,
+          "sentence": "das ist ganz schön viel!",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "это довольно много!",
+          "startTime": 147.74,
+          "endTime": 149.09,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 64,
+          "sentence": "Hattest du überhaupt Zeit, dich vorzubereiten?",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "У тебя вообще было время подготовиться?",
+          "startTime": 149.99,
+          "endTime": 152.29,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 65,
+          "sentence": "Ehrlich gesagt,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Честно говоря,",
+          "startTime": 153.66,
+          "endTime": 154.31,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 66,
+          "sentence": "nicht wirklich; ich habe die Unterlagen gerade erst bekommen.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "не особо; я только что получил материалы.",
+          "startTime": 154.41,
+          "endTime": 157.16,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 67,
+          "sentence": "Und das Meeting ist wichtig, oder?",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "И совещание важное, да?",
+          "startTime": 157.71,
+          "endTime": 159.81,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 68,
+          "sentence": "Geht's nicht um die neue Software?",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Разве речь не о новом программном обеспечении?",
+          "startTime": 160.81,
+          "endTime": 162.36,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 69,
+          "sentence": "Ja,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Да,",
+          "startTime": 163.36,
+          "endTime": 163.91,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 70,
+          "sentence": "genau.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "именно.",
+          "startTime": 164.06,
+          "endTime": 164.31,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 71,
+          "sentence": "Es soll besprochen werden,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Нужно обсудить,",
+          "startTime": 164.86,
+          "endTime": 165.91,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 72,
+          "sentence": "wie die Einführung abläuft und wer für welchen Bereich zuständig ist.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "как будет проходить внедрение и кто за какой участок отвечает.",
+          "startTime": 166.01,
+          "endTime": 169.11,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 73,
+          "sentence": "Hm!",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Хм!",
+          "startTime": 169.61,
+          "endTime": 169.86,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 74,
+          "sentence": "Willst du das Meeting nicht lieber verschieben?",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Может, лучше перенести совещание?",
+          "startTime": 170.46,
+          "endTime": 172.71,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 75,
+          "sentence": "Ging leider nicht,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "К сожалению, не получилось,",
+          "startTime": 173.91,
+          "endTime": 174.71,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 76,
+          "sentence": "Herr Roth hat gesagt,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "господин Рот сказал,",
+          "startTime": 174.91,
+          "endTime": 175.66,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 77,
+          "sentence": "es muss heute sein,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "что оно должно быть сегодня,",
+          "startTime": 175.76,
+          "endTime": 176.56,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 78,
+          "sentence": "weil nächste Woche schon die Schulungen starten.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "потому что на следующей неделе уже начнутся обучения.",
+          "startTime": 176.66,
+          "endTime": 178.46,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 79,
+          "sentence": "Vielleicht kannst du die Inhalte mit dem Team gemeinsam besprechen,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Может, ты обсудишь содержание вместе с командой,",
+          "startTime": 179.598,
+          "endTime": 183.248,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 80,
+          "sentence": "anstatt alles allein zu präsentieren.",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "вместо того чтобы всё представлять одному.",
+          "startTime": 183.598,
+          "endTime": 185.798,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 81,
+          "sentence": "Gute Idee!",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Хорошая идея!",
+          "startTime": 186.698,
+          "endTime": 187.448,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 82,
+          "sentence": "Dann ist es nicht so einseitig und ich kann offene Fragen direkt mit den KollegInnen klären.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Тогда это не будет так односторонне, и я смогу сразу обсудить открытые вопросы с коллегами.",
+          "startTime": 188.048,
+          "endTime": 192.198,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 83,
+          "sentence": "Genau!",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Именно!",
+          "startTime": 192.848,
+          "endTime": 193.248,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 84,
+          "sentence": "Und das Protokoll kannst du ja kurz nach dem Meeting schreiben.",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "А протокол ты можешь написать сразу после совещания.",
+          "startTime": 194.348,
+          "endTime": 197.598,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 85,
+          "sentence": "Ich helf dir gern,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Я с радостью помогу тебе,",
+          "startTime": 198.348,
+          "endTime": 199.348,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 86,
+          "sentence": "wenn du willst.",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "если хочешь.",
+          "startTime": 199.398,
+          "endTime": 200.098,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 87,
+          "sentence": "Danke,",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Спасибо,",
+          "startTime": 201.048,
+          "endTime": 201.648,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 88,
+          "sentence": "Jana.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Яна.",
+          "startTime": 201.698,
+          "endTime": 201.898,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 89,
+          "sentence": "Das nimmt mir echt etwas den Druck.",
+          "person": "02:B",
+          "personName": "David",
+          "translationRu": "Это правда немного снимает с меня напряжение.",
+          "startTime": 202.648,
+          "endTime": 203.998,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 90,
+          "sentence": "Kein Problem,",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "Не проблема,",
+          "startTime": 204.454,
+          "endTime": 205.354,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 91,
+          "sentence": "wir kriegen das schon hin.",
+          "person": "02:A",
+          "personName": "Jana",
+          "translationRu": "мы с этим справимся.",
+          "startTime": 206.154,
+          "endTime": 207.304,
+          "matrixPartID": "d02-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 126.09,
+          "endTime": 207.304
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d02-m01",
+          "startTime": 126.09,
+          "endTime": 149.54,
+          "durationSeconds": 23.45,
+          "audioRanges": [
+            {
+              "startTime": 126.09,
+              "endTime": 149.54
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d02-m02",
+          "startTime": 149.54,
+          "endTime": 179.029,
+          "durationSeconds": 29.489,
+          "audioRanges": [
+            {
+              "startTime": 149.54,
+              "endTime": 179.029
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d02-m03",
+          "startTime": 179.029,
+          "endTime": 207.304,
+          "durationSeconds": 28.275,
+          "audioRanges": [
+            {
+              "startTime": 179.029,
+              "endTime": 207.304
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d03",
+      "dialogName": "Диалог 3",
+      "dialogDescription": "Запрашивают список участников обучения.",
+      "startTime": 224.304,
+      "endTime": 289.916,
+      "sentences": [
+        {
+          "segmentID": 93,
+          "sentence": "Hallo Jasmin,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Привет, Джасмин,",
+          "startTime": 224.304,
+          "endTime": 225.154,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 94,
+          "sentence": "hast du kurz einen Moment?",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "у тебя есть минутка?",
+          "startTime": 225.254,
+          "endTime": 226.554,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 95,
+          "sentence": "Ja,",
+          "person": "02:C",
+          "personName": "Jasmin",
+          "translationRu": "Да,",
+          "startTime": 227.354,
+          "endTime": 227.904,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 96,
+          "sentence": "klar,",
+          "person": "02:C",
+          "personName": "Jasmin",
+          "translationRu": "конечно,",
+          "startTime": 227.954,
+          "endTime": 228.154,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 97,
+          "sentence": "Lena.",
+          "person": "02:C",
+          "personName": "Jasmin",
+          "translationRu": "Лена.",
+          "startTime": 228.254,
+          "endTime": 228.404,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 98,
+          "sentence": "Was gibt's?",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Что случилось?",
+          "startTime": 228.486,
+          "endTime": 229.386,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 99,
+          "sentence": "Ich brächte die Teilnehmerliste für die Fortbildung nächste Woche.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Мне нужен список участников на обучение на следующей неделе.",
+          "startTime": 229.936,
+          "endTime": 233.236,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 100,
+          "sentence": "Ah,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "А,",
+          "startTime": 234.186,
+          "endTime": 234.686,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 101,
+          "sentence": "stimmt,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "точно,",
+          "startTime": 234.836,
+          "endTime": 235.086,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 102,
+          "sentence": "du kümmerst dich um die Raumplanung,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "ты занимаешься планированием помещения,",
+          "startTime": 235.436,
+          "endTime": 236.936,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 103,
+          "sentence": "oder?",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "да?",
+          "startTime": 236.986,
+          "endTime": 237.136,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 104,
+          "sentence": "Genau,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Именно,",
+          "startTime": 237.836,
+          "endTime": 238.236,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 105,
+          "sentence": "und ich muss wissen,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "и мне нужно знать,",
+          "startTime": 238.936,
+          "endTime": 239.836,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 106,
+          "sentence": "ob wirklich alle vom Team dabei sind,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "действительно ли все из команды будут присутствовать,",
+          "startTime": 239.936,
+          "endTime": 242.086,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 107,
+          "sentence": "sonst reicht der Platz nicht.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "иначе места не хватит.",
+          "startTime": 242.986,
+          "endTime": 244.536,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 108,
+          "sentence": "Ich habe die Anmeldungen fast komplett,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "У меня почти все заявки собраны,",
+          "startTime": 245.736,
+          "endTime": 247.586,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 109,
+          "sentence": "nur zwei Rückmeldungen fehlen noch.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "не хватает только двух ответов.",
+          "startTime": 247.786,
+          "endTime": 249.336,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 110,
+          "sentence": "Könntest du mir die Liste trotzdem schon mal schicken?",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Можешь всё же уже прислать мне этот список?",
+          "startTime": 250.086,
+          "endTime": 252.736,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 111,
+          "sentence": "Dann kann ich zumindest anfangen zu planen.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Тогда я хотя бы смогу начать планировать.",
+          "startTime": 252.986,
+          "endTime": 255.486,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 112,
+          "sentence": "Klar mach' ich direkt nach dem Mittag.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Конечно, сделаю сразу после обеда.",
+          "startTime": 256.262,
+          "endTime": 258.612,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 113,
+          "sentence": "Perfekt!",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Отлично!",
+          "startTime": 259.112,
+          "endTime": 259.762,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 114,
+          "sentence": "Weißt du übrigens,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Кстати, ты знаешь,",
+          "startTime": 260.512,
+          "endTime": 261.612,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 115,
+          "sentence": "ob es bei der Fortbildung ein gemeinsames Mittagessen gibt?",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "будет ли на обучении общий обед?",
+          "startTime": 261.712,
+          "endTime": 264.912,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 116,
+          "sentence": "Ja,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Да,",
+          "startTime": 266.212,
+          "endTime": 266.462,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 117,
+          "sentence": "ich habe was gelesen.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "я кое-что читала.",
+          "startTime": 266.812,
+          "endTime": 267.762,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 118,
+          "sentence": "Es gibt ein Büfett; ich muß aber nochmal nachsehen,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Там будет шведский стол; но мне нужно ещё раз посмотреть,",
+          "startTime": 268.312,
+          "endTime": 270.812,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 119,
+          "sentence": "ob wir Allergien oder Sonderwünsche weitergeben müssen.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "нужно ли нам передавать сведения об аллергиях или особых пожеланиях.",
+          "startTime": 270.912,
+          "endTime": 273.112,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 120,
+          "sentence": "Gut,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Хорошо,",
+          "startTime": 273.762,
+          "endTime": 274.112,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 121,
+          "sentence": "dann geb' ich dir auch gleich die Liste aus dem Personalbüro; da stehen einige Hinweise drin.",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "тогда я сразу же дам тебе и список из отдела кадров; там есть некоторые указания.",
+          "startTime": 274.562,
+          "endTime": 279.912,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 122,
+          "sentence": "Supper; then clearin'",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Супер; тогда разберёмся",
+          "startTime": 280.966,
+          "endTime": 282.566,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 123,
+          "sentence": "' we does,",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "с этим,",
+          "startTime": 282.616,
+          "endTime": 282.816,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 124,
+          "sentence": "to night-medderk-ha?",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "сегодня вечером, да?",
+          "startTime": 282.916,
+          "endTime": 284.066,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 125,
+          "sentence": "Past-I shall so gaze in dry by dear for bye!",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Ладно, я тогда посмотрю это ещё сегодня вечером, дорогая, пока!",
+          "startTime": 284.616,
+          "endTime": 287.666,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 126,
+          "sentence": "All is clear-bis dann!",
+          "person": "02:A",
+          "personName": "Lena",
+          "translationRu": "Всё ясно — до скорого!",
+          "startTime": 288.466,
+          "endTime": 289.916,
+          "matrixPartID": "d03-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 224.304,
+          "endTime": 289.916
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d03-m01",
+          "startTime": 224.304,
+          "endTime": 249.711,
+          "durationSeconds": 25.407,
+          "audioRanges": [
+            {
+              "startTime": 224.304,
+              "endTime": 249.711
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d03-m02",
+          "startTime": 249.711,
+          "endTime": 273.437,
+          "durationSeconds": 23.726,
+          "audioRanges": [
+            {
+              "startTime": 249.711,
+              "endTime": 273.437
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d03-m03",
+          "startTime": 273.437,
+          "endTime": 289.916,
+          "durationSeconds": 16.479,
+          "audioRanges": [
+            {
+              "startTime": 273.437,
+              "endTime": 289.916
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d04",
+      "dialogName": "Диалог 4",
+      "dialogDescription": "Обсуждают отпускное планирование в отделе.",
+      "startTime": 306.173,
+      "endTime": 384.251,
+      "sentences": [
+        {
+          "segmentID": 128,
+          "sentence": "Frau Bäcker,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "Госпожа Беккер,",
+          "startTime": 306.173,
+          "endTime": 306.973,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 129,
+          "sentence": "willkommen zurück; ich hoffe,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "с возвращением; надеюсь,",
+          "startTime": 307.123,
+          "endTime": 308.673,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 130,
+          "sentence": "der Urlaub war erholsam?",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "отпуск был хорошим и вы хорошо отдохнули?",
+          "startTime": 308.773,
+          "endTime": 309.823,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 131,
+          "sentence": "Vielen Dank,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Большое спасибо,",
+          "startTime": 310.373,
+          "endTime": 311.073,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 132,
+          "sentence": "Herr Schramm!",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "господин Шрамм!",
+          "startTime": 311.173,
+          "endTime": 312.373,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 133,
+          "sentence": "Ja,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Да,",
+          "startTime": 312.673,
+          "endTime": 312.873,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 134,
+          "sentence": "es war wunderbar.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "это было замечательно.",
+          "startTime": 313.173,
+          "endTime": 314.173,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 135,
+          "sentence": "Mal abschalten,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Немного отключиться от работы,",
+          "startTime": 315.073,
+          "endTime": 315.973,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 136,
+          "sentence": "gutes Wetter,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "хорошая погода,",
+          "startTime": 316.123,
+          "endTime": 316.873,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 137,
+          "sentence": "keine E mails,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "никакой электронной почты,",
+          "startTime": 317.123,
+          "endTime": 318.123,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 138,
+          "sentence": "genau das, was ich gebraucht habe.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "как раз то, что мне было нужно.",
+          "startTime": 318.573,
+          "endTime": 320.323,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 139,
+          "sentence": "Klingt traumhaft; aber jetzt sind Sie bestimmt schon gespannt,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "Звучит чудесно; но теперь вы наверняка уже заинтригованы,",
+          "startTime": 321.173,
+          "endTime": 325.373,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 140,
+          "sentence": "was hier Alles passiert ist.",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "что здесь произошло за это время.",
+          "startTime": 325.473,
+          "endTime": 326.623,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 141,
+          "sentence": "Und wie!",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Ещё бы!",
+          "startTime": 327.023,
+          "endTime": 327.473,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 142,
+          "sentence": "I have some heard that there few changes in team,\" he said.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Я слышал, что в команде произошло несколько изменений», — сказал он.",
+          "startTime": 328.853,
+          "endTime": 332.353,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 143,
+          "sentence": "Richtig; Herr Lorenz ist jetzt Teamleiter im Kundenservice und Frau Jansen macht die Urlaubsvertretung in der Buchhaltung.",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "Верно; господин Лоренц теперь руководит командой в службе поддержки клиентов, а госпожа Янсен замещает сотрудников на время отпуска в бухгалтерии.",
+          "startTime": 333.703,
+          "endTime": 340.053,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 144,
+          "sentence": "Ach spannend,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "О, интересно,",
+          "startTime": 340.553,
+          "endTime": 341.503,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 145,
+          "sentence": "I hope that has everything frictionless geklappt.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Надеюсь, всё прошло без заминок.",
+          "startTime": 342.353,
+          "endTime": 344.803,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 146,
+          "sentence": "Nicht ganz; es gab ein paar Überschneidungen bei der Urlaubsplanung.",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "Не совсем; при планировании отпусков возникли кое-какие накладки.",
+          "startTime": 345.903,
+          "endTime": 349.453,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 147,
+          "sentence": "Oje,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Ой,",
+          "startTime": 349.953,
+          "endTime": 350.453,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 148,
+          "sentence": "what exactly was the problem?",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "а в чём именно была проблема?",
+          "startTime": 351.153,
+          "endTime": 352.353,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 149,
+          "sentence": "Im August waren plötzlich drei Leute gleichzeitig weg,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "В августе вдруг трое человек одновременно ушли в отпуск,",
+          "startTime": 353.343,
+          "endTime": 356.243,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 150,
+          "sentence": "und keiner hatte mitbekommen,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "и никто не заметил,",
+          "startTime": 356.543,
+          "endTime": 357.743,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 151,
+          "sentence": "daß sich die Vertretungen überschneiden.",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "что их замещения пересекаются.",
+          "startTime": 357.843,
+          "endTime": 359.393,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 152,
+          "sentence": "Hm,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Хм,",
+          "startTime": 359.993,
+          "endTime": 360.243,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 153,
+          "sentence": "das müssen wir dringend verbessern.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "это нам срочно нужно улучшить.",
+          "startTime": 360.693,
+          "endTime": 362.493,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 154,
+          "sentence": "Genau,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "Именно,",
+          "startTime": 363.893,
+          "endTime": 364.243,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 155,
+          "sentence": "ich wollte mit Ihnen sowieso über ein neues Planungstool sprechen,",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "я всё равно хотел с вами поговорить о новом инструменте планирования,",
+          "startTime": 364.793,
+          "endTime": 367.993,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 156,
+          "sentence": "das diese Probleme verhindern soll.",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "который должен предотвратить такие проблемы.",
+          "startTime": 368.143,
+          "endTime": 369.593,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 157,
+          "sentence": "Klingt sinnvoll.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Звучит разумно.",
+          "startTime": 370.343,
+          "endTime": 371.243,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 158,
+          "sentence": "Vielleicht können wir das gleich heute Nachmittag besprechen?",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Может, обсудим это уже сегодня после обеда?",
+          "startTime": 371.893,
+          "endTime": 374.643,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 159,
+          "sentence": "Sehr gerne-ich schicke Ihnen eine Einladung für halb drei.",
+          "person": "03:B",
+          "personName": "Herr Schramm",
+          "translationRu": "С удовольствием — я пришлю вам приглашение на половину третьего.",
+          "startTime": 375.893,
+          "endTime": 378.993,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 160,
+          "sentence": "Perfect; then,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "Отлично; тогда,",
+          "startTime": 379.501,
+          "endTime": 381.201,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 161,
+          "sentence": "schauen wir mal,",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "посмотрим,",
+          "startTime": 381.301,
+          "endTime": 381.901,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 162,
+          "sentence": "wie wir das für die Zukunft besser regeln.",
+          "person": "03:A",
+          "personName": "Frau Bäcker",
+          "translationRu": "как нам лучше организовать это в будущем.",
+          "startTime": 381.951,
+          "endTime": 384.251,
+          "matrixPartID": "d04-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 306.173,
+          "endTime": 384.251
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d04-m01",
+          "startTime": 306.173,
+          "endTime": 340.303,
+          "durationSeconds": 34.13,
+          "audioRanges": [
+            {
+              "startTime": 306.173,
+              "endTime": 340.303
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d04-m02",
+          "startTime": 340.303,
+          "endTime": 363.193,
+          "durationSeconds": 22.89,
+          "audioRanges": [
+            {
+              "startTime": 340.303,
+              "endTime": 363.193
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d04-m03",
+          "startTime": 363.193,
+          "endTime": 384.251,
+          "durationSeconds": 21.058,
+          "audioRanges": [
+            {
+              "startTime": 363.193,
+              "endTime": 384.251
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d05",
+      "dialogName": "Диалог 5",
+      "dialogDescription": "Форма на возмещение командировочных расходов.",
+      "startTime": 401.351,
+      "endTime": 494.129,
+      "sentences": [
+        {
+          "segmentID": 164,
+          "sentence": "Hallo,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Привет,",
+          "startTime": 401.351,
+          "endTime": 401.651,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 165,
+          "sentence": "Ben.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Бен.",
+          "startTime": 401.801,
+          "endTime": 401.951,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 166,
+          "sentence": "Hast du zufällig das Formular für die Reisekostenabrechnung gesehen?",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Ты случайно не видел бланк для отчёта по командировочным расходам?",
+          "startTime": 405.301,
+          "endTime": 408.951,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 167,
+          "sentence": "Ich wollte es gerade ausfüllen,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Я как раз хотел его заполнить,",
+          "startTime": 410.601,
+          "endTime": 412.351,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 168,
+          "sentence": "aber in unserem Ordner ist keins mehr.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "но в нашей папке его больше нет.",
+          "startTime": 412.651,
+          "endTime": 414.801,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 169,
+          "sentence": "Heikala:",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Хейкала:",
+          "startTime": 415.651,
+          "endTime": 416.301,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 170,
+          "sentence": "Ja,",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Да,",
+          "startTime": 416.751,
+          "endTime": 417.051,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 171,
+          "sentence": "die Vorlagen wurden letzte Woche aktualisiert.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "шаблоны обновили на прошлой неделе.",
+          "startTime": 417.401,
+          "endTime": 420.601,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 172,
+          "sentence": "Die alten Formulare sind nicht mehr gültig.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Старые бланки больше недействительны.",
+          "startTime": 421.101,
+          "endTime": 424.001,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 173,
+          "sentence": "Ah,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "А,",
+          "startTime": 424.251,
+          "endTime": 424.551,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 174,
+          "sentence": "das erklärt's.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "теперь понятно.",
+          "startTime": 424.651,
+          "endTime": 425.551,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 175,
+          "sentence": "Wo finde ich denn die neue Version?",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Где мне найти новую версию?",
+          "startTime": 426.251,
+          "endTime": 427.851,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 176,
+          "sentence": "Die liegt im Inland unter Verwaltung größerer Finanzen größer als Abrechnung; ich kann dir aber auch gleich den Link schicken.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Она лежит во внутренней сети в разделе финансов; но я могу сразу отправить тебе ссылку.",
+          "startTime": 428.685,
+          "endTime": 437.485,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 177,
+          "sentence": "Das wär'",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Это было бы",
+          "startTime": 437.985,
+          "endTime": 438.335,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 178,
+          "sentence": "super.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "здорово.",
+          "startTime": 438.385,
+          "endTime": 438.685,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 179,
+          "sentence": "Ich muß die Abrechnung nämlich heute noch abgeben,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Мне ведь нужно сегодня же сдать отчёт,",
+          "startTime": 439.585,
+          "endTime": 442.385,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 180,
+          "sentence": "sonst bekomme ich erst nächsten Monat mein Geld zurück.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "иначе я получу деньги обратно только в следующем месяце.",
+          "startTime": 442.735,
+          "endTime": 445.485,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 181,
+          "sentence": "Verstehe ich.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Понимаю.",
+          "startTime": 446.485,
+          "endTime": 447.235,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 182,
+          "sentence": "Denk dran,",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Не забудь,",
+          "startTime": 447.635,
+          "endTime": 448.335,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 183,
+          "sentence": "die Belege als p d f anzuhängen.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "прикрепить чеки в формате PDF.",
+          "startTime": 448.585,
+          "endTime": 450.885,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 184,
+          "sentence": "Es ist jetzt Pflicht.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Теперь это обязательно.",
+          "startTime": 451.235,
+          "endTime": 452.585,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 185,
+          "sentence": "Gut zu wissen.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Полезно знать.",
+          "startTime": 452.985,
+          "endTime": 453.685,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 186,
+          "sentence": "And the original; must I deliver it in the office?",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "А оригинал; мне нужно сдавать его в офис?",
+          "startTime": 454.509,
+          "endTime": 457.959,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 187,
+          "sentence": "Ja,",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Да,",
+          "startTime": 459.259,
+          "endTime": 459.659,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 188,
+          "sentence": "die müssen immer noch im Original zur Buchhaltung.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "их по-прежнему нужно относить в бухгалтерию в оригинале.",
+          "startTime": 460.009,
+          "endTime": 463.309,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 189,
+          "sentence": "Da hat sich nichts geändert.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Тут ничего не изменилось.",
+          "startTime": 463.459,
+          "endTime": 464.909,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 190,
+          "sentence": "All right; and,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Хорошо; и,",
+          "startTime": 465.559,
+          "endTime": 467.309,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 191,
+          "sentence": "vouchsafed to,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "скажите,",
+          "startTime": 467.409,
+          "endTime": 467.759,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 192,
+          "sentence": "where does actual be operated?",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "кто сейчас этим занимается?",
+          "startTime": 467.809,
+          "endTime": 469.109,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 193,
+          "sentence": "Momentan macht es Frau Mertens; sie ist neu,",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Сейчас этим занимается госпожа Мертенс; она новая,",
+          "startTime": 470.109,
+          "endTime": 473.859,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 194,
+          "sentence": "aber sehr hilfsbereit.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "но очень отзывчивая.",
+          "startTime": 474.159,
+          "endTime": 475.659,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 195,
+          "sentence": "Okay,",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Хорошо,",
+          "startTime": 476.059,
+          "endTime": 476.459,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 196,
+          "sentence": "then bring I her the underlaying to me personally over.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "тогда я сам отнесу ей документы лично.",
+          "startTime": 476.859,
+          "endTime": 479.609,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 197,
+          "sentence": "Gute Idee!",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Хорошая идея!",
+          "startTime": 480.629,
+          "endTime": 481.629,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 198,
+          "sentence": "Wenn du willst,",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Если хочешь,",
+          "startTime": 482.079,
+          "endTime": 482.879,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 199,
+          "sentence": "kann ich vorher nochmal einen Blick drauf werfen.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "я могу ещё раз взглянуть на них перед этим.",
+          "startTime": 483.129,
+          "endTime": 486.129,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 200,
+          "sentence": "Sehr gerne.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "С удовольствием.",
+          "startTime": 486.479,
+          "endTime": 487.179,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 201,
+          "sentence": "Ich schicke dir alles in den nächsten zehn Minuten.",
+          "person": "03:A",
+          "personName": "Ben",
+          "translationRu": "Я пришлю тебе всё в ближайшие десять минут.",
+          "startTime": 487.879,
+          "endTime": 490.379,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 202,
+          "sentence": "Perfekt!",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Отлично!",
+          "startTime": 491.479,
+          "endTime": 492.179,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 203,
+          "sentence": "Dann sehen wir uns gleich.",
+          "person": "03:D",
+          "personName": null,
+          "translationRu": "Тогда увидимся через минуту.",
+          "startTime": 492.679,
+          "endTime": 494.129,
+          "matrixPartID": "d05-m04"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 401.351,
+          "endTime": 494.129
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d05-m01",
+          "startTime": 401.351,
+          "endTime": 424.126,
+          "durationSeconds": 22.775,
+          "audioRanges": [
+            {
+              "startTime": 401.351,
+              "endTime": 424.126
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m02",
+          "startTime": 424.126,
+          "endTime": 445.985,
+          "durationSeconds": 21.859,
+          "audioRanges": [
+            {
+              "startTime": 424.126,
+              "endTime": 445.985
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m03",
+          "startTime": 445.985,
+          "endTime": 465.234,
+          "durationSeconds": 19.249,
+          "audioRanges": [
+            {
+              "startTime": 445.985,
+              "endTime": 465.234
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m04",
+          "startTime": 465.234,
+          "endTime": 494.129,
+          "durationSeconds": 28.895,
+          "audioRanges": [
+            {
+              "startTime": 465.234,
+              "endTime": 494.129
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d06",
+      "dialogName": "Диалог 6",
+      "dialogDescription": "Инвентаризация новых устройств и список.",
+      "startTime": 510.509,
+      "endTime": 619.261,
+      "sentences": [
+        {
+          "segmentID": 205,
+          "sentence": "Morgen,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Доброе утро,",
+          "startTime": 510.509,
+          "endTime": 510.909,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 206,
+          "sentence": "Lukas!",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Лукас!",
+          "startTime": 511.059,
+          "endTime": 511.609,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 207,
+          "sentence": "Hast du kurz Zeit für eine Frage zur Inventur?",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "У тебя есть минутка, чтобы я задала вопрос по инвентаризации?",
+          "startTime": 512.059,
+          "endTime": 514.559,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 208,
+          "sentence": "Klar,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Конечно,",
+          "startTime": 515.659,
+          "endTime": 516.059,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 209,
+          "sentence": "Jana.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Яна.",
+          "startTime": 516.359,
+          "endTime": 516.759,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 210,
+          "sentence": "Worum geht's?",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "В чём дело?",
+          "startTime": 518.159,
+          "endTime": 519.359,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 211,
+          "sentence": "Ich bin mir nicht sicher,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Я не уверена,",
+          "startTime": 520.659,
+          "endTime": 521.759,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 212,
+          "sentence": "ob ich die neuen Geräte schon mit in die Liste aufnehmen soll.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "нужно ли мне уже вносить в список новое оборудование.",
+          "startTime": 521.909,
+          "endTime": 525.259,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 213,
+          "sentence": "Die sind zwar schon geliefert,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Их уже доставили,",
+          "startTime": 526.159,
+          "endTime": 527.659,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 214,
+          "sentence": "aber noch nicht vollständig eingebaut.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "но ещё не полностью установили.",
+          "startTime": 527.809,
+          "endTime": 529.909,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 215,
+          "sentence": "Vom gute Frage.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Хороший вопрос.",
+          "startTime": 530.883,
+          "endTime": 532.233,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 216,
+          "sentence": "Eigentlich zählen nur Geräte,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Вообще-то учитывается только оборудование,",
+          "startTime": 533.783,
+          "endTime": 535.733,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 217,
+          "sentence": "die auch wirklich in Betrieb sind.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "которое действительно уже введено в эксплуатацию.",
+          "startTime": 536.033,
+          "endTime": 538.133,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 218,
+          "sentence": "So dachte ich auch; aber Herr Blum meinte neulich, daß auch gelieferte Geräte mit erfaßt werden müssen,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Я тоже так думала; но господин Блум недавно сказал, что нужно учитывать и уже доставленное оборудование,",
+          "startTime": 539.683,
+          "endTime": 546.983,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 219,
+          "sentence": "wegen der Versicherung.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "из-за страховки.",
+          "startTime": 547.833,
+          "endTime": 548.933,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 220,
+          "sentence": "Stimmt,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Верно,",
+          "startTime": 549.933,
+          "endTime": 550.583,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 221,
+          "sentence": "das hat er in der letzten Besprechung gesagt.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "он говорил это на последнем совещании.",
+          "startTime": 550.883,
+          "endTime": 553.583,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 222,
+          "sentence": "Dann nehmen Sie sicherheitshalber mit rein.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Тогда на всякий случай внесите его тоже.",
+          "startTime": 554.883,
+          "endTime": 557.233,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 223,
+          "sentence": "Okay,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Хорошо,",
+          "startTime": 558.795,
+          "endTime": 559.295,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 224,
+          "sentence": "und soll ich die Seriennummern gleich mit erfassen?",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "и мне сразу внести серийные номера?",
+          "startTime": 560.095,
+          "endTime": 562.445,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 225,
+          "sentence": "Auf jeden Fall.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Обязательно.",
+          "startTime": 563.345,
+          "endTime": 564.395,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 226,
+          "sentence": "Die brauchen wir für die it Dokumentation.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Они нужны нам для IT-документации.",
+          "startTime": 565.795,
+          "endTime": 568.545,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 227,
+          "sentence": "Verstanden.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Поняла.",
+          "startTime": 570.145,
+          "endTime": 570.795,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 228,
+          "sentence": "Und wo finde ich die Liste vom letzten Jahr zum Vergleich?",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "А где мне найти список за прошлый год для сравнения?",
+          "startTime": 571.945,
+          "endTime": 574.795,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 229,
+          "sentence": "Die müsste im Archivordner auf dem Server liegen unter INVENTUR zweitausenddreiundzwanzig.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Она должна лежать в архивной папке на сервере под названием INVENTUR zweitausenddreiundzwanzig.",
+          "startTime": 576.095,
+          "endTime": 582.545,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 230,
+          "sentence": "Wenn du willst,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Если хочешь,",
+          "startTime": 583.783,
+          "endTime": 584.933,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 231,
+          "sentence": "schicke ich dir den genauen Pfad.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "я пришлю тебе точный путь.",
+          "startTime": 585.233,
+          "endTime": 587.183,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 232,
+          "sentence": "Das wäre super,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Это было бы здорово,",
+          "startTime": 588.633,
+          "endTime": 589.583,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 233,
+          "sentence": "dann kann ich gleich anfangen.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "тогда я смогу сразу начать.",
+          "startTime": 590.133,
+          "endTime": 591.533,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 234,
+          "sentence": "Ich leite dir auch die Checkliste von Frau Moser weiter,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Я ещё перешлю тебе чек-лист от госпожи Мозер,",
+          "startTime": 592.483,
+          "endTime": 595.933,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 235,
+          "sentence": "da steht genau drin,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "там точно написано,",
+          "startTime": 596.283,
+          "endTime": 597.683,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 236,
+          "sentence": "was alles dokumentiert werden muß.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "что именно нужно задокументировать.",
+          "startTime": 597.983,
+          "endTime": 600.333,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 237,
+          "sentence": "Sehr hilfreich,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Очень полезно,",
+          "startTime": 601.733,
+          "endTime": 602.583,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 238,
+          "sentence": "danke dir.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "спасибо тебе.",
+          "startTime": 602.683,
+          "endTime": 603.233,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 239,
+          "sentence": "Dann weiß ich,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Тогда я буду знать,",
+          "startTime": 604.183,
+          "endTime": 604.983,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 240,
+          "sentence": "worauf ich achten muß.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "на что мне нужно обратить внимание.",
+          "startTime": 605.033,
+          "endTime": 606.283,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 241,
+          "sentence": "Kein Problem.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Без проблем.",
+          "startTime": 607.183,
+          "endTime": 608.033,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 242,
+          "sentence": "Wenn du Fragen hast,",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Если у тебя будут вопросы,",
+          "startTime": 609.511,
+          "endTime": 611.011,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 243,
+          "sentence": "bin ich im Lager.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "я буду на складе.",
+          "startTime": 611.411,
+          "endTime": 612.411,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 244,
+          "sentence": "Einfach kurz rüberkommen.",
+          "person": "04:A",
+          "personName": "Lukas",
+          "translationRu": "Просто подойди туда на минутку.",
+          "startTime": 613.861,
+          "endTime": 615.611,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 245,
+          "sentence": "Mach ich.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Хорошо, так и сделаю.",
+          "startTime": 617.061,
+          "endTime": 617.911,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 246,
+          "sentence": "Bis später,",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "До позже,",
+          "startTime": 618.111,
+          "endTime": 618.711,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 247,
+          "sentence": "Lukas.",
+          "person": "04:B",
+          "personName": "Jana",
+          "translationRu": "Лукас.",
+          "startTime": 618.811,
+          "endTime": 619.261,
+          "matrixPartID": "d06-m04"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 510.509,
+          "endTime": 619.261
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d06-m01",
+          "startTime": 510.509,
+          "endTime": 538.908,
+          "durationSeconds": 28.399,
+          "audioRanges": [
+            {
+              "startTime": 510.509,
+              "endTime": 538.908
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m02",
+          "startTime": 538.908,
+          "endTime": 569.345,
+          "durationSeconds": 30.437,
+          "audioRanges": [
+            {
+              "startTime": 538.908,
+              "endTime": 569.345
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m03",
+          "startTime": 569.345,
+          "endTime": 592.008,
+          "durationSeconds": 22.663,
+          "audioRanges": [
+            {
+              "startTime": 569.345,
+              "endTime": 592.008
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m04",
+          "startTime": 592.008,
+          "endTime": 619.261,
+          "durationSeconds": 27.253,
+          "audioRanges": [
+            {
+              "startTime": 592.008,
+              "endTime": 619.261
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d07",
+      "dialogName": "Диалог 7",
+      "dialogDescription": "Изменение графика смен на следующую неделю.",
+      "startTime": 637.302,
+      "endTime": 696.034,
+      "sentences": [
+        {
+          "segmentID": 249,
+          "sentence": "Hallo,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Привет,",
+          "startTime": 637.302,
+          "endTime": 637.602,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 250,
+          "sentence": "Tim,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Тим,",
+          "startTime": 637.752,
+          "endTime": 637.952,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 251,
+          "sentence": "hast du die E mail von Frau Körner zur Schichtplanung nächste Woche schon gelesen?",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "ты уже прочитал письмо от госпожи Кёрнер по поводу составления графика на следующую неделю?",
+          "startTime": 638.352,
+          "endTime": 641.952,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 252,
+          "sentence": "Hi,",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Привет,",
+          "startTime": 642.502,
+          "endTime": 642.752,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 253,
+          "sentence": "Nina!\" \"Nein, noch nicht.\" \"Ich war den ganzen Vormittag in der Werkstatt.\" \"Was gibt's denn?",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Нина! «Нет, ещё нет». «Я всё утро был в мастерской». «Что случилось?»",
+          "startTime": 642.852,
+          "endTime": 649.052,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 254,
+          "sentence": "Sie hat den Dienstplan noch mal geändert,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Она ещё раз изменила график смен,",
+          "startTime": 649.902,
+          "endTime": 652.002,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 255,
+          "sentence": "weil zwei Kolleg innen krank gemeldet sind.",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "потому что двое коллег сообщили, что заболели.",
+          "startTime": 652.302,
+          "endTime": 654.252,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 256,
+          "sentence": "Oje,",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Ой,",
+          "startTime": 654.902,
+          "endTime": 655.252,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 257,
+          "sentence": "und wer springt ein?",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "и кто подменит?",
+          "startTime": 655.452,
+          "endTime": 656.302,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 258,
+          "sentence": "Du bist am Dienstag und Freitag zusätzlich eingetragen worden.",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Тебя дополнительно поставили на вторник и пятницу.",
+          "startTime": 657.154,
+          "endTime": 660.554,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 259,
+          "sentence": "Hm,",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Хм,",
+          "startTime": 661.154,
+          "endTime": 661.454,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 260,
+          "sentence": "Dienstag ist schwierig; ich habe da schon einen Arzttermin.",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "со вторником сложно; у меня тогда уже записан визит к врачу.",
+          "startTime": 661.804,
+          "endTime": 665.204,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 261,
+          "sentence": "Dann gib ihr das am besten gleich Bescheid,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Тогда лучше сразу сообщи ей,",
+          "startTime": 666.054,
+          "endTime": 668.054,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 262,
+          "sentence": "vielleicht kann jemand anderes übernehmen.",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "возможно, кто-то другой сможет подменить.",
+          "startTime": 668.354,
+          "endTime": 669.904,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 263,
+          "sentence": "Gute Idee.",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Хорошая идея.",
+          "startTime": 670.604,
+          "endTime": 671.154,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 264,
+          "sentence": "Und was ist mit Freitag?",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "А что насчёт пятницы?",
+          "startTime": 671.404,
+          "endTime": 672.704,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 265,
+          "sentence": "Da hast du eigentlich frei,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Тогда у тебя, вообще-то, выходной,",
+          "startTime": 674.004,
+          "endTime": 675.154,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 266,
+          "sentence": "aber es geht nur um den Vormittag.",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "но речь только о первой половине дня.",
+          "startTime": 675.454,
+          "endTime": 677.154,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 267,
+          "sentence": "Okay,",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Ладно,",
+          "startTime": 677.704,
+          "endTime": 678.054,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 268,
+          "sentence": "das bekomme ich hin.",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "я с этим справлюсь.",
+          "startTime": 678.154,
+          "endTime": 679.004,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 269,
+          "sentence": "Ich verschiebe einfach meinen Wocheneinkauf.",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Я просто перенесу свои еженедельные покупки.",
+          "startTime": 679.404,
+          "endTime": 681.604,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 270,
+          "sentence": "Super,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Отлично,",
+          "startTime": 682.584,
+          "endTime": 683.034,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 271,
+          "sentence": "danke dir!",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "спасибо тебе!",
+          "startTime": 683.234,
+          "endTime": 683.734,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 272,
+          "sentence": "Und sag Frau Koerner gleich,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "И сразу скажи госпоже Кёрнер,",
+          "startTime": 684.934,
+          "endTime": 686.284,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 273,
+          "sentence": "was am Dienstag Sache ist.",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "что там с вторником.",
+          "startTime": 686.534,
+          "endTime": 687.934,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 274,
+          "sentence": "Mache ich,",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "Сделаю,",
+          "startTime": 688.584,
+          "endTime": 689.234,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 275,
+          "sentence": "sonst gibt's wieder Chaos im Plan!",
+          "person": "05:C",
+          "personName": "Tim",
+          "translationRu": "а то снова будет хаос в графике!",
+          "startTime": 689.634,
+          "endTime": 691.384,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 276,
+          "sentence": "Eben,",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "Вот именно,",
+          "startTime": 692.834,
+          "endTime": 693.134,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 277,
+          "sentence": "wir müssen das diesmal besser koordinieren.",
+          "person": "05:B",
+          "personName": "Nina",
+          "translationRu": "нам на этот раз нужно лучше это скоординировать.",
+          "startTime": 693.984,
+          "endTime": 696.034,
+          "matrixPartID": "d07-m02"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 637.302,
+          "endTime": 696.034
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d07-m01",
+          "startTime": 637.302,
+          "endTime": 670.254,
+          "durationSeconds": 32.952,
+          "audioRanges": [
+            {
+              "startTime": 637.302,
+              "endTime": 670.254
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d07-m02",
+          "startTime": 670.254,
+          "endTime": 696.034,
+          "durationSeconds": 25.78,
+          "audioRanges": [
+            {
+              "startTime": 670.254,
+              "endTime": 696.034
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d08",
+      "dialogName": "Диалог 8",
+      "dialogDescription": "Подготовка материалов для встречи с клиентом.",
+      "startTime": 712.838,
+      "endTime": 778.382,
+      "sentences": [
+        {
+          "segmentID": 279,
+          "sentence": "Frau Lenz,",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Госпожа Ленз,",
+          "startTime": 712.838,
+          "endTime": 713.538,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 280,
+          "sentence": "haben Sie die Unterlagen für das Kundengespräch morgen vorbereitet?",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "вы подготовили документы к завтрашней встрече с клиентом?",
+          "startTime": 713.638,
+          "endTime": 717.288,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 281,
+          "sentence": "Ja,",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "Да,",
+          "startTime": 717.988,
+          "endTime": 718.338,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 282,
+          "sentence": "Herr Peters,",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "господин Петерс,",
+          "startTime": 718.488,
+          "endTime": 719.238,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 283,
+          "sentence": "ich bin fast fertig,",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "я почти закончила,",
+          "startTime": 719.838,
+          "endTime": 721.288,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 284,
+          "sentence": "es fehlen nur noch zwei Preislisten vom Lieferanten.",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "не хватает только двух прайс-листов от поставщика.",
+          "startTime": 721.738,
+          "endTime": 725.088,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 285,
+          "sentence": "Haben Sie die schon angefordert?",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Вы уже их запросили?",
+          "startTime": 725.938,
+          "endTime": 727.488,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 286,
+          "sentence": "Ja,",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "Да,",
+          "startTime": 728.388,
+          "endTime": 728.688,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 287,
+          "sentence": "gestern Nachmittag.",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "вчера днем.",
+          "startTime": 728.988,
+          "endTime": 730.238,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 288,
+          "sentence": "Ich hoffe,",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "Надеюсь,",
+          "startTime": 730.838,
+          "endTime": 731.338,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 289,
+          "sentence": "sie kommen noch heute!",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "они еще сегодня придут!",
+          "startTime": 731.538,
+          "endTime": 732.838,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 290,
+          "sentence": "Wenn nicht,",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Если нет,",
+          "startTime": 733.588,
+          "endTime": 734.138,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 291,
+          "sentence": "haben wir ein Problem.",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "у нас проблема.",
+          "startTime": 734.238,
+          "endTime": 735.238,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 292,
+          "sentence": "Der Kunde will ein konkretes Angebot sehen.",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Клиент хочет увидеть конкретное предложение.",
+          "startTime": 736.188,
+          "endTime": 738.688,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 293,
+          "sentence": "Ich weiß; ich rufe gleich noch mal beim Lieferanten an.",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "Знаю; я сейчас же еще раз позвоню поставщику.",
+          "startTime": 739.394,
+          "endTime": 743.894,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 294,
+          "sentence": "Gut,",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Хорошо,",
+          "startTime": 744.644,
+          "endTime": 745.094,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 295,
+          "sentence": "und denken Sie bitte daran,",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "и пожалуйста, не забудьте,",
+          "startTime": 745.394,
+          "endTime": 747.144,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 296,
+          "sentence": "auch die alten Rechnungen mitzubringen für den Vergleich.",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "также принести старые счета для сравнения.",
+          "startTime": 747.444,
+          "endTime": 750.594,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 297,
+          "sentence": "Ih habe ich schon vorbereitet.",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "Их я уже подготовила.",
+          "startTime": 751.594,
+          "endTime": 753.694,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 298,
+          "sentence": "Sie liegen in einem separaten Ordner.",
+          "person": "05:B",
+          "personName": "Frau Lenz",
+          "translationRu": "Они лежат в отдельной папке.",
+          "startTime": 754.444,
+          "endTime": 756.944,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 299,
+          "sentence": "Sehr gut; wissen Sie,",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Очень хорошо; вы знаете,",
+          "startTime": 757.744,
+          "endTime": 759.244,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 300,
+          "sentence": "ob jemand aus dem Technikteam mitkommt?",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "кто-нибудь из технической команды пойдет с вами?",
+          "startTime": 759.294,
+          "endTime": 761.494,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 301,
+          "sentence": "Ja,",
+          "person": "05:D",
+          "personName": "Herr Möller",
+          "translationRu": "Да,",
+          "startTime": 762.082,
+          "endTime": 762.682,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 302,
+          "sentence": "Herr Möller kommt mit,",
+          "person": "05:D",
+          "personName": "Herr Möller",
+          "translationRu": "господин Мёллер идет с нами,",
+          "startTime": 762.832,
+          "endTime": 764.182,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 303,
+          "sentence": "er kennt die technischen Details besser als ich.",
+          "person": "05:D",
+          "personName": "Herr Möller",
+          "translationRu": "он знает технические детали лучше, чем я.",
+          "startTime": 764.682,
+          "endTime": 767.832,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 304,
+          "sentence": "Perfekt; dann haben wir gute Chancen, den Auftrag zu bekommen.",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Отлично; тогда у нас хорошие шансы получить заказ.",
+          "startTime": 769.482,
+          "endTime": 773.132,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 305,
+          "sentence": "Hoffentlich,",
+          "person": "05:D",
+          "personName": "Herr Möller",
+          "translationRu": "Надеюсь,",
+          "startTime": 774.032,
+          "endTime": 774.732,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 306,
+          "sentence": "ich gebe mein Bestes.",
+          "person": "05:D",
+          "personName": "Herr Möller",
+          "translationRu": "я сделаю все возможное.",
+          "startTime": 775.282,
+          "endTime": 776.732,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 307,
+          "sentence": "Ich zähle auf Sie.",
+          "person": "05:C",
+          "personName": "Herr Peters",
+          "translationRu": "Я рассчитываю на вас.",
+          "startTime": 777.432,
+          "endTime": 778.382,
+          "matrixPartID": "d08-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 712.838,
+          "endTime": 778.382
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d08-m01",
+          "startTime": 712.838,
+          "endTime": 733.213,
+          "durationSeconds": 20.375,
+          "audioRanges": [
+            {
+              "startTime": 712.838,
+              "endTime": 733.213
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d08-m02",
+          "startTime": 733.213,
+          "endTime": 757.344,
+          "durationSeconds": 24.131,
+          "audioRanges": [
+            {
+              "startTime": 733.213,
+              "endTime": 757.344
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d08-m03",
+          "startTime": 757.344,
+          "endTime": 778.382,
+          "durationSeconds": 21.038,
+          "audioRanges": [
+            {
+              "startTime": 757.344,
+              "endTime": 778.382
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d09",
+      "dialogName": "Диалог 9",
+      "dialogDescription": "Готовят отчет по проекту устойчивости.",
+      "startTime": 794.742,
+      "endTime": 858.904,
+      "sentences": [
+        {
+          "segmentID": 309,
+          "sentence": "Hallo Jonas,",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Привет, Йонас,",
+          "startTime": 794.742,
+          "endTime": 795.742,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 310,
+          "sentence": "du bist heute aber früh dran.",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "а ты сегодня рано пришёл.",
+          "startTime": 796.192,
+          "endTime": 798.242,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 311,
+          "sentence": "Ja,",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Да,",
+          "startTime": 799.142,
+          "endTime": 799.342,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 312,
+          "sentence": "Lara,",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Лара,",
+          "startTime": 799.492,
+          "endTime": 799.692,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 313,
+          "sentence": "ich wollte den Projektbericht fertig machen,",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "я хотел закончить отчёт по проекту,",
+          "startTime": 799.842,
+          "endTime": 802.192,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 314,
+          "sentence": "bevor der Trubel losgeht.",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "пока не началась суматоха.",
+          "startTime": 802.342,
+          "endTime": 803.942,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 315,
+          "sentence": "Du meinst den Bericht für das neue Nachhaltigkeitskonzept?",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Ты имеешь в виду отчёт по новой концепции устойчивого развития?",
+          "startTime": 804.842,
+          "endTime": 809.192,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 316,
+          "sentence": "Genau.\" Frau Siebert hat mich gestern gebeten, das bis heute Mittag abzugeben.",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Именно. Госпожа Зиберт вчера попросила меня сдать это до сегодняшнего полудня.",
+          "startTime": 810.092,
+          "endTime": 814.942,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 317,
+          "sentence": "And-hast du schon alles zusammen?",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "И... у тебя уже всё готово?",
+          "startTime": 815.872,
+          "endTime": 818.422,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 318,
+          "sentence": "Fast; ich war mir bei den Zahlen aus dem letzten Quartal nicht ganz sicher.",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Почти; я не был до конца уверен в цифрах за последний квартал.",
+          "startTime": 819.422,
+          "endTime": 824.322,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 319,
+          "sentence": "Dann nimm doch meine Excel Tabelle.",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Тогда возьми мою таблицу Excel.",
+          "startTime": 825.322,
+          "endTime": 827.922,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 320,
+          "sentence": "Ich habe die Daten letzte Woche aktualisiert.",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Я обновила данные на прошлой неделе.",
+          "startTime": 828.722,
+          "endTime": 831.922,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 321,
+          "sentence": "Echt?",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Правда?",
+          "startTime": 832.822,
+          "endTime": 833.272,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 322,
+          "sentence": "Das wäre super.",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Это было бы здорово.",
+          "startTime": 833.572,
+          "endTime": 834.722,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 323,
+          "sentence": "Kannst du sie mir gleich schicken?",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Можешь сразу отправить мне её?",
+          "startTime": 835.372,
+          "endTime": 836.772,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 324,
+          "sentence": "Klar!",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Конечно!",
+          "startTime": 837.622,
+          "endTime": 838.172,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 325,
+          "sentence": "Willst du auch die Grafiken dazu?",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Тебе ещё и графики к ней нужны?",
+          "startTime": 838.972,
+          "endTime": 841.322,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 326,
+          "sentence": "Ja,",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Да,",
+          "startTime": 842.204,
+          "endTime": 842.554,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 327,
+          "sentence": "bitte,",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "пожалуйста,",
+          "startTime": 842.604,
+          "endTime": 842.904,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 328,
+          "sentence": "dann kann ich Alles in den Bericht übernehmen.",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "тогда я смогу всё перенести в отчёт.",
+          "startTime": 843.404,
+          "endTime": 845.504,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 329,
+          "sentence": "Kein Problem.",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Без проблем.",
+          "startTime": 846.304,
+          "endTime": 847.404,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 330,
+          "sentence": "Gib mir fünf Minuten.",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "Дай мне пять минут.",
+          "startTime": 848.104,
+          "endTime": 849.854,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 331,
+          "sentence": "Du rettest mir echt den Vormittag.",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Ты реально спасаешь мне утро.",
+          "startTime": 850.854,
+          "endTime": 853.054,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 332,
+          "sentence": "Dafür bringst du mir später einen Kaffee mit,",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "А за это потом принесёшь мне кофе,",
+          "startTime": 853.854,
+          "endTime": 856.904,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 333,
+          "sentence": "okay?",
+          "person": "06:B",
+          "personName": "Lara",
+          "translationRu": "ладно?",
+          "startTime": 857.254,
+          "endTime": 857.504,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 334,
+          "sentence": "Deo!",
+          "person": "06:A",
+          "personName": "Jonas",
+          "translationRu": "Пока!",
+          "startTime": 858.404,
+          "endTime": 858.904,
+          "matrixPartID": "d09-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 794.742,
+          "endTime": 858.904
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d09-m01",
+          "startTime": 794.742,
+          "endTime": 815.407,
+          "durationSeconds": 20.665,
+          "audioRanges": [
+            {
+              "startTime": 794.742,
+              "endTime": 815.407
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m02",
+          "startTime": 815.407,
+          "endTime": 835.047,
+          "durationSeconds": 19.64,
+          "audioRanges": [
+            {
+              "startTime": 815.407,
+              "endTime": 835.047
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m03",
+          "startTime": 835.047,
+          "endTime": 858.904,
+          "durationSeconds": 23.857,
+          "audioRanges": [
+            {
+              "startTime": 835.047,
+              "endTime": 858.904
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dialogShortID": "d10",
+      "dialogName": "Диалог 10",
+      "dialogDescription": "Проблема с новой системой учета времени.",
+      "startTime": 875.57,
+      "endTime": 954.142,
+      "sentences": [
+        {
+          "segmentID": 336,
+          "sentence": "Hallo,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Здравствуйте,",
+          "startTime": 875.57,
+          "endTime": 875.92,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 337,
+          "sentence": "Frau Kramer!",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Госпожа Крамер!",
+          "startTime": 876.02,
+          "endTime": 876.62,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 338,
+          "sentence": "Ich wollte fragen,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Я хотел спросить,",
+          "startTime": 877.27,
+          "endTime": 878.27,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 339,
+          "sentence": "ob Sie mir beim neuen Zeiterfassungssystem helfen können.",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "не могли бы вы помочь мне с новой системой учета рабочего времени.",
+          "startTime": 879.02,
+          "endTime": 882.17,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 340,
+          "sentence": "Natürlich,",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Конечно,",
+          "startTime": 883.12,
+          "endTime": 884.02,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 341,
+          "sentence": "Herr Blume.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "господин Блюме.",
+          "startTime": 884.32,
+          "endTime": 885.07,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 342,
+          "sentence": "Worum geht's genau?",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Что именно случилось?",
+          "startTime": 886.42,
+          "endTime": 887.77,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 343,
+          "sentence": "Ich habe gestern meine Stunden eingetragen,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Я вчера внес свои часы,",
+          "startTime": 889.37,
+          "endTime": 891.77,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 344,
+          "sentence": "aber sie werden im System nicht angezeigt.",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "но они не отображаются в системе.",
+          "startTime": 891.92,
+          "endTime": 894.22,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 345,
+          "sentence": "Haben Sie auf Speichern geklickt?",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Вы нажали «Сохранить»?",
+          "startTime": 895.228,
+          "endTime": 897.628,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 346,
+          "sentence": "Das wird gerne mal vergessen.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Об этом часто забывают.",
+          "startTime": 898.578,
+          "endTime": 900.778,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 347,
+          "sentence": "Ja,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Да,",
+          "startTime": 902.228,
+          "endTime": 902.728,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 348,
+          "sentence": "ganz sicher,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "совершенно точно,",
+          "startTime": 902.778,
+          "endTime": 903.328,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 349,
+          "sentence": "ich habe sogar die Seite noch mal neu geladen.",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "я даже еще раз обновил страницу.",
+          "startTime": 903.878,
+          "endTime": 905.978,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 350,
+          "sentence": "Dann schauen wir gleich gemeinsam rein.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Тогда сейчас посмотрим вместе.",
+          "startTime": 906.978,
+          "endTime": 909.378,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 351,
+          "sentence": "Haben Sie jetzt kurz Zeit?",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "У вас сейчас есть немного времени?",
+          "startTime": 910.728,
+          "endTime": 912.778,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 352,
+          "sentence": "Ja,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Да,",
+          "startTime": 914.278,
+          "endTime": 914.478,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 353,
+          "sentence": "ich habe gerade Pause.",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "я сейчас на перерыве.",
+          "startTime": 914.528,
+          "endTime": 915.628,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 354,
+          "sentence": "Gut.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Хорошо.",
+          "startTime": 917.328,
+          "endTime": 917.728,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 355,
+          "sentence": "Vielleicht ist es ein technischer Fehler; das hatten wir letzte Woche schon einmal.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Возможно, это техническая ошибка; у нас такое уже было на прошлой неделе.",
+          "startTime": 919.118,
+          "endTime": 924.518,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 356,
+          "sentence": "Okay; und wenn meine Stunden nicht drin sind,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Хорошо; а если мои часы не попадут в систему,",
+          "startTime": 925.918,
+          "endTime": 929.168,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 357,
+          "sentence": "was passiert dann mit meiner Abrechnung?",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "что тогда будет с моим расчетом?",
+          "startTime": 929.668,
+          "endTime": 931.768,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 358,
+          "sentence": "Keine Sorge,",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Не волнуйтесь,",
+          "startTime": 932.668,
+          "endTime": 933.668,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 359,
+          "sentence": "wir können das manuell nachtragen.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "мы можем внести их вручную.",
+          "startTime": 934.068,
+          "endTime": 936.518,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 360,
+          "sentence": "Wichtig ist nur,",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Главное только,",
+          "startTime": 937.918,
+          "endTime": 939.268,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 361,
+          "sentence": "daß Sie es melden.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "чтобы вы об этом сообщили.",
+          "startTime": 939.618,
+          "endTime": 940.818,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 362,
+          "sentence": "Alles klar.\" Dann bin ich beruhigt.",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Понятно.\" Тогда я спокоен.",
+          "startTime": 942.418,
+          "endTime": 944.568,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 363,
+          "sentence": "Kommen Sie gleich mit in mein Bureau?",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Пойдемте сразу со мной в мой кабинет?",
+          "startTime": 945.692,
+          "endTime": 947.842,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 364,
+          "sentence": "Dann lösen wir das.",
+          "person": "06:B",
+          "personName": "Frau Kramer",
+          "translationRu": "Тогда мы это решим.",
+          "startTime": 949.042,
+          "endTime": 950.592,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 365,
+          "sentence": "Ja, gerne,",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "Да, с удовольствием,",
+          "startTime": 952.092,
+          "endTime": 952.842,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 366,
+          "sentence": "danke für Ihre Hilfe!",
+          "person": "06:A",
+          "personName": "Herr Blume",
+          "translationRu": "спасибо за вашу помощь!",
+          "startTime": 953.192,
+          "endTime": 954.142,
+          "matrixPartID": "d10-m03"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 875.57,
+          "endTime": 954.142
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d10-m01",
+          "startTime": 875.57,
+          "endTime": 894.724,
+          "durationSeconds": 19.154,
+          "audioRanges": [
+            {
+              "startTime": 875.57,
+              "endTime": 894.724
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d10-m02",
+          "startTime": 894.724,
+          "endTime": 925.218,
+          "durationSeconds": 30.494,
+          "audioRanges": [
+            {
+              "startTime": 894.724,
+              "endTime": 925.218
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d10-m03",
+          "startTime": 925.218,
+          "endTime": 954.142,
+          "durationSeconds": 28.924,
+          "audioRanges": [
+            {
+              "startTime": 925.218,
+              "endTime": 954.142
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

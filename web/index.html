@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Матрицы для тренировки немецкого на слух.">
+  <title>Матрица</title>
+  <link rel="icon" href="./icons/matrix-192.png">
+  <link rel="apple-touch-icon" href="./icons/matrix-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#library">
+        <img src="./icons/matrix-192.png" alt="" width="44" height="44">
+        <span><strong>Матрица</strong><small>Немецкий на слух</small></span>
+      </a>
+      <nav id="navigation" aria-label="Библиотека"></nav>
+    </aside>
+    <div class="workspace">
+      <nav id="breadcrumbs" class="breadcrumbs" aria-label="Путь к записи"></nav>
+      <main id="main" tabindex="-1">
+        <p class="notice" role="status">Загружаем библиотеку…</p>
+        <noscript>Для открытия библиотеки и управления звуком включите JavaScript.</noscript>
+      </main>
+    </div>
+  </div>
+  <section id="mini-player" class="mini-player" aria-label="Проигрыватель" hidden>
+    <div class="mini-inner">
+      <div id="mini-icon" class="mini-icon" aria-hidden="true"></div>
+      <div class="mini-info">
+        <a id="mini-title" href="#library"></a>
+        <small id="mini-status"></small>
+      </div>
+      <progress id="progress" max="1" value="0" aria-label="Позиция в записи"></progress>
+      <button id="resume" class="control-button" type="button" hidden>Продолжить</button>
+      <button id="stop" class="control-button stop-button" type="button">Стоп</button>
+    </div>
+  </section>
+  <p id="playback-message" class="playback-message" role="status" hidden></p>
+  <audio id="audio" preload="none" loop></audio>
+</body>
+</html>

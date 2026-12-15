@@ -1,0 +1,1545 @@
+{
+  "sourceMp3": "/Users/KonstantinK/Desktop/Projects/Matrix/source_mp3/BerufB1/Hören 2.mp3",
+  "dialogs": [],
+  "statements": [
+    {
+      "statementShortID": "s01",
+      "topic": "Инструктаж по безопасности",
+      "taskLabel": "Beispiel",
+      "startTime": 59.976,
+      "endTime": 87.656,
+      "sentences": [
+        {
+          "segmentID": 9,
+          "sentence": "Also bevor ich überhaupt anfangen konnte,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Итак, прежде чем я вообще смог начать,",
+          "startTime": 59.976,
+          "endTime": 62.526
+        },
+        {
+          "segmentID": 10,
+          "sentence": "musste ich an einer Einweisung teilnehmen.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "мне нужно было пройти инструктаж.",
+          "startTime": 63.126,
+          "endTime": 65.576
+        },
+        {
+          "segmentID": 11,
+          "sentence": "Da hat mir mein Teamleiter genau erklärt,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Там мой руководитель группы мне точно объяснил,",
+          "startTime": 66.376,
+          "endTime": 69.026
+        },
+        {
+          "segmentID": 12,
+          "sentence": "wie die neue Verpackungsmaschine funktioniert.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "как работает новая упаковочная машина.",
+          "startTime": 69.476,
+          "endTime": 72.176
+        },
+        {
+          "segmentID": 13,
+          "sentence": "Es ging nicht nur um die Bedienung, sondern vor allem darum,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Речь шла не только об управлении, но прежде всего о том,",
+          "startTime": 72.876,
+          "endTime": 76.226
+        },
+        {
+          "segmentID": 14,
+          "sentence": "wie ich mich schützen kann.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "как я могу себя защитить.",
+          "startTime": 76.676,
+          "endTime": 77.926
+        },
+        {
+          "segmentID": 15,
+          "sentence": "Zum Beispiel wo der Notausschalter ist oder was ich bei einer Störung tun soll.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Например, где находится аварийный выключатель или что я должен делать при неисправности.",
+          "startTime": 78.676,
+          "endTime": 83.476
+        },
+        {
+          "segmentID": 16,
+          "sentence": "Ohne diese Einführung hätte ich gar nicht loslegen dürfen.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Без этого вводного инструктажа мне вообще не разрешили бы приступить к работе.",
+          "startTime": 84.056,
+          "endTime": 87.656
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 59.976,
+          "endTime": 87.656
+        }
+      ]
+    },
+    {
+      "statementShortID": "s02",
+      "topic": "Инструктаж по безопасности",
+      "taskLabel": "30",
+      "startTime": 103.206,
+      "endTime": 133.512,
+      "sentences": [
+        {
+          "segmentID": 18,
+          "sentence": "Bei uns gibt es jedes Jahr eine Pflichtveranstaltung zur Arbeitssicherheit.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "У нас каждый год проводится обязательное мероприятие по технике безопасности.",
+          "startTime": 103.206,
+          "endTime": 108.106
+        },
+        {
+          "segmentID": 19,
+          "sentence": "Alle Mitarbeitenden müssen teilnehmen,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Все сотрудники должны участвовать,",
+          "startTime": 110.612,
+          "endTime": 113.412
+        },
+        {
+          "segmentID": 20,
+          "sentence": "egal ob sie neu sind oder schon lange dabei.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "неважно, новенькие они или работают уже давно.",
+          "startTime": 113.812,
+          "endTime": 116.862
+        },
+        {
+          "segmentID": 21,
+          "sentence": "Dort werden aktuelle Vorschriften erklärt und wir machen kleine Übungen,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Там объясняют актуальные правила, и мы выполняем небольшие упражнения,",
+          "startTime": 117.512,
+          "endTime": 122.262
+        },
+        {
+          "segmentID": 22,
+          "sentence": "zum Beispiel,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "например,",
+          "startTime": 122.762,
+          "endTime": 123.512
+        },
+        {
+          "segmentID": 23,
+          "sentence": "wie man sich bei einem Brand verhält.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "как вести себя при пожаре.",
+          "startTime": 124.012,
+          "endTime": 125.962
+        },
+        {
+          "segmentID": 24,
+          "sentence": "Am Ende unterschreibt man,",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "В конце подписывают,",
+          "startTime": 127.262,
+          "endTime": 128.962
+        },
+        {
+          "segmentID": 25,
+          "sentence": "dass man teilgenommen hat.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "что ты принял участие.",
+          "startTime": 129.062,
+          "endTime": 130.612
+        },
+        {
+          "segmentID": 26,
+          "sentence": "Das ist eine offizielle Unterweisung.",
+          "person": "01:B",
+          "personName": null,
+          "translationRu": "Это официальный инструктаж.",
+          "startTime": 131.012,
+          "endTime": 133.512
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 103.206,
+          "endTime": 133.512
+        }
+      ]
+    },
+    {
+      "statementShortID": "s03",
+      "topic": "Инструктаж по безопасности",
+      "taskLabel": "31",
+      "startTime": 154.94,
+      "endTime": 177.97,
+      "sentences": [
+        {
+          "segmentID": 28,
+          "sentence": "Letzte Woche war jemand vom Arbeitsschutz im Lager.",
+          "person": "01:C",
+          "personName": null,
+          "translationRu": "На прошлой неделе в складе был кто-то из службы охраны труда.",
+          "startTime": 154.94,
+          "endTime": 158.14
+        },
+        {
+          "segmentID": 29,
+          "sentence": "Er hat genau kontrolliert, ob wir unsere Helme und Sicherheitsschuhe tragen und ob die Notausgänge frei sind.",
+          "person": "01:C",
+          "personName": null,
+          "translationRu": "Он тщательно проверил, носим ли мы каски и защитную обувь и свободны ли аварийные выходы.",
+          "startTime": 158.94,
+          "endTime": 165.74
+        },
+        {
+          "segmentID": 30,
+          "sentence": "Solche Überprüfungen gibt es bei uns regelmäßig,",
+          "person": "01:C",
+          "personName": null,
+          "translationRu": "Такие проверки у нас бывают регулярно,",
+          "startTime": 167.22,
+          "endTime": 170.32
+        },
+        {
+          "segmentID": 31,
+          "sentence": "manchmal angekündigt, manchmal überraschend.",
+          "person": "01:C",
+          "personName": null,
+          "translationRu": "иногда заранее объявленные, иногда внезапные.",
+          "startTime": 170.92,
+          "endTime": 174.02
+        },
+        {
+          "segmentID": 32,
+          "sentence": "Wenn etwas nicht stimmt, müssen wir das sofort verbessern.",
+          "person": "01:C",
+          "personName": null,
+          "translationRu": "Если что-то не в порядке, мы должны немедленно это исправить.",
+          "startTime": 174.87,
+          "endTime": 177.97
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 154.94,
+          "endTime": 177.97
+        }
+      ]
+    },
+    {
+      "statementShortID": "s04",
+      "topic": "Паузы на работе",
+      "taskLabel": "Beispiel",
+      "startTime": 238.981,
+      "endTime": 274.205,
+      "sentences": [
+        {
+          "segmentID": 36,
+          "sentence": "Bei uns in der Produktion gelten ganz genaue Vorgaben, wann Pause gemacht wird.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "У нас на производстве действуют очень точные правила, когда делается перерыв.",
+          "startTime": 238.981,
+          "endTime": 244.781
+        },
+        {
+          "segmentID": 37,
+          "sentence": "Morgens um halb zehn ist die erste Pause,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Утром в половине десятого — первый перерыв,",
+          "startTime": 245.481,
+          "endTime": 248.131
+        },
+        {
+          "segmentID": 38,
+          "sentence": "die dauert fünfzehn Minuten,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "он длится пятнадцать минут,",
+          "startTime": 248.581,
+          "endTime": 250.031
+        },
+        {
+          "segmentID": 39,
+          "sentence": "und mittags ist dann die große Pause von zwölf bis halb eins.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "а в обед потом большой перерыв — с двенадцати до половины первого.",
+          "startTime": 250.781,
+          "endTime": 254.581
+        },
+        {
+          "segmentID": 40,
+          "sentence": "Alle Mitarbeitenden in der Schicht machen gleichzeitig Pause.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Все сотрудники в смене делают перерыв одновременно.",
+          "startTime": 255.381,
+          "endTime": 258.931
+        },
+        {
+          "segmentID": 41,
+          "sentence": "Sonst funktioniert der Ablauf nicht.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Иначе процесс не будет работать.",
+          "startTime": 259.855,
+          "endTime": 262.255
+        },
+        {
+          "segmentID": 42,
+          "sentence": "Das ist so organisiert,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Это организовано так,",
+          "startTime": 262.755,
+          "endTime": 264.705
+        },
+        {
+          "segmentID": 43,
+          "sentence": "damit es keine Störungen im Produktionsprozess gibt.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "чтобы не было сбоев в производственном процессе.",
+          "startTime": 265.205,
+          "endTime": 268.605
+        },
+        {
+          "segmentID": 44,
+          "sentence": "Wer sich nicht daran hält,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Кто этого не соблюдает,",
+          "startTime": 269.355,
+          "endTime": 270.755
+        },
+        {
+          "segmentID": 45,
+          "sentence": "bekommt schnell eine Rückmeldung vom Schichtleiter.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "быстро получает замечание от сменного руководителя.",
+          "startTime": 271.355,
+          "endTime": 274.205
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 238.981,
+          "endTime": 274.205
+        }
+      ]
+    },
+    {
+      "statementShortID": "s05",
+      "topic": "Паузы на работе",
+      "taskLabel": "30",
+      "startTime": 300.199,
+      "endTime": 333.487,
+      "sentences": [
+        {
+          "segmentID": 47,
+          "sentence": "Ich arbeite im Büro,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Я работаю в офисе,",
+          "startTime": 300.199,
+          "endTime": 301.549
+        },
+        {
+          "segmentID": 48,
+          "sentence": "und dort läuft das mit den Pausen ganz anders.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "и там с перерывами всё совсем по-другому.",
+          "startTime": 302.049,
+          "endTime": 304.649
+        },
+        {
+          "segmentID": 49,
+          "sentence": "Es gibt keine festen Zeiten,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Нет фиксированного времени,",
+          "startTime": 305.249,
+          "endTime": 307.099
+        },
+        {
+          "segmentID": 50,
+          "sentence": "sondern wir dürfen unsere Pausen relativ flexibel gestalten.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "а мы можем организовывать свои перерывы довольно гибко.",
+          "startTime": 307.749,
+          "endTime": 311.749
+        },
+        {
+          "segmentID": 51,
+          "sentence": "Wichtig ist nur,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Важно только,",
+          "startTime": 312.687,
+          "endTime": 313.837
+        },
+        {
+          "segmentID": 52,
+          "sentence": "dass wir uns mit den Kolleginnen und Kollegen im Team absprechen,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "чтобы мы согласовывали это с коллегами в команде,",
+          "startTime": 313.937,
+          "endTime": 317.337
+        },
+        {
+          "segmentID": 53,
+          "sentence": "damit nicht alle gleichzeitig weg sind.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "чтобы не все уходили одновременно.",
+          "startTime": 317.937,
+          "endTime": 320.337
+        },
+        {
+          "segmentID": 54,
+          "sentence": "Ich mache zum Beispiel gern erst gegen halb eins eine kleine Pause,",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Например, я люблю делать небольшой перерыв только примерно в половине первого,",
+          "startTime": 321.337,
+          "endTime": 325.887
+        },
+        {
+          "segmentID": 55,
+          "sentence": "andere gehen schon um elf.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "другие уже идут в одиннадцать.",
+          "startTime": 326.187,
+          "endTime": 327.787
+        },
+        {
+          "segmentID": 56,
+          "sentence": "Hauptsache die Arbeitszeit und Pausenzeit werden korrekt dokumentiert.",
+          "person": "02:B",
+          "personName": null,
+          "translationRu": "Главное, чтобы рабочее время и время перерывов были правильно задокументированы.",
+          "startTime": 328.737,
+          "endTime": 333.487
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 300.199,
+          "endTime": 333.487
+        }
+      ]
+    },
+    {
+      "statementShortID": "s06",
+      "topic": "Паузы на работе",
+      "taskLabel": "31",
+      "startTime": 353.928,
+      "endTime": 386.826,
+      "sentences": [
+        {
+          "segmentID": 59,
+          "sentence": "Bei einer Schulung zur Arbeitssicherheit hat uns unser vorgesetzter neulich noch mal an eine wichtige Regel erinnert:",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "Недавно на инструктаже по технике безопасности наш руководитель ещё раз напомнил нам важное правило:",
+          "startTime": 353.928,
+          "endTime": 361.128
+        },
+        {
+          "segmentID": 60,
+          "sentence": "Wer länger als sechs Stunden arbeitet,",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "Кто работает дольше шести часов,",
+          "startTime": 362.128,
+          "endTime": 364.278
+        },
+        {
+          "segmentID": 61,
+          "sentence": "muss eine Pause machen.",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "тот обязан сделать перерыв.",
+          "startTime": 364.478,
+          "endTime": 365.778
+        },
+        {
+          "segmentID": 62,
+          "sentence": "Das ist gesetzlich so vorgeschrieben.",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "Это предусмотрено законом.",
+          "startTime": 366.478,
+          "endTime": 368.528
+        },
+        {
+          "segmentID": 63,
+          "sentence": "Man darf also nicht einfach durcharbeiten,",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "То есть нельзя просто работать без перерыва,",
+          "startTime": 371.026,
+          "endTime": 373.576
+        },
+        {
+          "segmentID": 64,
+          "sentence": "selbst wenn man es möchte.",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "даже если этого хочется.",
+          "startTime": 373.976,
+          "endTime": 375.476
+        },
+        {
+          "segmentID": 65,
+          "sentence": "Es geht darum,",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "Речь идёт о том,",
+          "startTime": 376.176,
+          "endTime": 377.076
+        },
+        {
+          "segmentID": 66,
+          "sentence": "die Konzentration zu erhalten und die Gesundheit zu schützen.",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "чтобы сохранять концентрацию и защищать здоровье.",
+          "startTime": 377.176,
+          "endTime": 381.026
+        },
+        {
+          "segmentID": 67,
+          "sentence": "Ich finde das sinnvoll,",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "Я считаю, что это разумно,",
+          "startTime": 381.776,
+          "endTime": 383.076
+        },
+        {
+          "segmentID": 68,
+          "sentence": "weil man sich danach wirklich wieder besser konzentrieren kann.",
+          "person": "03:B",
+          "personName": null,
+          "translationRu": "потому что после этого действительно снова лучше можешь сосредоточиться.",
+          "startTime": 383.426,
+          "endTime": 386.826
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 353.928,
+          "endTime": 386.826
+        }
+      ]
+    },
+    {
+      "statementShortID": "s07",
+      "topic": "Гибкий график",
+      "taskLabel": "Beispiel",
+      "startTime": 449.816,
+      "endTime": 484.682,
+      "sentences": [
+        {
+          "segmentID": 72,
+          "sentence": "Ich arbeite im Kundenservice und bei uns gibt es Gleitzeit.",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "Я работаю в службе поддержки клиентов, и у нас есть гибкий график.",
+          "startTime": 449.816,
+          "endTime": 454.516
+        },
+        {
+          "segmentID": 73,
+          "sentence": "Das heißt,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "Это значит,",
+          "startTime": 455.216,
+          "endTime": 455.766
+        },
+        {
+          "segmentID": 74,
+          "sentence": "ich kann morgens zwischen sieben und neun Uhr anfangen,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "я могу начинать утром между семью и девятью часами,",
+          "startTime": 456.216,
+          "endTime": 459.466
+        },
+        {
+          "segmentID": 75,
+          "sentence": "je nachdem wie es passt.",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "в зависимости от того, как удобно.",
+          "startTime": 460.316,
+          "endTime": 461.866
+        },
+        {
+          "segmentID": 76,
+          "sentence": "Aber von zehn bis 15 Uhr muss ich da sein,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "Но с десяти до 15 часов я должен быть на месте,",
+          "startTime": 462.416,
+          "endTime": 465.666
+        },
+        {
+          "segmentID": 77,
+          "sentence": "das ist die sogenannte Kernzeit.",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "это так называемое основное время.",
+          "startTime": 466.216,
+          "endTime": 468.316
+        },
+        {
+          "segmentID": 78,
+          "sentence": "In der Zeit müssen alle anwesend sein,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "В это время все должны присутствовать,",
+          "startTime": 468.882,
+          "endTime": 471.532
+        },
+        {
+          "segmentID": 79,
+          "sentence": "damit wir genug Leute für Telefonate und Besprechungen haben.",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "чтобы у нас было достаточно людей для звонков и совещаний.",
+          "startTime": 472.082,
+          "endTime": 475.882
+        },
+        {
+          "segmentID": 80,
+          "sentence": "Ich finde das super,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "Я считаю, что это отлично,",
+          "startTime": 476.632,
+          "endTime": 477.732
+        },
+        {
+          "segmentID": 81,
+          "sentence": "weil ich dadurch meinen Tag besser planen kann,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "потому что так я могу лучше планировать свой день,",
+          "startTime": 478.232,
+          "endTime": 480.732
+        },
+        {
+          "segmentID": 82,
+          "sentence": "vor allem,",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "особенно,",
+          "startTime": 481.232,
+          "endTime": 481.782
+        },
+        {
+          "segmentID": 83,
+          "sentence": "wenn ich morgens mal einen Arzttermin habe.",
+          "person": "03:C",
+          "personName": null,
+          "translationRu": "если у меня утром вдруг запись к врачу.",
+          "startTime": 482.282,
+          "endTime": 484.682
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 449.816,
+          "endTime": 484.682
+        }
+      ]
+    },
+    {
+      "statementShortID": "s08",
+      "topic": "Гибкий график",
+      "taskLabel": "30",
+      "startTime": 508.2,
+      "endTime": 541.736,
+      "sentences": [
+        {
+          "segmentID": 85,
+          "sentence": "Ich bin in der Produktion,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Я работаю в производстве,",
+          "startTime": 508.2,
+          "endTime": 509.75
+        },
+        {
+          "segmentID": 86,
+          "sentence": "und wir arbeiten im Schichtsystem.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "и мы работаем посменно.",
+          "startTime": 510.2,
+          "endTime": 512.1
+        },
+        {
+          "segmentID": 87,
+          "sentence": "Eine Woche habe ich Frühschicht,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Одну неделю у меня ранняя смена,",
+          "startTime": 513.45,
+          "endTime": 515.4
+        },
+        {
+          "segmentID": 88,
+          "sentence": "da fange ich um sechs Uhr morgens an,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "тогда я начинаю в шесть утра,",
+          "startTime": 515.95,
+          "endTime": 518.2
+        },
+        {
+          "segmentID": 89,
+          "sentence": "und in der nächsten Woche dann Spätschicht bis zweiundzwanzig Uhr.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "а на следующей неделе — вечерняя смена до двадцати двух часов.",
+          "startTime": 518.85,
+          "endTime": 522.75
+        },
+        {
+          "segmentID": 90,
+          "sentence": "Das wechselt jede Woche; auch manchmal am Wochen-ende; am Anfang war das ganz schön anstrengend,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Это меняется каждую неделю; иногда даже на выходных; вначале это было довольно тяжело,",
+          "startTime": 525.136,
+          "endTime": 532.686
+        },
+        {
+          "segmentID": 91,
+          "sentence": "aber mittlerweile habe ich mich daran gewöhnt.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "но теперь я к этому привык.",
+          "startTime": 533.236,
+          "endTime": 536.036
+        },
+        {
+          "segmentID": 92,
+          "sentence": "Wichtig ist nur,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Важно только,",
+          "startTime": 536.786,
+          "endTime": 537.786
+        },
+        {
+          "segmentID": 93,
+          "sentence": "daß man genug Schlaf bekommt und sich gut organisiert.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "чтобы высыпаться и хорошо организовывать себя.",
+          "startTime": 538.236,
+          "endTime": 541.736
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 508.2,
+          "endTime": 541.736
+        }
+      ]
+    },
+    {
+      "statementShortID": "s09",
+      "topic": "Гибкий график",
+      "taskLabel": "31",
+      "startTime": 559.928,
+      "endTime": 588.736,
+      "sentences": [
+        {
+          "segmentID": 95,
+          "sentence": "Ich bin im IT-Bereich tätig,",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "Я работаю в сфере IT,",
+          "startTime": 559.928,
+          "endTime": 561.828
+        },
+        {
+          "segmentID": 95,
+          "sentence": "Ich bin im IT-Bereich tätig,",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "Я работаю в сфере ИТ,",
+          "startTime": 559.928,
+          "endTime": 561.828
+        },
+        {
+          "segmentID": 96,
+          "sentence": "und da geht vieles online.",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "и там многое делается онлайн.",
+          "startTime": 561.978,
+          "endTime": 563.478
+        },
+        {
+          "segmentID": 97,
+          "sentence": "Mein Chef hat mir angeboten,",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "Мой начальник предложил мне,",
+          "startTime": 564.228,
+          "endTime": 565.778
+        },
+        {
+          "segmentID": 98,
+          "sentence": "zwei Tage pro Woche im Homeoffice zu arbeiten.",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "работать два дня в неделю из дома.",
+          "startTime": 565.928,
+          "endTime": 569.028
+        },
+        {
+          "segmentID": 99,
+          "sentence": "Das ist praktisch! Besonders wenn ich konzentriert an etwas arbeiten muss oder weniger Meetings habe.",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "Это удобно! Особенно если мне нужно сосредоточенно над чем-то поработать или если у меня меньше совещаний.",
+          "startTime": 569.928,
+          "endTime": 576.178
+        },
+        {
+          "segmentID": 100,
+          "sentence": "Klar,",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "Конечно,",
+          "startTime": 577.336,
+          "endTime": 577.636
+        },
+        {
+          "segmentID": 101,
+          "sentence": "nicht jede Aufgabe lässt sich von zu Hause erledigen,",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "не каждую задачу можно выполнять из дома,",
+          "startTime": 577.986,
+          "endTime": 581.136
+        },
+        {
+          "segmentID": 102,
+          "sentence": "aber bei vielen Projekten klappt das problemlos.",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "но со многими проектами это отлично получается.",
+          "startTime": 581.486,
+          "endTime": 584.636
+        },
+        {
+          "segmentID": 103,
+          "sentence": "Man braucht natürlich gutes Internet und muss erreichbar sein.",
+          "person": "04:D",
+          "personName": null,
+          "translationRu": "Конечно, нужен хороший интернет, и нужно быть на связи.",
+          "startTime": 585.286,
+          "endTime": 588.736
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 559.928,
+          "endTime": 588.736
+        }
+      ]
+    },
+    {
+      "statementShortID": "s10",
+      "topic": "Командная работа",
+      "taskLabel": "Beispiel",
+      "startTime": 653.618,
+      "endTime": 690.23,
+      "sentences": [
+        {
+          "segmentID": 107,
+          "sentence": "Ich finde,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Я считаю,",
+          "startTime": 653.618,
+          "endTime": 654.318
+        },
+        {
+          "segmentID": 108,
+          "sentence": "Teamarbeit kann nur dann wirklich funktionieren,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "командная работа может по-настоящему функционировать только тогда,",
+          "startTime": 654.868,
+          "endTime": 657.568
+        },
+        {
+          "segmentID": 109,
+          "sentence": "wenn man offen miteinander spricht.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "когда люди открыто разговаривают друг с другом.",
+          "startTime": 658.018,
+          "endTime": 659.968
+        },
+        {
+          "segmentID": 110,
+          "sentence": "In meinem Team läuft das zum Glück gut.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "В моей команде, к счастью, с этим всё хорошо.",
+          "startTime": 660.618,
+          "endTime": 663.368
+        },
+        {
+          "segmentID": 111,
+          "sentence": "Wenn jemand etwas nicht versteht oder Schwierigkeiten bei einer Aufgabe hat,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Если кто-то что-то не понимает или испытывает трудности с заданием,",
+          "startTime": 664.068,
+          "endTime": 668.518
+        },
+        {
+          "segmentID": 112,
+          "sentence": "Dann sagt er das,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "то он об этом говорит,",
+          "startTime": 668.88,
+          "endTime": 670.13
+        },
+        {
+          "segmentID": 113,
+          "sentence": "und die anderen helfen sofort.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "и остальные сразу помогают.",
+          "startTime": 670.73,
+          "endTime": 672.53
+        },
+        {
+          "segmentID": 114,
+          "sentence": "Wir versuchen ehrlich und respektvoll miteinander umzugehen,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Мы стараемся общаться друг с другом честно и уважительно,",
+          "startTime": 673.33,
+          "endTime": 677.23
+        },
+        {
+          "segmentID": 115,
+          "sentence": "und es ist völlig in Ordnung,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "и это совершенно нормально,",
+          "startTime": 677.78,
+          "endTime": 679.28
+        },
+        {
+          "segmentID": 116,
+          "sentence": "auch mal Kritik zu äußern,",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "иногда высказывать критику,",
+          "startTime": 679.63,
+          "endTime": 681.28
+        },
+        {
+          "segmentID": 117,
+          "sentence": "solange sie sachlich ist.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "если она по существу.",
+          "startTime": 681.58,
+          "endTime": 683.03
+        },
+        {
+          "segmentID": 118,
+          "sentence": "Ohne diese offene Kommunikation gäbe es sicher mehr Missverständnisse und unnötige Konflikte.",
+          "person": "04:B",
+          "personName": null,
+          "translationRu": "Без такого открытого общения наверняка было бы больше недоразумений и ненужных конфликтов.",
+          "startTime": 683.78,
+          "endTime": 690.23
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 653.618,
+          "endTime": 690.23
+        }
+      ]
+    },
+    {
+      "statementShortID": "s11",
+      "topic": "Командная работа",
+      "taskLabel": "30",
+      "startTime": 715.564,
+      "endTime": 750.398,
+      "sentences": [
+        {
+          "segmentID": 120,
+          "sentence": "Ich bin aktuell in einem bereichsübergreifenden Projekt eingesetzt,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "Сейчас я задействован в межотделочном проекте,",
+          "startTime": 715.564,
+          "endTime": 719.964
+        },
+        {
+          "segmentID": 121,
+          "sentence": "und das ist echt spannend.",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "и это правда интересно.",
+          "startTime": 720.064,
+          "endTime": 721.264
+        },
+        {
+          "segmentID": 122,
+          "sentence": "Da arbeiten Menschen aus der Technik,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "Там работают люди из технического отдела,",
+          "startTime": 722.714,
+          "endTime": 725.064
+        },
+        {
+          "segmentID": 123,
+          "sentence": "der Kundenbetreuung und dem Marketing zusammen.",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "из службы поддержки клиентов и маркетинга вместе.",
+          "startTime": 725.414,
+          "endTime": 728.214
+        },
+        {
+          "segmentID": 124,
+          "sentence": "Jeder bringt sein Fachwissen mit,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "Каждый приносит с собой свои профессиональные знания,",
+          "startTime": 729.598,
+          "endTime": 731.798
+        },
+        {
+          "segmentID": 125,
+          "sentence": "und das ist wirklich hilfreich,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "и это действительно помогает,",
+          "startTime": 732.248,
+          "endTime": 733.998
+        },
+        {
+          "segmentID": 126,
+          "sentence": "weil wir dadurch komplexe Probleme aus mehreren Perspektiven betrachten können.",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "потому что так мы можем рассматривать сложные проблемы с нескольких точек зрения.",
+          "startTime": 734.448,
+          "endTime": 739.398
+        },
+        {
+          "segmentID": 127,
+          "sentence": "Am Anfang war's gar nicht so einfach,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "Поначалу это было не так просто,",
+          "startTime": 740.348,
+          "endTime": 742.748
+        },
+        {
+          "segmentID": 128,
+          "sentence": "weil alle ganz unterschiedliche Arbeitsweisen hatten,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "потому что у всех были совершенно разные способы работы,",
+          "startTime": 742.898,
+          "endTime": 745.748
+        },
+        {
+          "segmentID": 129,
+          "sentence": "aber inzwischen klappt es gut,",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "но теперь это хорошо получается,",
+          "startTime": 746.348,
+          "endTime": 748.198
+        },
+        {
+          "segmentID": 130,
+          "sentence": "wir lernen auch viel voneinander.",
+          "person": "05:B",
+          "personName": null,
+          "translationRu": "мы также многому учимся друг у друга.",
+          "startTime": 748.648,
+          "endTime": 750.398
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 715.564,
+          "endTime": 750.398
+        }
+      ]
+    },
+    {
+      "statementShortID": "s12",
+      "topic": "Командная работа",
+      "taskLabel": "31",
+      "startTime": 769.942,
+      "endTime": 801.896,
+      "sentences": [
+        {
+          "segmentID": 132,
+          "sentence": "Bei uns hat jeder im Team ganz bestimmte Aufgabenbereiche.",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "У нас в команде у каждого есть вполне определённые обязанности.",
+          "startTime": 769.942,
+          "endTime": 773.542
+        },
+        {
+          "segmentID": 133,
+          "sentence": "Zum Beispiel ist Jana für die Bestellungen zuständig,",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "Например, Яна отвечает за заказы,",
+          "startTime": 774.142,
+          "endTime": 777.242
+        },
+        {
+          "segmentID": 134,
+          "sentence": "Markus macht die Qualitätskontrolle und ich kümmere mich um die Lieferpapiere.",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "Маркус занимается контролем качества, а я отвечаю за сопроводительные документы на поставку.",
+          "startTime": 777.992,
+          "endTime": 782.892
+        },
+        {
+          "segmentID": 135,
+          "sentence": "Trotzdem unterstützen wir uns gegenseitig.",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "Тем не менее мы поддерживаем друг друга.",
+          "startTime": 784.546,
+          "endTime": 787.096
+        },
+        {
+          "segmentID": 136,
+          "sentence": "Letzte Woche war Jana krank,",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "На прошлой неделе Яна болела,",
+          "startTime": 787.546,
+          "endTime": 789.596
+        },
+        {
+          "segmentID": 137,
+          "sentence": "und dann habe ich eben zusätzlich ihre Aufgaben übernommen.",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "и тогда я, конечно, взял на себя ещё и её обязанности.",
+          "startTime": 789.846,
+          "endTime": 793.196
+        },
+        {
+          "segmentID": 138,
+          "sentence": "Das ist bei uns ganz selbstverständlich.",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "У нас это само собой разумеется.",
+          "startTime": 793.996,
+          "endTime": 796.096
+        },
+        {
+          "segmentID": 139,
+          "sentence": "Wir sprechen uns ab und helfen,",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "Мы согласовываем действия и помогаем,",
+          "startTime": 796.746,
+          "endTime": 798.646
+        },
+        {
+          "segmentID": 140,
+          "sentence": "wo es nötig ist, damit alles reibungslos läuft.",
+          "person": "05:D",
+          "personName": null,
+          "translationRu": "где это нужно, чтобы всё шло без сбоев.",
+          "startTime": 798.796,
+          "endTime": 801.896
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 769.942,
+          "endTime": 801.896
+        }
+      ]
+    },
+    {
+      "statementShortID": "s13",
+      "topic": "Гигиена на работе",
+      "taskLabel": "Beispiel",
+      "startTime": 867.773,
+      "endTime": 908.429,
+      "sentences": [
+        {
+          "segmentID": 143,
+          "sentence": "In unserer Abteilung gibt es ganz klare Vorgaben,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "В нашем отделе есть очень чёткие требования,",
+          "startTime": 867.773,
+          "endTime": 871.373
+        },
+        {
+          "segmentID": 144,
+          "sentence": "was Hygiene betrifft.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "когда речь идёт о гигиене.",
+          "startTime": 871.773,
+          "endTime": 873.173
+        },
+        {
+          "segmentID": 145,
+          "sentence": "Direkt am Eingang hängt ein Plan mit den wichtigsten Regeln.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Прямо у входа висит план с самыми важными правилами.",
+          "startTime": 873.873,
+          "endTime": 877.323
+        },
+        {
+          "segmentID": 146,
+          "sentence": "Wann muss man sich die Hände waschen oder desinfizieren,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Когда нужно мыть или дезинфицировать руки,",
+          "startTime": 878.273,
+          "endTime": 881.373
+        },
+        {
+          "segmentID": 147,
+          "sentence": "welche Flächen müssen regelmäßig gereinigt werden und wie die Schutzkleidung zu tragen ist?",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "какие поверхности нужно регулярно очищать и как следует носить защитную одежду?",
+          "startTime": 881.923,
+          "endTime": 887.323
+        },
+        {
+          "segmentID": 148,
+          "sentence": "Dieser Hygieneplan wurde von der Leitung erstellt,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Этот план гигиены был составлен руководством,",
+          "startTime": 888.179,
+          "endTime": 891.479
+        },
+        {
+          "segmentID": 149,
+          "sentence": "und alle müssen sich daran halten.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "и все должны его соблюдать.",
+          "startTime": 892.129,
+          "endTime": 893.979
+        },
+        {
+          "segmentID": 150,
+          "sentence": "Neue Kolleginnen und Kollegen bekommen ihn gleich bei der Einarbeitung ausgehändigt.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Новые коллеги получают его сразу при вводном обучении.",
+          "startTime": 894.829,
+          "endTime": 900.279
+        },
+        {
+          "segmentID": 151,
+          "sentence": "Wer sich nicht daran hält,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Кто не соблюдает его,",
+          "startTime": 900.929,
+          "endTime": 902.379
+        },
+        {
+          "segmentID": 152,
+          "sentence": "bekommt eine Rückmeldung oder sogar eine Abmahnung.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "тот получает замечание или даже выговор.",
+          "startTime": 902.729,
+          "endTime": 905.929
+        },
+        {
+          "segmentID": 153,
+          "sentence": "Das wird wirklich ernst genommen.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "К этому относятся действительно серьёзно.",
+          "startTime": 906.779,
+          "endTime": 908.429
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 867.773,
+          "endTime": 908.429
+        }
+      ]
+    },
+    {
+      "statementShortID": "s14",
+      "topic": "Гигиена на работе",
+      "taskLabel": "30",
+      "startTime": 933.057,
+      "endTime": 969.973,
+      "sentences": [
+        {
+          "segmentID": 155,
+          "sentence": "Wir arbeiten im Lebensmittelbereich,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Мы работаем в сфере продуктов питания,",
+          "startTime": 933.057,
+          "endTime": 935.307
+        },
+        {
+          "segmentID": 156,
+          "sentence": "da ist Hygiene natürlich besonders wichtig.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "поэтому гигиена, конечно, особенно важна.",
+          "startTime": 935.607,
+          "endTime": 938.057
+        },
+        {
+          "segmentID": 157,
+          "sentence": "Deshalb tragen wir alle Schutzkleidung,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Поэтому мы все носим защитную одежду,",
+          "startTime": 939.157,
+          "endTime": 941.457
+        },
+        {
+          "segmentID": 158,
+          "sentence": "also weiße Kittel,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "то есть белые халаты,",
+          "startTime": 941.857,
+          "endTime": 943.207
+        },
+        {
+          "segmentID": 159,
+          "sentence": "Haarnetze und manchmal auch Handschuhe.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "сетки для волос, а иногда и перчатки.",
+          "startTime": 943.657,
+          "endTime": 946.307
+        },
+        {
+          "segmentID": 160,
+          "sentence": "Das schützt die Produkte,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Это защищает продукты,",
+          "startTime": 947.823,
+          "endTime": 949.623
+        },
+        {
+          "segmentID": 161,
+          "sentence": "aber auch uns; es wird streng kontrolliert, ob sich alle daran halten.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "но и нас; строго контролируется, соблюдают ли все это.",
+          "startTime": 949.923,
+          "endTime": 954.823
+        },
+        {
+          "segmentID": 162,
+          "sentence": "Einmal hat ein Kollege sein Haarnetz vergessen,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Однажды один коллега забыл сетку для волос,",
+          "startTime": 955.773,
+          "endTime": 958.723
+        },
+        {
+          "segmentID": 163,
+          "sentence": "und da musste er sofort den Bereich verlassen,",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "и тогда ему пришлось сразу покинуть зону,",
+          "startTime": 959.273,
+          "endTime": 962.123
+        },
+        {
+          "segmentID": 164,
+          "sentence": "bis er vollständig umgezogen war.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "пока он полностью не переоделся.",
+          "startTime": 962.573,
+          "endTime": 964.773
+        },
+        {
+          "segmentID": 165,
+          "sentence": "Ich finde das völlig in Ordnung:",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "Я считаю, что это совершенно нормально:",
+          "startTime": 965.523,
+          "endTime": 967.573
+        },
+        {
+          "segmentID": 166,
+          "sentence": "Hygiene geht einfach vor.",
+          "person": "06:B",
+          "personName": null,
+          "translationRu": "гигиена просто важнее всего.",
+          "startTime": 968.173,
+          "endTime": 969.973
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 933.057,
+          "endTime": 969.973
+        }
+      ]
+    },
+    {
+      "statementShortID": "s15",
+      "topic": "Гигиена на работе",
+      "taskLabel": "31",
+      "startTime": 989.501,
+      "endTime": 1018.443,
+      "sentences": [
+        {
+          "segmentID": 168,
+          "sentence": "Zweimal im Jahr nehmen wir an einer Hygieneschulung teil.",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "Два раза в год мы участвуем в обучении по гигиене.",
+          "startTime": 989.501,
+          "endTime": 992.601
+        },
+        {
+          "segmentID": 169,
+          "sentence": "Dabei geht es nicht nur um das Händewaschen oder Desinfizieren,",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "Там речь идёт не только о мытье или дезинфекции рук,",
+          "startTime": 993.351,
+          "endTime": 997.001
+        },
+        {
+          "segmentID": 170,
+          "sentence": "sondern auch um den richtigen Umgang mit Arbeitsmitteln und Reinigungsmitteln.",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "но и о правильном обращении с рабочими инструментами и чистящими средствами.",
+          "startTime": 997.451,
+          "endTime": 1002.001
+        },
+        {
+          "segmentID": 171,
+          "sentence": "Eine Fachkraft erklärt uns dann alles genau und gibt auch praktische Tipps.",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "Специалист тогда подробно всё нам объясняет и даёт практические советы.",
+          "startTime": 1002.601,
+          "endTime": 1007.351
+        },
+        {
+          "segmentID": 172,
+          "sentence": "Nach der Schulung unterschreibt jeder,",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "После обучения каждый расписывается,",
+          "startTime": 1008.143,
+          "endTime": 1010.293
+        },
+        {
+          "segmentID": 173,
+          "sentence": "dass er die Inhalte verstanden hat.",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "что он понял содержание.",
+          "startTime": 1010.443,
+          "endTime": 1012.443
+        },
+        {
+          "segmentID": 174,
+          "sentence": "Ich finde das gut,",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "Я считаю, что это хорошо,",
+          "startTime": 1013.093,
+          "endTime": 1014.193
+        },
+        {
+          "segmentID": 175,
+          "sentence": "denn so sind alle auf dem neuesten Stand und es passieren weniger Fehler.",
+          "person": "06:D",
+          "personName": null,
+          "translationRu": "потому что так все в курсе последних изменений и происходит меньше ошибок.",
+          "startTime": 1014.393,
+          "endTime": 1018.443
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 989.501,
+          "endTime": 1018.443
+        }
+      ]
+    }
+  ]
+}

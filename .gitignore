@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 source_mp3
 .site/
+.DS_Store
