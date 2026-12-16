@@ -1,6 +1,7 @@
 import argparse
 import json
 import re
+from hashlib import sha256
 from pathlib import Path
 from shutil import copy2, copytree
 from unicodedata import normalize
@@ -31,9 +32,11 @@ def build_site(destination: Path) -> None:
                 filename = f"{part_id}.mp3"
                 audio = archive.parent / filename
                 part.pop("audioFile", None)
+                part.pop("audioVersion", None)
                 if audio.is_file():
                     copy2(audio, folder / filename)
                     part["audioFile"] = filename
+                    part["audioVersion"] = sha256(audio.read_bytes()).hexdigest()[:12]
                     clip_count += 1
 
         write_json(folder / "dialogs.json", {"dialogs": dialogs, "statements": statements})

@@ -9,8 +9,8 @@
   <link rel="icon" href="./icons/matrix-192.png">
   <link rel="apple-touch-icon" href="./icons/matrix-192.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=3">
+  <script type="module" src="./app.js?v=3"></script>
 </head>
 <body>
   <div class="layout">
@@ -32,7 +32,7 @@
   <dialog id="reader" aria-labelledby="reader-title">
     <div class="reader-toolbar">
       <h2 id="reader-title"></h2>
-      <button id="reader-resume" class="reader-button" type="button" hidden>Продолжить</button>
+      <button id="reader-resume" class="reader-button" type="button" aria-label="Продолжить" hidden>▶</button>
       <button id="reader-stop" class="reader-button" type="button" hidden>Стоп</button>
       <button id="reader-close" class="reader-button" type="button" aria-label="Закрыть весь текст" autofocus>×</button>
     </div>

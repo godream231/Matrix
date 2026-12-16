@@ -308,7 +308,10 @@ def _write_matrix_audio(
 def _encode_matrix_part(
     ffmpeg: str, source: Path, destination: Path, ranges: list[AudioRange]
 ) -> None:
-    first_start = ranges[0]["startTime"]
+    first_start = max(0, ranges[0]["startTime"] - 0.5)
+    last_end = ranges[-1]["endTime"] + 0.5
+    # Decode some preceding MP3 frames before retaining the first samples.
+    seek_start = max(0, first_start - 1)
     filters = []
     if len(ranges) > 1:
         inputs = [f"[input{index}]" for index in range(len(ranges))]
@@ -318,11 +321,11 @@ def _encode_matrix_part(
 
     clips = []
     for index, (input_label, interval) in enumerate(zip(inputs, ranges)):
-        start = interval["startTime"] - first_start
-        end = interval["endTime"] - first_start
+        start = first_start if index == 0 else interval["startTime"]
+        end = last_end if index == len(ranges) - 1 else interval["endTime"]
         output_label = f"[clip{index}]"
         filters.append(
-            f"{input_label}atrim=start={start:.9f}:end={end:.9f},"
+            f"{input_label}atrim=start={start - seek_start:.9f}:end={end - seek_start:.9f},"
             f"asetpts=PTS-STARTPTS{output_label}"
         )
         clips.append(output_label)
@@ -331,15 +334,15 @@ def _encode_matrix_part(
     if len(clips) > 1:
         audio = "[joined]"
         filters.append(f"{''.join(clips)}concat=n={len(clips)}:v=0:a=1{audio}")
-    filters.append(f"{audio}adelay=2000:all=1,apad=pad_dur=2[padded]")
+    filters.append(f"{audio}apad=pad_dur=1[padded]")
 
     result = subprocess.run(
         [
             ffmpeg,
             "-nostdin",
             "-v", "error",
-            "-ss", f"{first_start:.9f}",
-            "-t", f"{ranges[-1]['endTime'] - first_start:.9f}",
+            "-ss", f"{seek_start:.9f}",
+            "-t", f"{last_end - seek_start:.9f}",
             "-i", str(source),
             "-filter_complex_threads", "1",
             "-filter_complex", ";".join(filters),

@@ -257,14 +257,14 @@ function renderDetail(recording, item) {
     const label = `Фрагмент ${index + 1}`;
     button.setAttribute("aria-label", `Слушать: ${label.toLowerCase()}`);
     button.append(play, repeat, el("strong", "", label), el("span", "duration",
-      part.audioFile ? duration(part.durationSeconds + 4) : "Аудио недоступно"));
+      part.audioFile ? duration(part.durationSeconds + 2) : "Аудио недоступно"));
     button.addEventListener("click", () => startPart(recording, item, part, index));
     list.append(button);
   }
   if (parts.length) panel.append(list);
   else panel.append(el("p", "notice", "Для этого текста пока нет аудиофрагментов."));
 
-  const transcript = el("section", "panel transcript-panel");
+  const transcript = el("section", "transcript-panel");
   transcript.hidden = true;
   const heading = el("div", "section-heading transcript-heading");
   const modes = el("div", "language-tabs");
@@ -278,10 +278,10 @@ function renderDetail(recording, item) {
     modes.append(button);
   }
   const rows = el("ol", "transcript-rows");
-  heading.append(el("h2", "transcript-title", "Текст"), modes);
+  heading.append(el("h2", "", "Текст"), modes);
   transcript.append(heading, rows);
   main.replaceChildren(titleBlock(item.title, item.description), panel, transcript);
-  view = { item, list, transcript, readerButton, modes, rows, language: "both" };
+  view = { item, list, transcript, heading, readerButton, modes, rows, language: "both" };
   const part = selected?.recording === recording && selected.item === item ? selected.part : null;
   if (part || !parts.some((entry) => entry.audioFile)) renderTranscript(part);
   updatePlayer();
@@ -367,6 +367,7 @@ async function renderRoute() {
 function openReader() {
   const fragment = selected?.item === view.item ? selected.label : "";
   readerTitle.textContent = [view.item.title, fragment].filter(Boolean).join(" · ");
+  readerTitle.after(view.modes);
   readerContent.append(view.transcript);
   reader.showModal();
   fitReader();
@@ -375,6 +376,7 @@ function openReader() {
 function closeReader() {
   reader.close();
   view.rows.style.removeProperty("--reader-font-size");
+  view.heading.append(view.modes);
   main.append(view.transcript);
   view.readerButton.focus({ preventScroll: true });
 }
@@ -383,7 +385,7 @@ function fitReader() {
   if (!reader.open) return;
   const { rows } = view;
   // Measure the bilingual text in the available viewport after layout.
-  const largest = window.matchMedia("(max-width: 680px)").matches ? 17 : 20;
+  const largest = window.matchMedia("(max-width: 680px)").matches ? 18 : 21;
   let low = 16;
   let high = largest * 2;
   let fitted = low;
@@ -405,8 +407,9 @@ function startPart(recording, item, part, index) {
   hidePlaybackMessage();
   selected = active = { recording, item, part, label };
   const archiveUrl = new URL(recording.path, site);
-  const url = new URL(encodeURIComponent(part.audioFile), archiveUrl).href;
-  if (audio.src !== url) audio.src = url;
+  const url = new URL(encodeURIComponent(part.audioFile), archiveUrl);
+  if (part.audioVersion) url.searchParams.set("v", part.audioVersion);
+  if (audio.src !== url.href) audio.src = url.href;
   requestPlay();
   renderTranscript(part);
   setMediaMetadata();
