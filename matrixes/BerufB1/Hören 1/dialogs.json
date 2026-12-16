@@ -4033,5 +4033,1479 @@
         }
       ]
     }
+  ],
+  "speechRanges": [
+    {
+      "startTime": 2.612,
+      "endTime": 6.612
+    },
+    {
+      "startTime": 7.312,
+      "endTime": 9.462
+    },
+    {
+      "startTime": 10.312,
+      "endTime": 12.162
+    },
+    {
+      "startTime": 12.562,
+      "endTime": 13.612
+    },
+    {
+      "startTime": 13.662,
+      "endTime": 14.062
+    },
+    {
+      "startTime": 14.412,
+      "endTime": 15.112
+    },
+    {
+      "startTime": 16.162,
+      "endTime": 19.562
+    },
+    {
+      "startTime": 20.512,
+      "endTime": 22.012
+    },
+    {
+      "startTime": 22.962,
+      "endTime": 23.962
+    },
+    {
+      "startTime": 26.462,
+      "endTime": 27.112
+    },
+    {
+      "startTime": 27.212,
+      "endTime": 27.412
+    },
+    {
+      "startTime": 28.398,
+      "endTime": 28.948
+    },
+    {
+      "startTime": 29.298,
+      "endTime": 31.698
+    },
+    {
+      "startTime": 33.098,
+      "endTime": 35.848
+    },
+    {
+      "startTime": 35.998,
+      "endTime": 37.498
+    },
+    {
+      "startTime": 37.648,
+      "endTime": 39.348
+    },
+    {
+      "startTime": 40.298,
+      "endTime": 41.348
+    },
+    {
+      "startTime": 41.948,
+      "endTime": 42.148
+    },
+    {
+      "startTime": 42.348,
+      "endTime": 48.548
+    },
+    {
+      "startTime": 48.998,
+      "endTime": 49.548
+    },
+    {
+      "startTime": 50.198,
+      "endTime": 54.998
+    },
+    {
+      "startTime": 56.348,
+      "endTime": 56.898
+    },
+    {
+      "startTime": 57.248,
+      "endTime": 59.648
+    },
+    {
+      "startTime": 60.098,
+      "endTime": 61.198
+    },
+    {
+      "startTime": 61.698,
+      "endTime": 63.848
+    },
+    {
+      "startTime": 63.948,
+      "endTime": 70.498
+    },
+    {
+      "startTime": 71.898,
+      "endTime": 72.298
+    },
+    {
+      "startTime": 72.698,
+      "endTime": 73.548
+    },
+    {
+      "startTime": 74.048,
+      "endTime": 74.998
+    },
+    {
+      "startTime": 75.448,
+      "endTime": 77.498
+    },
+    {
+      "startTime": 78.222,
+      "endTime": 78.522
+    },
+    {
+      "startTime": 78.722,
+      "endTime": 81.972
+    },
+    {
+      "startTime": 82.622,
+      "endTime": 84.622
+    },
+    {
+      "startTime": 85.572,
+      "endTime": 86.572
+    },
+    {
+      "startTime": 87.022,
+      "endTime": 89.222
+    },
+    {
+      "startTime": 89.622,
+      "endTime": 90.472
+    },
+    {
+      "startTime": 92.072,
+      "endTime": 92.872
+    },
+    {
+      "startTime": 93.272,
+      "endTime": 94.822
+    },
+    {
+      "startTime": 95.622,
+      "endTime": 96.772
+    },
+    {
+      "startTime": 97.172,
+      "endTime": 98.972
+    },
+    {
+      "startTime": 100.172,
+      "endTime": 100.822
+    },
+    {
+      "startTime": 101.522,
+      "endTime": 104.222
+    },
+    {
+      "startTime": 104.66,
+      "endTime": 108.36
+    },
+    {
+      "startTime": 108.76,
+      "endTime": 109.11
+    },
+    {
+      "startTime": 109.21,
+      "endTime": 109.41
+    },
+    {
+      "startTime": 119.11,
+      "endTime": 120.46
+    },
+    {
+      "startTime": 126.09,
+      "endTime": 126.44
+    },
+    {
+      "startTime": 126.59,
+      "endTime": 126.89
+    },
+    {
+      "startTime": 127.59,
+      "endTime": 129.44
+    },
+    {
+      "startTime": 130.34,
+      "endTime": 130.89
+    },
+    {
+      "startTime": 131.24,
+      "endTime": 131.39
+    },
+    {
+      "startTime": 131.49,
+      "endTime": 131.74
+    },
+    {
+      "startTime": 132.14,
+      "endTime": 132.99
+    },
+    {
+      "startTime": 133.09,
+      "endTime": 133.99
+    },
+    {
+      "startTime": 134.44,
+      "endTime": 135.94
+    },
+    {
+      "startTime": 136.54,
+      "endTime": 136.99
+    },
+    {
+      "startTime": 137.19,
+      "endTime": 139.24
+    },
+    {
+      "startTime": 139.34,
+      "endTime": 139.49
+    },
+    {
+      "startTime": 140.94,
+      "endTime": 141.29
+    },
+    {
+      "startTime": 142.44,
+      "endTime": 143.59
+    },
+    {
+      "startTime": 143.69,
+      "endTime": 144.69
+    },
+    {
+      "startTime": 144.79,
+      "endTime": 146.14
+    },
+    {
+      "startTime": 146.74,
+      "endTime": 147.34
+    },
+    {
+      "startTime": 147.74,
+      "endTime": 149.09
+    },
+    {
+      "startTime": 149.99,
+      "endTime": 152.29
+    },
+    {
+      "startTime": 153.66,
+      "endTime": 154.31
+    },
+    {
+      "startTime": 154.41,
+      "endTime": 157.16
+    },
+    {
+      "startTime": 157.71,
+      "endTime": 159.81
+    },
+    {
+      "startTime": 160.81,
+      "endTime": 162.36
+    },
+    {
+      "startTime": 163.36,
+      "endTime": 163.91
+    },
+    {
+      "startTime": 164.06,
+      "endTime": 164.31
+    },
+    {
+      "startTime": 164.86,
+      "endTime": 165.91
+    },
+    {
+      "startTime": 166.01,
+      "endTime": 169.11
+    },
+    {
+      "startTime": 169.61,
+      "endTime": 169.86
+    },
+    {
+      "startTime": 170.46,
+      "endTime": 172.71
+    },
+    {
+      "startTime": 173.91,
+      "endTime": 174.71
+    },
+    {
+      "startTime": 174.91,
+      "endTime": 175.66
+    },
+    {
+      "startTime": 175.76,
+      "endTime": 176.56
+    },
+    {
+      "startTime": 176.66,
+      "endTime": 178.46
+    },
+    {
+      "startTime": 179.598,
+      "endTime": 183.248
+    },
+    {
+      "startTime": 183.598,
+      "endTime": 185.798
+    },
+    {
+      "startTime": 186.698,
+      "endTime": 187.448
+    },
+    {
+      "startTime": 188.048,
+      "endTime": 192.198
+    },
+    {
+      "startTime": 192.848,
+      "endTime": 193.248
+    },
+    {
+      "startTime": 194.348,
+      "endTime": 197.598
+    },
+    {
+      "startTime": 198.348,
+      "endTime": 199.348
+    },
+    {
+      "startTime": 199.398,
+      "endTime": 200.098
+    },
+    {
+      "startTime": 201.048,
+      "endTime": 201.648
+    },
+    {
+      "startTime": 201.698,
+      "endTime": 201.898
+    },
+    {
+      "startTime": 202.648,
+      "endTime": 203.998
+    },
+    {
+      "startTime": 204.454,
+      "endTime": 205.354
+    },
+    {
+      "startTime": 206.154,
+      "endTime": 207.304
+    },
+    {
+      "startTime": 219.854,
+      "endTime": 221.054
+    },
+    {
+      "startTime": 224.304,
+      "endTime": 225.154
+    },
+    {
+      "startTime": 225.254,
+      "endTime": 226.554
+    },
+    {
+      "startTime": 227.354,
+      "endTime": 227.904
+    },
+    {
+      "startTime": 227.954,
+      "endTime": 228.154
+    },
+    {
+      "startTime": 228.254,
+      "endTime": 228.404
+    },
+    {
+      "startTime": 228.486,
+      "endTime": 229.386
+    },
+    {
+      "startTime": 229.936,
+      "endTime": 233.236
+    },
+    {
+      "startTime": 234.186,
+      "endTime": 234.686
+    },
+    {
+      "startTime": 234.836,
+      "endTime": 235.086
+    },
+    {
+      "startTime": 235.436,
+      "endTime": 236.936
+    },
+    {
+      "startTime": 236.986,
+      "endTime": 237.136
+    },
+    {
+      "startTime": 237.836,
+      "endTime": 238.236
+    },
+    {
+      "startTime": 238.936,
+      "endTime": 239.836
+    },
+    {
+      "startTime": 239.936,
+      "endTime": 242.086
+    },
+    {
+      "startTime": 242.986,
+      "endTime": 244.536
+    },
+    {
+      "startTime": 245.736,
+      "endTime": 247.586
+    },
+    {
+      "startTime": 247.786,
+      "endTime": 249.336
+    },
+    {
+      "startTime": 250.086,
+      "endTime": 252.736
+    },
+    {
+      "startTime": 252.986,
+      "endTime": 255.486
+    },
+    {
+      "startTime": 256.262,
+      "endTime": 258.612
+    },
+    {
+      "startTime": 259.112,
+      "endTime": 259.762
+    },
+    {
+      "startTime": 260.512,
+      "endTime": 261.612
+    },
+    {
+      "startTime": 261.712,
+      "endTime": 264.912
+    },
+    {
+      "startTime": 266.212,
+      "endTime": 266.462
+    },
+    {
+      "startTime": 266.812,
+      "endTime": 267.762
+    },
+    {
+      "startTime": 268.312,
+      "endTime": 270.812
+    },
+    {
+      "startTime": 270.912,
+      "endTime": 273.112
+    },
+    {
+      "startTime": 273.762,
+      "endTime": 274.112
+    },
+    {
+      "startTime": 274.562,
+      "endTime": 279.912
+    },
+    {
+      "startTime": 280.966,
+      "endTime": 282.566
+    },
+    {
+      "startTime": 282.616,
+      "endTime": 282.816
+    },
+    {
+      "startTime": 282.916,
+      "endTime": 284.066
+    },
+    {
+      "startTime": 284.616,
+      "endTime": 287.666
+    },
+    {
+      "startTime": 288.466,
+      "endTime": 289.916
+    },
+    {
+      "startTime": 301.773,
+      "endTime": 303.173
+    },
+    {
+      "startTime": 306.173,
+      "endTime": 306.973
+    },
+    {
+      "startTime": 307.123,
+      "endTime": 308.673
+    },
+    {
+      "startTime": 308.773,
+      "endTime": 309.823
+    },
+    {
+      "startTime": 310.373,
+      "endTime": 311.073
+    },
+    {
+      "startTime": 311.173,
+      "endTime": 312.373
+    },
+    {
+      "startTime": 312.673,
+      "endTime": 312.873
+    },
+    {
+      "startTime": 313.173,
+      "endTime": 314.173
+    },
+    {
+      "startTime": 315.073,
+      "endTime": 315.973
+    },
+    {
+      "startTime": 316.123,
+      "endTime": 316.873
+    },
+    {
+      "startTime": 317.123,
+      "endTime": 318.123
+    },
+    {
+      "startTime": 318.573,
+      "endTime": 320.323
+    },
+    {
+      "startTime": 321.173,
+      "endTime": 325.373
+    },
+    {
+      "startTime": 325.473,
+      "endTime": 326.623
+    },
+    {
+      "startTime": 327.023,
+      "endTime": 327.473
+    },
+    {
+      "startTime": 328.853,
+      "endTime": 332.353
+    },
+    {
+      "startTime": 333.703,
+      "endTime": 340.053
+    },
+    {
+      "startTime": 340.553,
+      "endTime": 341.503
+    },
+    {
+      "startTime": 342.353,
+      "endTime": 344.803
+    },
+    {
+      "startTime": 345.903,
+      "endTime": 349.453
+    },
+    {
+      "startTime": 349.953,
+      "endTime": 350.453
+    },
+    {
+      "startTime": 351.153,
+      "endTime": 352.353
+    },
+    {
+      "startTime": 353.343,
+      "endTime": 356.243
+    },
+    {
+      "startTime": 356.543,
+      "endTime": 357.743
+    },
+    {
+      "startTime": 357.843,
+      "endTime": 359.393
+    },
+    {
+      "startTime": 359.993,
+      "endTime": 360.243
+    },
+    {
+      "startTime": 360.693,
+      "endTime": 362.493
+    },
+    {
+      "startTime": 363.893,
+      "endTime": 364.243
+    },
+    {
+      "startTime": 364.793,
+      "endTime": 367.993
+    },
+    {
+      "startTime": 368.143,
+      "endTime": 369.593
+    },
+    {
+      "startTime": 370.343,
+      "endTime": 371.243
+    },
+    {
+      "startTime": 371.893,
+      "endTime": 374.643
+    },
+    {
+      "startTime": 375.893,
+      "endTime": 378.993
+    },
+    {
+      "startTime": 379.501,
+      "endTime": 381.201
+    },
+    {
+      "startTime": 381.301,
+      "endTime": 381.901
+    },
+    {
+      "startTime": 381.951,
+      "endTime": 384.251
+    },
+    {
+      "startTime": 394.201,
+      "endTime": 395.651
+    },
+    {
+      "startTime": 401.351,
+      "endTime": 401.651
+    },
+    {
+      "startTime": 401.801,
+      "endTime": 401.951
+    },
+    {
+      "startTime": 405.301,
+      "endTime": 408.951
+    },
+    {
+      "startTime": 410.601,
+      "endTime": 412.351
+    },
+    {
+      "startTime": 412.651,
+      "endTime": 414.801
+    },
+    {
+      "startTime": 415.651,
+      "endTime": 416.301
+    },
+    {
+      "startTime": 416.751,
+      "endTime": 417.051
+    },
+    {
+      "startTime": 417.401,
+      "endTime": 420.601
+    },
+    {
+      "startTime": 421.101,
+      "endTime": 424.001
+    },
+    {
+      "startTime": 424.251,
+      "endTime": 424.551
+    },
+    {
+      "startTime": 424.651,
+      "endTime": 425.551
+    },
+    {
+      "startTime": 426.251,
+      "endTime": 427.851
+    },
+    {
+      "startTime": 428.685,
+      "endTime": 437.485
+    },
+    {
+      "startTime": 437.985,
+      "endTime": 438.335
+    },
+    {
+      "startTime": 438.385,
+      "endTime": 438.685
+    },
+    {
+      "startTime": 439.585,
+      "endTime": 442.385
+    },
+    {
+      "startTime": 442.735,
+      "endTime": 445.485
+    },
+    {
+      "startTime": 446.485,
+      "endTime": 447.235
+    },
+    {
+      "startTime": 447.635,
+      "endTime": 448.335
+    },
+    {
+      "startTime": 448.585,
+      "endTime": 450.885
+    },
+    {
+      "startTime": 451.235,
+      "endTime": 452.585
+    },
+    {
+      "startTime": 452.985,
+      "endTime": 453.685
+    },
+    {
+      "startTime": 454.509,
+      "endTime": 457.959
+    },
+    {
+      "startTime": 459.259,
+      "endTime": 459.659
+    },
+    {
+      "startTime": 460.009,
+      "endTime": 463.309
+    },
+    {
+      "startTime": 463.459,
+      "endTime": 464.909
+    },
+    {
+      "startTime": 465.559,
+      "endTime": 467.309
+    },
+    {
+      "startTime": 467.409,
+      "endTime": 467.759
+    },
+    {
+      "startTime": 467.809,
+      "endTime": 469.109
+    },
+    {
+      "startTime": 470.109,
+      "endTime": 473.859
+    },
+    {
+      "startTime": 474.159,
+      "endTime": 475.659
+    },
+    {
+      "startTime": 476.059,
+      "endTime": 476.459
+    },
+    {
+      "startTime": 476.859,
+      "endTime": 479.609
+    },
+    {
+      "startTime": 480.629,
+      "endTime": 481.629
+    },
+    {
+      "startTime": 482.079,
+      "endTime": 482.879
+    },
+    {
+      "startTime": 483.129,
+      "endTime": 486.129
+    },
+    {
+      "startTime": 486.479,
+      "endTime": 487.179
+    },
+    {
+      "startTime": 487.879,
+      "endTime": 490.379
+    },
+    {
+      "startTime": 491.479,
+      "endTime": 492.179
+    },
+    {
+      "startTime": 492.679,
+      "endTime": 494.129
+    },
+    {
+      "startTime": 505.859,
+      "endTime": 507.459
+    },
+    {
+      "startTime": 510.509,
+      "endTime": 510.909
+    },
+    {
+      "startTime": 511.059,
+      "endTime": 511.609
+    },
+    {
+      "startTime": 512.059,
+      "endTime": 514.559
+    },
+    {
+      "startTime": 515.659,
+      "endTime": 516.059
+    },
+    {
+      "startTime": 516.359,
+      "endTime": 516.759
+    },
+    {
+      "startTime": 518.159,
+      "endTime": 519.359
+    },
+    {
+      "startTime": 520.659,
+      "endTime": 521.759
+    },
+    {
+      "startTime": 521.909,
+      "endTime": 525.259
+    },
+    {
+      "startTime": 526.159,
+      "endTime": 527.659
+    },
+    {
+      "startTime": 527.809,
+      "endTime": 529.909
+    },
+    {
+      "startTime": 530.883,
+      "endTime": 532.233
+    },
+    {
+      "startTime": 533.783,
+      "endTime": 535.733
+    },
+    {
+      "startTime": 536.033,
+      "endTime": 538.133
+    },
+    {
+      "startTime": 539.683,
+      "endTime": 546.983
+    },
+    {
+      "startTime": 547.833,
+      "endTime": 548.933
+    },
+    {
+      "startTime": 549.933,
+      "endTime": 550.583
+    },
+    {
+      "startTime": 550.883,
+      "endTime": 553.583
+    },
+    {
+      "startTime": 554.883,
+      "endTime": 557.233
+    },
+    {
+      "startTime": 558.795,
+      "endTime": 559.295
+    },
+    {
+      "startTime": 560.095,
+      "endTime": 562.445
+    },
+    {
+      "startTime": 563.345,
+      "endTime": 564.395
+    },
+    {
+      "startTime": 565.795,
+      "endTime": 568.545
+    },
+    {
+      "startTime": 570.145,
+      "endTime": 570.795
+    },
+    {
+      "startTime": 571.945,
+      "endTime": 574.795
+    },
+    {
+      "startTime": 576.095,
+      "endTime": 582.545
+    },
+    {
+      "startTime": 583.783,
+      "endTime": 584.933
+    },
+    {
+      "startTime": 585.233,
+      "endTime": 587.183
+    },
+    {
+      "startTime": 588.633,
+      "endTime": 589.583
+    },
+    {
+      "startTime": 590.133,
+      "endTime": 591.533
+    },
+    {
+      "startTime": 592.483,
+      "endTime": 595.933
+    },
+    {
+      "startTime": 596.283,
+      "endTime": 597.683
+    },
+    {
+      "startTime": 597.983,
+      "endTime": 600.333
+    },
+    {
+      "startTime": 601.733,
+      "endTime": 602.583
+    },
+    {
+      "startTime": 602.683,
+      "endTime": 603.233
+    },
+    {
+      "startTime": 604.183,
+      "endTime": 604.983
+    },
+    {
+      "startTime": 605.033,
+      "endTime": 606.283
+    },
+    {
+      "startTime": 607.183,
+      "endTime": 608.033
+    },
+    {
+      "startTime": 609.511,
+      "endTime": 611.011
+    },
+    {
+      "startTime": 611.411,
+      "endTime": 612.411
+    },
+    {
+      "startTime": 613.861,
+      "endTime": 615.611
+    },
+    {
+      "startTime": 617.061,
+      "endTime": 617.911
+    },
+    {
+      "startTime": 618.111,
+      "endTime": 618.711
+    },
+    {
+      "startTime": 618.811,
+      "endTime": 619.261
+    },
+    {
+      "startTime": 633.052,
+      "endTime": 634.552
+    },
+    {
+      "startTime": 637.302,
+      "endTime": 637.602
+    },
+    {
+      "startTime": 637.752,
+      "endTime": 637.952
+    },
+    {
+      "startTime": 638.352,
+      "endTime": 641.952
+    },
+    {
+      "startTime": 642.502,
+      "endTime": 642.752
+    },
+    {
+      "startTime": 642.852,
+      "endTime": 649.052
+    },
+    {
+      "startTime": 649.902,
+      "endTime": 652.002
+    },
+    {
+      "startTime": 652.302,
+      "endTime": 654.252
+    },
+    {
+      "startTime": 654.902,
+      "endTime": 655.252
+    },
+    {
+      "startTime": 655.452,
+      "endTime": 656.302
+    },
+    {
+      "startTime": 657.154,
+      "endTime": 660.554
+    },
+    {
+      "startTime": 661.154,
+      "endTime": 661.454
+    },
+    {
+      "startTime": 661.804,
+      "endTime": 665.204
+    },
+    {
+      "startTime": 666.054,
+      "endTime": 668.054
+    },
+    {
+      "startTime": 668.354,
+      "endTime": 669.904
+    },
+    {
+      "startTime": 670.604,
+      "endTime": 671.154
+    },
+    {
+      "startTime": 671.404,
+      "endTime": 672.704
+    },
+    {
+      "startTime": 674.004,
+      "endTime": 675.154
+    },
+    {
+      "startTime": 675.454,
+      "endTime": 677.154
+    },
+    {
+      "startTime": 677.704,
+      "endTime": 678.054
+    },
+    {
+      "startTime": 678.154,
+      "endTime": 679.004
+    },
+    {
+      "startTime": 679.404,
+      "endTime": 681.604
+    },
+    {
+      "startTime": 682.584,
+      "endTime": 683.034
+    },
+    {
+      "startTime": 683.234,
+      "endTime": 683.734
+    },
+    {
+      "startTime": 684.934,
+      "endTime": 686.284
+    },
+    {
+      "startTime": 686.534,
+      "endTime": 687.934
+    },
+    {
+      "startTime": 688.584,
+      "endTime": 689.234
+    },
+    {
+      "startTime": 689.634,
+      "endTime": 691.384
+    },
+    {
+      "startTime": 692.834,
+      "endTime": 693.134
+    },
+    {
+      "startTime": 693.984,
+      "endTime": 696.034
+    },
+    {
+      "startTime": 706.734,
+      "endTime": 708.284
+    },
+    {
+      "startTime": 712.838,
+      "endTime": 713.538
+    },
+    {
+      "startTime": 713.638,
+      "endTime": 717.288
+    },
+    {
+      "startTime": 717.988,
+      "endTime": 718.338
+    },
+    {
+      "startTime": 718.488,
+      "endTime": 719.238
+    },
+    {
+      "startTime": 719.838,
+      "endTime": 721.288
+    },
+    {
+      "startTime": 721.738,
+      "endTime": 725.088
+    },
+    {
+      "startTime": 725.938,
+      "endTime": 727.488
+    },
+    {
+      "startTime": 728.388,
+      "endTime": 728.688
+    },
+    {
+      "startTime": 728.988,
+      "endTime": 730.238
+    },
+    {
+      "startTime": 730.838,
+      "endTime": 731.338
+    },
+    {
+      "startTime": 731.538,
+      "endTime": 732.838
+    },
+    {
+      "startTime": 733.588,
+      "endTime": 734.138
+    },
+    {
+      "startTime": 734.238,
+      "endTime": 735.238
+    },
+    {
+      "startTime": 736.188,
+      "endTime": 738.688
+    },
+    {
+      "startTime": 739.394,
+      "endTime": 743.894
+    },
+    {
+      "startTime": 744.644,
+      "endTime": 745.094
+    },
+    {
+      "startTime": 745.394,
+      "endTime": 747.144
+    },
+    {
+      "startTime": 747.444,
+      "endTime": 750.594
+    },
+    {
+      "startTime": 751.594,
+      "endTime": 753.694
+    },
+    {
+      "startTime": 754.444,
+      "endTime": 756.944
+    },
+    {
+      "startTime": 757.744,
+      "endTime": 759.244
+    },
+    {
+      "startTime": 759.294,
+      "endTime": 761.494
+    },
+    {
+      "startTime": 762.082,
+      "endTime": 762.682
+    },
+    {
+      "startTime": 762.832,
+      "endTime": 764.182
+    },
+    {
+      "startTime": 764.682,
+      "endTime": 767.832
+    },
+    {
+      "startTime": 769.482,
+      "endTime": 773.132
+    },
+    {
+      "startTime": 774.032,
+      "endTime": 774.732
+    },
+    {
+      "startTime": 775.282,
+      "endTime": 776.732
+    },
+    {
+      "startTime": 777.432,
+      "endTime": 778.382
+    },
+    {
+      "startTime": 790.542,
+      "endTime": 792.042
+    },
+    {
+      "startTime": 794.742,
+      "endTime": 795.742
+    },
+    {
+      "startTime": 796.192,
+      "endTime": 798.242
+    },
+    {
+      "startTime": 799.142,
+      "endTime": 799.342
+    },
+    {
+      "startTime": 799.492,
+      "endTime": 799.692
+    },
+    {
+      "startTime": 799.842,
+      "endTime": 802.192
+    },
+    {
+      "startTime": 802.342,
+      "endTime": 803.942
+    },
+    {
+      "startTime": 804.842,
+      "endTime": 809.192
+    },
+    {
+      "startTime": 810.092,
+      "endTime": 814.942
+    },
+    {
+      "startTime": 815.872,
+      "endTime": 818.422
+    },
+    {
+      "startTime": 819.422,
+      "endTime": 824.322
+    },
+    {
+      "startTime": 825.322,
+      "endTime": 827.922
+    },
+    {
+      "startTime": 828.722,
+      "endTime": 831.922
+    },
+    {
+      "startTime": 832.822,
+      "endTime": 833.272
+    },
+    {
+      "startTime": 833.572,
+      "endTime": 834.722
+    },
+    {
+      "startTime": 835.372,
+      "endTime": 836.772
+    },
+    {
+      "startTime": 837.622,
+      "endTime": 838.172
+    },
+    {
+      "startTime": 838.972,
+      "endTime": 841.322
+    },
+    {
+      "startTime": 842.204,
+      "endTime": 842.554
+    },
+    {
+      "startTime": 842.604,
+      "endTime": 842.904
+    },
+    {
+      "startTime": 843.404,
+      "endTime": 845.504
+    },
+    {
+      "startTime": 846.304,
+      "endTime": 847.404
+    },
+    {
+      "startTime": 848.104,
+      "endTime": 849.854
+    },
+    {
+      "startTime": 850.854,
+      "endTime": 853.054
+    },
+    {
+      "startTime": 853.854,
+      "endTime": 856.904
+    },
+    {
+      "startTime": 857.254,
+      "endTime": 857.504
+    },
+    {
+      "startTime": 858.404,
+      "endTime": 858.904
+    },
+    {
+      "startTime": 870.77,
+      "endTime": 872.02
+    },
+    {
+      "startTime": 875.57,
+      "endTime": 875.92
+    },
+    {
+      "startTime": 876.02,
+      "endTime": 876.62
+    },
+    {
+      "startTime": 877.27,
+      "endTime": 878.27
+    },
+    {
+      "startTime": 879.02,
+      "endTime": 882.17
+    },
+    {
+      "startTime": 883.12,
+      "endTime": 884.02
+    },
+    {
+      "startTime": 884.32,
+      "endTime": 885.07
+    },
+    {
+      "startTime": 886.42,
+      "endTime": 887.77
+    },
+    {
+      "startTime": 889.37,
+      "endTime": 891.77
+    },
+    {
+      "startTime": 891.92,
+      "endTime": 894.22
+    },
+    {
+      "startTime": 895.228,
+      "endTime": 897.628
+    },
+    {
+      "startTime": 898.578,
+      "endTime": 900.778
+    },
+    {
+      "startTime": 902.228,
+      "endTime": 902.728
+    },
+    {
+      "startTime": 902.778,
+      "endTime": 903.328
+    },
+    {
+      "startTime": 903.878,
+      "endTime": 905.978
+    },
+    {
+      "startTime": 906.978,
+      "endTime": 909.378
+    },
+    {
+      "startTime": 910.728,
+      "endTime": 912.778
+    },
+    {
+      "startTime": 914.278,
+      "endTime": 914.478
+    },
+    {
+      "startTime": 914.528,
+      "endTime": 915.628
+    },
+    {
+      "startTime": 917.328,
+      "endTime": 917.728
+    },
+    {
+      "startTime": 919.118,
+      "endTime": 924.518
+    },
+    {
+      "startTime": 925.918,
+      "endTime": 929.168
+    },
+    {
+      "startTime": 929.668,
+      "endTime": 931.768
+    },
+    {
+      "startTime": 932.668,
+      "endTime": 933.668
+    },
+    {
+      "startTime": 934.068,
+      "endTime": 936.518
+    },
+    {
+      "startTime": 937.918,
+      "endTime": 939.268
+    },
+    {
+      "startTime": 939.618,
+      "endTime": 940.818
+    },
+    {
+      "startTime": 942.418,
+      "endTime": 944.568
+    },
+    {
+      "startTime": 945.692,
+      "endTime": 947.842
+    },
+    {
+      "startTime": 949.042,
+      "endTime": 950.592
+    },
+    {
+      "startTime": 952.092,
+      "endTime": 952.842
+    },
+    {
+      "startTime": 953.192,
+      "endTime": 954.142
+    },
+    {
+      "startTime": 965.442,
+      "endTime": 967.842
+    }
   ]
 }

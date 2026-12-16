@@ -17,6 +17,9 @@ from pydantic import BaseModel
 
 _ENV_FILE = Path(__file__).resolve().parents[1] / ".env"
 _MAX_UPLOAD_BYTES = 25 * 1024 * 1024
+_AUDIO_CONTEXT_SECONDS = 0.5
+_NEIGHBOR_GUARD_SECONDS = 0.15
+_TRAILING_SILENCE_SECONDS = 1.0
 _SELECTION_PROMPT = """Extract the spoken practice dialogues from an exam recording.
 The user input is JSON containing selection instructions and a chronological
 transcript. Use the user's instructions to identify the requested dialogues.
@@ -232,8 +235,14 @@ def build_matrix(
         _add_matrix_parts(client, dialogs)
 
     archive_path = Path(course_folder).expanduser() / source.stem / "dialogs.json"
-    _write_matrix_audio(source, archive_path.parent, dialogs)
-    _write_archive(archive_path, {"sourceMp3": str(source), "dialogs": dialogs})
+    speech_ranges = [
+        AudioRange(startTime=segment["startTime"], endTime=segment["endTime"])
+        for segment in transcript
+    ]
+    _write_matrix_audio(source, archive_path.parent, dialogs, speech_ranges)
+    _write_archive(
+        archive_path, {"sourceMp3": str(source), "dialogs": dialogs, "speechRanges": speech_ranges}
+    )
     return dialogs
 
 
@@ -254,14 +263,23 @@ def export_matrix_audio(archive_path: str | Path) -> list[Path]:
     path = Path(archive_path).expanduser()
     data = json.loads(path.read_text(encoding="utf-8"))
     source = path.parent / Path(data["sourceMp3"]).expanduser()
-    return _write_matrix_audio(source, path.parent, [*data["dialogs"], *data.get("statements", [])])
+    return _write_matrix_audio(
+        source, path.parent, [*data["dialogs"], *data.get("statements", [])],
+        data.get("speechRanges"),
+    )
 
 
 def _write_matrix_audio(
-    source: Path, folder: Path, items: Sequence[Dialog | Statement]
+    source: Path,
+    folder: Path,
+    items: Sequence[Dialog | Statement],
+    speech_ranges: Sequence[AudioRange] | None = None,
 ) -> list[Path]:
-    outputs: dict[Path, list[AudioRange]] = {}
+    outputs: dict[Path, tuple[list[AudioRange], AudioRange]] = {}
     for item in items:
+        # Older archives can establish gaps only within their selected audio.
+        neighbors = speech_ranges if speech_ranges is not None else item.get("sentences", [])
+        known_audio = None if speech_ranges is not None else item.get("audioRanges", [])
         for part in item.get("matrixParts", []):
             part_id = part["matrixPartID"]
             if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", part_id):
@@ -280,7 +298,7 @@ def _write_matrix_audio(
                 last_end = end
             if not ranges:
                 raise ValueError(f"No audio ranges for matrix part {part_id}.")
-            outputs[output] = ranges
+            outputs[output] = (ranges, _audio_context(ranges, neighbors, known_audio))
 
     if not outputs:
         return []
@@ -293,8 +311,10 @@ def _write_matrix_audio(
         staging = Path(temporary_dir)
         with ThreadPoolExecutor(max_workers=4) as executor:
             encodes = [
-                executor.submit(_encode_matrix_part, ffmpeg, source, staging / path.name, ranges)
-                for path, ranges in outputs.items()
+                executor.submit(
+                    _encode_matrix_part, ffmpeg, source, staging / path.name, ranges, context
+                )
+                for path, (ranges, context) in outputs.items()
             ]
             for encode in encodes:
                 encode.result()
@@ -305,11 +325,45 @@ def _write_matrix_audio(
     return list(outputs)
 
 
+def _audio_context(
+    ranges: Sequence[AudioRange],
+    speech_ranges: Sequence[AudioRange],
+    known_audio: Sequence[AudioRange] | None,
+) -> AudioRange:
+    start = ranges[0]["startTime"]
+    end = ranges[-1]["endTime"]
+    first = max(0, start - _AUDIO_CONTEXT_SECONDS)
+    last = end + _AUDIO_CONTEXT_SECONDS
+    for speech in speech_ranges:
+        speech_start, speech_end = speech["startTime"], speech["endTime"]
+        if speech_start >= speech_end:
+            continue
+        if speech_start < start:
+            first = max(first, min(start, speech_end + _NEIGHBOR_GUARD_SECONDS))
+        if speech_end > end:
+            last = min(last, max(end, speech_start - _NEIGHBOR_GUARD_SECONDS))
+
+    if known_audio is not None:
+        earliest = min(
+            (i["startTime"] for i in known_audio if i["startTime"] <= start <= i["endTime"]),
+            default=start,
+        )
+        latest = max(
+            (i["endTime"] for i in known_audio if i["startTime"] <= end <= i["endTime"]),
+            default=end,
+        )
+        first = max(first, earliest)
+        last = min(last, latest)
+    return AudioRange(startTime=first, endTime=last)
+
+
 def _encode_matrix_part(
-    ffmpeg: str, source: Path, destination: Path, ranges: list[AudioRange]
+    ffmpeg: str, source: Path, destination: Path, ranges: list[AudioRange], context: AudioRange
 ) -> None:
-    first_start = max(0, ranges[0]["startTime"] - 0.5)
-    last_end = ranges[-1]["endTime"] + 0.5
+    first_start, last_end = context["startTime"], context["endTime"]
+    leading_silence = max(0, _AUDIO_CONTEXT_SECONDS - (ranges[0]["startTime"] - first_start))
+    duration = sum(interval["endTime"] - interval["startTime"] for interval in ranges)
+    padded_duration = duration + 2 * _AUDIO_CONTEXT_SECONDS + _TRAILING_SILENCE_SECONDS
     # Decode some preceding MP3 frames before retaining the first samples.
     seek_start = max(0, first_start - 1)
     filters = []
@@ -334,7 +388,10 @@ def _encode_matrix_part(
     if len(clips) > 1:
         audio = "[joined]"
         filters.append(f"{''.join(clips)}concat=n={len(clips)}:v=0:a=1{audio}")
-    filters.append(f"{audio}apad=pad_dur=1[padded]")
+    filters.append(
+        f"{audio}adelay={leading_silence * 1000:.6f}:all=1,"
+        f"apad=whole_dur={padded_duration:.9f}[padded]"
+    )
 
     result = subprocess.run(
         [
