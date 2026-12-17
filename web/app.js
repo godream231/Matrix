@@ -3,12 +3,6 @@ const main = document.querySelector("#main");
 const navigation = document.querySelector("#navigation");
 const breadcrumbs = document.querySelector("#breadcrumbs");
 const audio = document.querySelector("#audio");
-const miniPlayer = document.querySelector("#mini-player");
-const miniTitle = document.querySelector("#mini-title");
-const miniStatus = document.querySelector("#mini-status");
-const progress = document.querySelector("#progress");
-const resumeButton = document.querySelector("#resume");
-const stopButton = document.querySelector("#stop");
 const playbackMessage = document.querySelector("#playback-message");
 const reader = document.querySelector("#reader");
 const readerTitle = document.querySelector("#reader-title");
@@ -34,7 +28,7 @@ const icons = {
   chevron: '<path d="m9 6 6 6-6 6"/>',
   arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
   play: '<path d="m8 5 12 7-12 7z" fill="currentColor" stroke="none"/>',
-  loop: '<path d="M19 11V8a3 3 0 0 0-3-3H5m0 8v3a3 3 0 0 0 3 3h11M16 2l3 3-3 3M8 16l-3 3 3 3"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="1" fill="currentColor" stroke="none"/>',
 };
 
 function icon(name) {
@@ -244,22 +238,31 @@ function renderDetail(recording, item) {
   panel.append(fragmentHeading);
   const list = el("div", "fragments");
   for (const [index, part] of parts.entries()) {
-    const button = el("button", "fragment");
+    const row = el("div", "fragment");
+    row.dataset.part = part.matrixPartID;
+    const label = `Фрагмент ${index + 1}`;
+    const button = el("button", "fragment-playback");
     button.type = "button";
     button.disabled = !part.audioFile;
-    button.dataset.part = part.matrixPartID;
-    button.setAttribute("aria-pressed", "false");
     const play = el("span", "play-mark");
     play.append(icon("play"));
-    const repeat = el("span", "loop-mark");
-    repeat.append(icon("loop"));
-    repeat.hidden = true;
-    const label = `Фрагмент ${index + 1}`;
-    button.setAttribute("aria-label", `Слушать: ${label.toLowerCase()}`);
-    button.append(play, repeat, el("strong", "", label), el("span", "duration",
+    const stop = el("span", "stop-mark");
+    stop.append(icon("stop"));
+    stop.hidden = true;
+    button.append(play, stop);
+    button.addEventListener("click", () => {
+      if (active?.item === item && active.part === part && !audio.paused) stopPlayback();
+      else startPart(recording, item, part, label);
+    });
+
+    const title = el("button", "fragment-title");
+    title.type = "button";
+    title.setAttribute("aria-pressed", "false");
+    title.append(el("strong", "", label), el("span", "duration",
       part.audioFile ? duration(part.durationSeconds + 2) : "Аудио недоступно"));
-    button.addEventListener("click", () => startPart(recording, item, part, index));
-    list.append(button);
+    title.addEventListener("click", () => selectPart(recording, item, part, label));
+    row.append(button, title);
+    list.append(row);
   }
   if (parts.length) panel.append(list);
   else panel.append(el("p", "notice", "Для этого текста пока нет аудиофрагментов."));
@@ -282,9 +285,15 @@ function renderDetail(recording, item) {
   transcript.append(heading, rows);
   main.replaceChildren(titleBlock(item.title, item.description), panel, transcript);
   view = { item, list, transcript, heading, readerButton, modes, rows, language: "both" };
-  const part = selected?.recording === recording && selected.item === item ? selected.part : null;
-  if (part || !parts.some((entry) => entry.audioFile)) renderTranscript(part);
+  if (selected?.item === item) renderTranscript(selected.part);
+  else if (active?.item === item) selectPart(recording, item, active.part, active.label);
+  else if (!parts.some((entry) => entry.audioFile)) renderTranscript(null);
   updatePlayer();
+}
+
+function selectPart(recording, item, part, label) {
+  selected = { recording, item, part, label };
+  renderTranscript(part);
 }
 
 function renderTranscript(part) {
@@ -313,6 +322,11 @@ function renderTranscript(part) {
     nodes.push(line);
   }
   view.rows.replaceChildren(...nodes);
+  for (const row of view.list.children) {
+    row.querySelector(".fragment-title").setAttribute(
+      "aria-pressed", String(row.dataset.part === part?.matrixPartID),
+    );
+  }
   view.transcript.hidden = false;
   view.readerButton.hidden = rows.length === 0;
   setLanguage(view.language);
@@ -402,16 +416,14 @@ function fitReader() {
   rows.style.setProperty("--reader-font-size", `${fitted / 2}px`);
 }
 
-function startPart(recording, item, part, index) {
-  const label = `Фрагмент ${index + 1}`;
-  hidePlaybackMessage();
-  selected = active = { recording, item, part, label };
+function startPart(recording, item, part, label) {
+  selectPart(recording, item, part, label);
+  active = selected;
   const archiveUrl = new URL(recording.path, site);
   const url = new URL(encodeURIComponent(part.audioFile), archiveUrl);
   if (part.audioVersion) url.searchParams.set("v", part.audioVersion);
   if (audio.src !== url.href) audio.src = url.href;
   requestPlay();
-  renderTranscript(part);
   setMediaMetadata();
   updatePlayer();
 }
@@ -422,13 +434,13 @@ function requestPlay() {
   hidePlaybackMessage();
   audio.play().catch((error) => {
     if (active === selection && error.name !== "AbortError") {
-      showPlaybackMessage("Не удалось запустить звук. Нажмите на фрагмент ещё раз.");
+      showPlaybackMessage("Не удалось запустить звук. Нажмите Play ещё раз.");
+      updatePlayer();
     }
   });
 }
 
 function stopPlayback() {
-  const part = active?.part;
   active = null;
   audio.pause();
   audio.removeAttribute("src");
@@ -438,36 +450,23 @@ function stopPlayback() {
   updatePlayer();
   if (reader.open) {
     readerClose.focus();
-  } else if (part && view?.item === selected?.item) {
-    [...view.list.children].find((button) => button.dataset.part === part.matrixPartID)?.focus();
   }
 }
 
 function updatePlayer() {
-  miniPlayer.hidden = !active;
   readerStop.hidden = !active;
   readerResume.hidden = !active || !audio.paused;
-  if (active) {
-    miniTitle.textContent = `${active.item.title} · ${active.label}`;
-    miniTitle.href = routeFor(active.recording, active.item);
-    miniStatus.textContent = audio.paused ? "На паузе" : "Повтор фрагмента";
-    resumeButton.hidden = !audio.paused;
-  }
-  for (const button of view?.list.children ?? []) {
-    const playing = view.item === active?.item && button.dataset.part === active?.part.matrixPartID;
-    button.setAttribute("aria-pressed", String(playing));
+  for (const row of view?.list.children ?? []) {
+    const button = row.querySelector(".fragment-playback");
+    const label = row.querySelector("strong").textContent;
+    const playing = !audio.paused && view.item === active?.item && row.dataset.part === active.part.matrixPartID;
+    button.setAttribute("aria-label", `${playing ? "Остановить" : "Слушать"}: ${label.toLowerCase()}`);
     button.querySelector(".play-mark").hidden = playing;
-    button.querySelector(".loop-mark").hidden = !playing;
+    button.querySelector(".stop-mark").hidden = !playing;
   }
   if ("mediaSession" in navigator) {
     navigator.mediaSession.playbackState = active ? (audio.paused ? "paused" : "playing") : "none";
   }
-  updateProgress();
-}
-
-function updateProgress() {
-  progress.value = Number.isFinite(audio.duration) && audio.duration > 0
-    ? audio.currentTime / audio.duration : 0;
 }
 
 function setMediaMetadata() {
@@ -489,9 +488,6 @@ function hidePlaybackMessage() {
   playbackMessage.hidden = true;
 }
 
-document.querySelector("#mini-icon").append(icon("loop"));
-resumeButton.addEventListener("click", requestPlay);
-stopButton.addEventListener("click", stopPlayback);
 readerResume.addEventListener("click", requestPlay);
 readerStop.addEventListener("click", stopPlayback);
 readerClose.addEventListener("click", closeReader);
@@ -503,7 +499,6 @@ window.addEventListener("resize", fitReader);
 for (const event of ["play", "playing", "pause", "loadedmetadata", "emptied"]) {
   audio.addEventListener(event, updatePlayer);
 }
-audio.addEventListener("timeupdate", updateProgress);
 audio.addEventListener("error", () => {
   if (active) showPlaybackMessage("Аудиофайл не загрузился. Проверьте подключение.");
 });

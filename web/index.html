@@ -9,8 +9,8 @@
   <link rel="icon" href="./icons/matrix-192.png">
   <link rel="apple-touch-icon" href="./icons/matrix-192.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=3">
-  <script type="module" src="./app.js?v=3"></script>
+  <link rel="stylesheet" href="./styles.css?v=4">
+  <script type="module" src="./app.js?v=4"></script>
 </head>
 <body>
   <div class="layout">
@@ -38,18 +38,6 @@
     </div>
     <div id="reader-content"></div>
   </dialog>
-  <section id="mini-player" class="mini-player" aria-label="Проигрыватель" hidden>
-    <div class="mini-inner">
-      <div id="mini-icon" class="mini-icon" aria-hidden="true"></div>
-      <div class="mini-info">
-        <a id="mini-title" href="#library"></a>
-        <small id="mini-status"></small>
-      </div>
-      <progress id="progress" max="1" value="0" aria-label="Позиция в записи"></progress>
-      <button id="resume" class="control-button" type="button" hidden>Продолжить</button>
-      <button id="stop" class="control-button stop-button" type="button">Стоп</button>
-    </div>
-  </section>
   <p id="playback-message" class="playback-message" role="status" hidden></p>
   <audio id="audio" preload="none" loop></audio>
 </body>
