@@ -9,8 +9,8 @@
   <link rel="icon" href="./icons/matrix-192.png">
   <link rel="apple-touch-icon" href="./icons/matrix-192.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=4">
-  <script type="module" src="./app.js?v=4"></script>
+  <link rel="stylesheet" href="./styles.css?v=5">
+  <script type="module" src="./app.js?v=5"></script>
 </head>
 <body>
   <div class="layout">
@@ -39,6 +39,10 @@
     <div id="reader-content"></div>
   </dialog>
   <p id="playback-message" class="playback-message" role="status" hidden></p>
+  <div id="clipboard-toast" class="clipboard-toast" hidden>
+    <span id="clipboard-status" role="status"></span>
+    <button id="clipboard-retry" type="button" hidden>Повторить</button>
+  </div>
   <audio id="audio" preload="none" loop></audio>
 </body>
 </html>

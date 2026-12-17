@@ -246,6 +246,35 @@ h1, h2, p { margin: 0; }
 .sentence .translation { color: var(--secondary); }
 .sentence .original:not([hidden]) + .translation { margin-top: 1px; }
 .sentence .original:not([hidden]) + .translation .speaker { display: none; }
+.transcript-word {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.clipboard-toast {
+  position: fixed;
+  z-index: 4;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 9px 13px;
+  border-radius: 10px;
+  background: var(--forest);
+  color: #fff;
+  font-size: 13px;
+}
+.clipboard-toast button {
+  border: 0;
+  border-radius: 6px;
+  background: var(--mint);
+  color: var(--ink);
+  padding: 7px 9px;
+}
 .reader-button {
   border: 1px solid #c5d4c8;
   border-radius: 9px;

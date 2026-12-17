@@ -1,3 +1,5 @@
+import { appendGermanWords, installWordHelp } from "./word-help.js?v=5";
+
 const site = new URL("./", import.meta.url);
 const main = document.querySelector("#main");
 const navigation = document.querySelector("#navigation");
@@ -304,8 +306,9 @@ function renderTranscript(part) {
   let speaker;
   for (const sentence of rows) {
     const line = el("li", "sentence");
-    const german = el("p", "original", sentence.sentence);
+    const german = el("p", "original");
     german.lang = "de";
+    appendGermanWords(german, view.item.sentences, sentence);
     const russian = el("p", "translation", sentence.translationRu);
     russian.lang = "ru";
     const currentSpeaker = sentence.personName || sentence.person;
@@ -488,6 +491,7 @@ function hidePlaybackMessage() {
   playbackMessage.hidden = true;
 }
 
+installWordHelp(reader);
 readerResume.addEventListener("click", requestPlay);
 readerStop.addEventListener("click", stopPlayback);
 readerClose.addEventListener("click", closeReader);
