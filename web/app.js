@@ -1,4 +1,4 @@
-import { appendGermanWords, installWordHelp } from "./word-help.js?v=5";
+import { appendGermanWords, installWordHelp } from "./word-help.js?v=6";
 
 const site = new URL("./", import.meta.url);
 const main = document.querySelector("#main");

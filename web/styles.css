@@ -246,7 +246,9 @@ h1, h2, p { margin: 0; }
 .sentence .translation { color: var(--secondary); }
 .sentence .original:not([hidden]) + .translation { margin-top: 1px; }
 .sentence .original:not([hidden]) + .translation .speaker { display: none; }
+.sentence .original { touch-action: manipulation; }
 .transcript-word {
+  cursor: pointer;
   -webkit-touch-callout: none;
   -webkit-user-select: none;
   user-select: none;

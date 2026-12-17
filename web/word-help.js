@@ -48,7 +48,7 @@ export function installWordHelp(reader) {
   const toast = document.querySelector("#clipboard-toast");
   const status = document.querySelector("#clipboard-status");
   const retry = document.querySelector("#clipboard-retry");
-  let held = null;
+  let lastTap = null;
   let timer;
   let prompt;
   let copyAttempt = 0;
@@ -65,7 +65,7 @@ export function installWordHelp(reader) {
   async function copyPrompt() {
     const attempt = ++copyAttempt;
     try {
-      // Invoke the clipboard write within the trusted release or click event.
+      // Safari requires the clipboard write to run within the trusted click.
       await navigator.clipboard.writeText(prompt);
       if (attempt === copyAttempt) showToast("Промпт скопирован", true);
     } catch {
@@ -74,25 +74,14 @@ export function installWordHelp(reader) {
   }
 
   retry.addEventListener("click", copyPrompt);
-  document.addEventListener("pointerdown", (event) => {
+  document.addEventListener("click", (event) => {
+    if (!event.isTrusted) return;
     const word = event.target.closest(".transcript-word");
-    held = word && event.isPrimary && event.button === 0 ? {
-      word, id: event.pointerId, x: event.clientX, y: event.clientY, time: event.timeStamp,
-    } : null;
-  });
-  const moved = (event) => Math.hypot(event.clientX - held.x, event.clientY - held.y) > 10;
-  document.addEventListener("pointermove", (event) => {
-    if (held?.id === event.pointerId && moved(event)) held = null;
-  }, { passive: true });
-  document.addEventListener("pointercancel", (event) => {
-    if (held?.id === event.pointerId) held = null;
-  });
-  document.addEventListener("pointerup", (event) => {
-    if (held?.id !== event.pointerId) return;
-    const { word, time } = held;
-    const shouldCopy = word.isConnected && !moved(event) && event.timeStamp - time >= 500;
-    held = null;
-    if (!shouldCopy) return;
+    const previous = lastTap;
+    lastTap = words.has(word) ? { word, time: event.timeStamp } : null;
+    if (!lastTap || previous?.word !== word || event.timeStamp - previous.time > 500) return;
+
+    lastTap = null;
     prompt = wordPrompt(word);
     void copyPrompt();
   });

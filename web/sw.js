@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
-const cacheName = `matrix-shell:${scope}:v5`;
+const cacheName = `matrix-shell:${scope}:v6`;
 const shell = [
-  "./index.html", "./app.js?v=5", "./word-help.js?v=5", "./styles.css?v=5", "./manifest.webmanifest",
+  "./index.html", "./app.js?v=6", "./word-help.js?v=6", "./styles.css?v=6", "./manifest.webmanifest",
   "./icons/matrix-192.png", "./icons/matrix-512.png",
 ].map((path) => new URL(path, scope).href);
 
