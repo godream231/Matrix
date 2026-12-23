@@ -1,70 +1,70 @@
-# Матрица · Немецкий на слух
+# Matrix · German listening practice
 
-**[Открыть приложение](https://godream231.github.io/Matrix/)** · [Перейти в библиотеку](https://godream231.github.io/Matrix/#library)
+**[Open the app](https://godream231.github.io/Matrix/)** · [Browse the library](https://godream231.github.io/Matrix/#library)
 
-«Матрица» помогает тренировать немецкий на слух по методу Замяткина. Вы выбираете короткий отрывок, обычно на 20–30 секунд, и слушаете его по кругу. Под рукой всегда есть немецкий текст и построчный перевод на русский.
+Matrix helps you practice listening to German using the Zamyatkin method. Choose a short audio clip, usually 20–30 seconds long, and listen to it on repeat. Follow along with the German transcript and a line-by-line Russian translation whenever you need them.
 
-Для занятий достаточно браузера и интернета. Регистрация и ключ OpenAI не нужны.
+All you need to practice is a browser and an internet connection. No account or OpenAI API key is required. The app interface is in Russian, so this guide includes the labels you’ll see on screen.
 
-## Первое занятие
+## Your first session
 
-1. В **Библиотеке** найдите курс **BerufB1**. Выберите **Hören 1** для диалогов или **Hören 2** для отдельных высказываний.
-2. Откройте запись из списка и нажмите **▶** рядом с **Фрагментом 1**. Послушайте несколько повторов, пока не заглядывая в текст.
-3. Выберите **Оба** и разберите непонятные фразы. Под каждой немецкой строкой будет перевод.
-4. Переключитесь на **Немецкий** и попробуйте проговорить реплики вместе с записью.
-5. Нажмите **■**, выберите **Русский** и попробуйте восстановить немецкие фразы по переводу. Включите запись ещё раз, чтобы проверить себя.
+1. Open **Библиотека** (Library) and find **BerufB1**. Choose **Hören 1** for dialogues or **Hören 2** for individual statements.
+2. Pick an item from the list and tap **▶** next to **Фрагмент 1** (Clip 1). Listen a few times before looking at the transcript.
+3. Select **Оба** (Both) to check any phrases you missed. Each German line has its Russian translation directly below it.
+4. Switch to **Немецкий** (German) and try speaking along with the recording.
+5. Tap **■**, select **Русский** (Russian), and try to say each line in German using only the translation. Play the clip again to check yourself.
 
-## Управление
+## Playback and reading controls
 
-| Действие | Что произойдёт |
+| Action | What happens |
 | --- | --- |
-| Нажать на название фрагмента | Откроется текст. Если уже звучит другой фрагмент, он продолжит играть. |
-| Нажать ▶ рядом с фрагментом | Откроется его текст и начнётся повтор. Перехода к следующему фрагменту нет. |
-| Нажать ■ на месте ▶ | Звук остановится, текст останется на экране. |
-| Нажать **Весь текст** | Текст выбранного фрагмента развернётся на весь экран. Чтобы вернуться, нажмите **×**. |
-| Выбрать **Оба**, **Немецкий** или **Русский** | Изменится язык отображаемого текста. Звук продолжится. |
+| Tap a clip title | The transcript opens. If another clip is playing, it keeps playing. |
+| Tap ▶ next to a clip | The transcript opens and the clip plays on repeat. Playback stays on that clip until you stop it or start another one. |
+| Tap ■ where ▶ was | Playback stops and the transcript stays visible. |
+| Tap **Весь текст** (Full text) | The selected clip’s transcript fills the screen. Tap **×** to return. |
+| Select **Оба** (Both), **Немецкий** (German), or **Русский** (Russian) | The transcript switches languages without interrupting playback. |
 
-Приложение запоминает последний открытый диалог в cookie этого браузера. При следующем открытии по основной ссылке можно вернуться к нему и снова нажать **▶**. Если очистить данные сайта, выбор сбросится.
+Matrix saves the last dialogue you opened in a browser cookie. The next time you open the [app](https://godream231.github.io/Matrix/), you can pick up there by tapping **▶**. Clearing site data resets this selection.
 
-При переключении приложений и блокировке экрана звук может продолжаться. Телефон или браузер могут прервать воспроизведение. В этом случае вернитесь к фрагменту и нажмите **▶**.
+Audio may keep playing when you switch apps or lock your screen. If your phone or browser interrupts playback, return to the clip and tap **▶**.
 
-## Как разобрать незнакомое слово
+## Look up an unfamiliar word
 
-1. **Дважды быстро коснитесь одного немецкого слова** или дважды щёлкните по нему мышью. Это работает и в режиме **Весь текст**.
-2. Дождитесь сообщения **«Промпт скопирован»**. Если браузер заблокировал копирование, нажмите **Повторить** в подсказке.
-3. Откройте чат с ИИ, вставьте текст из буфера обмена и отправьте его.
+1. **Double-tap a German word** or double-click it with a mouse. This also works in **Весь текст** (Full text) mode.
+2. Wait for **Промпт скопирован** (Prompt copied). If your browser blocks clipboard access, tap **Повторить** (Retry) in the notification.
+3. Open your preferred AI chat, paste the prompt, and send it.
 
-В запрос уже включены слово и предложение, в котором оно встретилось. Чат получит просьбу объяснить по-русски на уровне B1–B2 значение в контексте, начальную форму, образование слова и его грамматическую форму. Если есть другое частое употребление, чат предложит пример с переводом.
+The prompt includes the word and the sentence it appears in. It asks for a short explanation in Russian for a B1–B2 learner of German, covering the word’s meaning in context, dictionary form, how it was formed, and its grammatical form in the sentence. It also asks for a German example with a Russian translation if the word has another common use.
 
-Приложение только копирует запрос. Вы сами выбираете, в какой чат его отправить.
+Matrix only copies the prompt to your clipboard. You decide where to send it.
 
-## Как установить на iPhone
+## Install on iPhone
 
-1. Откройте [«Матрицу»](https://godream231.github.io/Matrix/) в Safari.
-2. Нажмите **Поделиться**. В некоторых версиях Safari эта команда находится в меню страницы.
-3. Выберите **На экран «Домой»**. Если пункта нет, найдите его через **Редактировать действия**.
-4. Если есть переключатель **Открыть как веб-приложение**, включите его. Нажмите **Добавить**.
+1. Open [Matrix](https://godream231.github.io/Matrix/) in Safari.
+2. Tap **Share**. In some versions of Safari, you’ll find it in the page menu.
+3. Select **Add to Home Screen**. If it’s missing, look under **Edit Actions**.
+4. If you see **Open as Web App**, turn it on. Tap **Add**.
 
-Запускайте приложение с домашнего экрана. Если после обновления видна старая версия, закройте приложение через переключатель приложений и снова откройте с доступом к интернету. Для загрузки библиотеки и аудио нужна сеть.
+Launch Matrix from your Home Screen. If you still see an older version after an update, close Matrix from the App Switcher and reopen it while online. The library and audio require an internet connection.
 
-[Инструкция Apple по установке веб-приложения](https://support.apple.com/ru-ru/guide/iphone/iphea86e5236/ios)
+[Apple’s guide to turning a website into an app on iPhone](https://support.apple.com/guide/iphone/iphea86e5236/ios)
 
-## Локальный запуск
+## Run locally
 
-Из корня репозитория выполните команды в терминале с Python 3.
+With Python 3 installed, run these commands from the repository root.
 
 ```sh
 python3 code/build_site.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory .site
 ```
 
-Откройте [localhost:8000](http://localhost:8000/). После изменений в `web/` или `matrixes/` повторите сборку и обновите страницу. Для остановки сервера нажмите Ctrl+C.
+Open [localhost:8000](http://localhost:8000/). After editing files in `web/` or `matrixes/`, rebuild the site and refresh the page. Press Ctrl+C to stop the server.
 
-## Как добавить свою запись
+## Add your own recording
 
-Этот шаг нужен только для создания новых материалов. Движок отправляет MP3 и текст на обработку в OpenAI API. Запросы могут быть платными.
+You only need these steps to create new practice material. The engine sends audio and text to the OpenAI API for processing. API charges may apply.
 
-1. Подготовьте окружение в корне проекта (macOS или Linux, Python 3.10+).
+1. Set up a virtual environment in the repository root (macOS or Linux, Python 3.10+).
 
    ```sh
    python3 -m venv .venv
@@ -72,9 +72,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory .site
    python3 -m pip install -r requirements.txt
    ```
 
-2. Создайте в корне файл `.env` со строкой `OPENAI_API_KEY=ваш_ключ`. Файл уже исключён из Git. Храните ключ только локально.
-3. Положите MP3 размером до 25 МБ в `source_mp3/`. В примере файл называется `Lektion 1.mp3`.
-4. Выполните из корня проекта в активированном окружении следующее.
+2. Create a `.env` file in the repository root containing `OPENAI_API_KEY=your_api_key`. Replace `your_api_key` with your key. Git already ignores this file. Keep your key on your local machine.
+3. Place an MP3 file of up to 25 MB in `source_mp3/`. This example uses `Lektion 1.mp3`.
+4. With the virtual environment active, run the following command from the repository root.
 
    ```sh
    PYTHONPATH=code python3 - <<'PY'
@@ -82,19 +82,19 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory .site
 
    build_matrix(
        mp3_path="source_mp3/Lektion 1.mp3",
-       instructions="Выбери все немецкие диалоги. Исключи инструкции диктора и задания.",
+       instructions="Extract all German dialogues. Exclude the narrator’s instructions and exam tasks.",
        course_folder="matrixes/MeinKurs",
        source_language="de",
    )
    PY
    ```
 
-Движок сохранит текст, перевод и разметку в `matrixes/MeinKurs/Lektion 1/dialogs.json`, а рядом положит MP3-фрагменты. Для следующих записей курса используйте ту же папку и разные имена исходных файлов, чтобы не перезаписать результат.
+The engine saves the transcript, translations, and clip timings in `matrixes/MeinKurs/Lektion 1/dialogs.json` and writes the MP3 clips to the same directory. For additional recordings in this course, reuse the course folder and give each source file a unique name to avoid overwriting earlier results.
 
-Соберите сайт локально и проверьте текст, перевод и границы фрагментов. Перед публикацией проверьте содержимое архива. Поле `sourceMp3` содержит локальный путь к исходнику. Сборка исключает это поле из сайта, но оно останется в репозитории, если отправить туда исходный JSON.
+Build the site locally and check the transcript, translations, and clip boundaries. **Review the JSON before publishing.** The `sourceMp3` field contains the local path to your original recording. The site build omits this field, but the path will be visible in the repository if you commit the original JSON.
 
-## Публикация на GitHub Pages
+## Publish to GitHub Pages
 
-В этом репозитории каждый push в `main` запускает [Publish Matrix](https://github.com/godream231/Matrix/actions/workflows/pages.yml). GitHub Actions собирает сайт из `web/` и готовых материалов в `matrixes/`, затем публикует содержимое `.site/`. Обработка аудио при публикации повторно не запускается.
+Every push to `main` in this repository triggers the [Publish Matrix workflow](https://github.com/godream231/Matrix/actions/workflows/pages.yml). GitHub Actions builds the site from `web/` and the prepared materials in `matrixes/`, then publishes the contents of `.site/`. Deployment does not reprocess the audio.
 
-Чтобы новая запись появилась в библиотеке, включите в коммит её `dialogs.json` и MP3-фрагменты. Каталог формируется автоматически. Исходные записи из `source_mp3/`, ключ из `.env` и локальная сборка `.site/` исключены через `.gitignore`.
+To add a recording to the library, commit its `dialogs.json` and MP3 clips together. The build generates the catalog automatically. The repository’s `.gitignore` excludes the original recordings in `source_mp3/`, the API key in `.env`, and the local build in `.site/`.
