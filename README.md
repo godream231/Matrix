@@ -2,41 +2,16 @@
 
 **[Open the app](https://godream231.github.io/Matrix/)** · [Browse the library](https://godream231.github.io/Matrix/#library)
 
-Matrix helps you practice listening to German using the Zamyatkin method. Choose a short audio clip, usually 20–30 seconds long, and listen to it on repeat. Follow along with the German transcript and a line-by-line Russian translation whenever you need them.
+Matrix adapts Nikolai Zamyatkin’s method for German listening practice. The interface and translations are in Russian. You only need a browser and an internet connection to practice.
 
-All you need to practice is a browser and an internet connection. No account or OpenAI API key is required. The app interface is in Russian, so this guide includes the labels you’ll see on screen.
+## How to practice
 
-## Your first session
+1. **Listen.** Play one short clip repeatedly without looking at the text.
+2. **Follow along.** Check the translation, then match the sounds to the German transcript.
+3. **Speak aloud.** Copy the speaker’s rhythm, then lower the volume until the voice only sets the pace.
+4. **Check yourself (optional).** Write from dictation or translate back from Russian, then compare with the original.
 
-1. Open **Библиотека** (Library) and find **BerufB1**. Choose **Hören 1** for dialogues or **Hören 2** for individual statements.
-2. Pick an item from the list and tap **▶** next to **Фрагмент 1** (Clip 1). Listen a few times before looking at the transcript.
-3. Select **Оба** (Both) to check any phrases you missed. Each German line has its Russian translation directly below it.
-4. Switch to **Немецкий** (German) and try speaking along with the recording.
-5. Tap **■**, select **Русский** (Russian), and try to say each line in German using only the translation. Play the clip again to check yourself.
-
-## Playback and reading controls
-
-| Action | What happens |
-| --- | --- |
-| Tap a clip title | The transcript opens. If another clip is playing, it keeps playing. |
-| Tap ▶ next to a clip | The transcript opens and the clip plays on repeat. Playback stays on that clip until you stop it or start another one. |
-| Tap ■ where ▶ was | Playback stops and the transcript stays visible. |
-| Tap **Весь текст** (Full text) | The selected clip’s transcript fills the screen. Tap **×** to return. |
-| Select **Оба** (Both), **Немецкий** (German), or **Русский** (Russian) | The transcript switches languages without interrupting playback. |
-
-Matrix saves the last dialogue you opened in a browser cookie. The next time you open the [app](https://godream231.github.io/Matrix/), you can pick up there by tapping **▶**. Clearing site data resets this selection.
-
-Audio may keep playing when you switch apps or lock your screen. If your phone or browser interrupts playback, return to the clip and tap **▶**.
-
-## Look up an unfamiliar word
-
-1. **Double-tap a German word** or double-click it with a mouse. This also works in **Весь текст** (Full text) mode.
-2. Wait for **Промпт скопирован** (Prompt copied). If your browser blocks clipboard access, tap **Повторить** (Retry) in the notification.
-3. Open your preferred AI chat, paste the prompt, and send it.
-
-The prompt includes the word and the sentence it appears in. It asks for a short explanation in Russian for a B1–B2 learner of German, covering the word’s meaning in context, dictionary form, how it was formed, and its grammatical form in the sentence. It also asks for a German example with a Russian translation if the word has another common use.
-
-Matrix only copies the prompt to your clipboard. You decide where to send it.
+[Read the full practice guide in Russian](https://godream231.github.io/Matrix/guide.html)
 
 ## Install on iPhone
 

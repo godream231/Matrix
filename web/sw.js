@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
-const cacheName = `matrix-shell:${scope}:v6`;
+const cacheName = `matrix-shell:${scope}:v7`;
 const shell = [
-  "./index.html", "./app.js?v=6", "./word-help.js?v=6", "./styles.css?v=6", "./manifest.webmanifest",
+  "./index.html", "./guide.html", "./app.js?v=6", "./word-help.js?v=6", "./styles.css?v=7", "./manifest.webmanifest",
   "./icons/matrix-192.png", "./icons/matrix-512.png",
 ].map((path) => new URL(path, scope).href);
 
@@ -20,7 +20,7 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET" || !request.url.startsWith(scope)) return;
   if (request.mode === "navigate") {
-    event.respondWith(fetch(request).catch(() => caches.match(shell[0])));
+    event.respondWith(fetch(request).catch(() => caches.match(request, { ignoreSearch: true }).then((page) => page || caches.match(shell[0]))));
   } else if (shell.includes(request.url)) {
     event.respondWith(fetch(request).catch(() => caches.match(request)));
   }
