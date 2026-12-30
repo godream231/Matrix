@@ -1,0 +1,3929 @@
+{
+  "dialogs": [
+    {
+      "podcast": true,
+      "dialogShortID": "d01",
+      "dialogName": "Нитрид галлия и три конкурента",
+      "dialogDescription": "Знакомство с материалом и спором",
+      "startTime": 1.7,
+      "endTime": 126.08,
+      "sentences": [
+        {
+          "segmentID": 0,
+          "sentence": "Nimm kurz dein Ladegerät in die Hand.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Возьми на минуту своё зарядное устройство в руки.",
+          "startTime": 1.7,
+          "endTime": 5.23,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 1,
+          "sentence": "Diesen kleinen Würfel, an dem abends dein Handy hängt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Этот маленький кубик, к которому вечером подключён твой телефон.",
+          "startTime": 5.23,
+          "endTime": 9.04,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 2,
+          "sentence": "Viele dieser Würfel sind heute deutlich kleiner als die klobigen Netzteile von früher und trotzdem laden sie schneller.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Многие из этих кубиков сегодня заметно меньше громоздких блоков питания прошлого, и при этом они заряжают быстрее.",
+          "startTime": 9.04,
+          "endTime": 16.74,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 3,
+          "sentence": "In vielen von ihnen steckt ein Material, dessen Namen kaum jemand kennt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Во многих из них используется материал, название которого почти никто не знает.",
+          "startTime": 16.74,
+          "endTime": 22.09,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 4,
+          "sentence": "Galliumnitrid, kurz GaN.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Нитрид галлия, сокращённо GaN.",
+          "startTime": 22.09,
+          "endTime": 24.87,
+          "matrixPartID": "d01-m01"
+        },
+        {
+          "segmentID": 5,
+          "sentence": "Um genau dieses Material tobt gerade ein Kampf zwischen drei Gegnern, wie sie unterschiedlicher kaum sein könnten.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно за этот материал сейчас идёт борьба между тремя противниками, более разными, пожалуй, и быть не могут.",
+          "startTime": 24.87,
+          "endTime": 33.45,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 6,
+          "sentence": "Auf der einen Seite TSMC aus Taiwan, der größte Auftragsfertiger für Chips auf der ganzen Welt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "С одной стороны — тайваньская TSMC, крупнейший в мире контрактный производитель чипов.",
+          "startTime": 33.45,
+          "endTime": 40.98,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 7,
+          "sentence": "Auf der anderen Seite Innoscience aus China, nach Zahlen des Marktforschers Yole im Jahr 2024 die Nummer 1 bei GaN-Leistungschips mit rund 30% Marktanteil.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "С другой стороны — китайская Innoscience, которая, по данным исследователя рынка Yole, в 2024 году была № 1 по силовым чипам GaN с долей рынка около 30%.",
+          "startTime": 40.98,
+          "endTime": 52.94,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 8,
+          "sentence": "Und dazwischen ein Konzern aus der Nähe von München, Infineon.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "А между ними — концерн из окрестностей Мюнхена, Infineon.",
+          "startTime": 52.94,
+          "endTime": 58.58,
+          "matrixPartID": "d01-m02"
+        },
+        {
+          "segmentID": 9,
+          "sentence": "Am 27. Oktober 2026 hat Infineon angekündigt, im österreichischen Villach die erste Serienfertigung der Welt für GaN-Leistungschips auf Scheiben mit 300 mm Durchmesser aufzubauen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "27-го октября 2026 года Infineon объявила, что в австрийском Филлахе построит первое в мире серийное производство силовых чипов GaN на пластинах диаметром 300 мм.",
+          "startTime": 58.58,
+          "endTime": 73.15,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 11,
+          "sentence": "So sagt es jedenfalls Infineon selbst.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Во всяком случае, так утверждает сама Infineon.",
+          "startTime": 73.15,
+          "endTime": 75.42,
+          "matrixPartID": "d01-m03"
+        },
+        {
+          "segmentID": 12,
+          "sentence": "Schon seit Sommer 2025 steht fest, TSMC beendet die Auftragsfertigung von GaN bis Ende Juli 2027.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Уже с лета 2025 года известно, что TSMC прекратит контрактное производство GaN к концу июля 2027 года.",
+          "startTime": 75.42,
+          "endTime": 84.94,
+          "matrixPartID": "d01-m04"
+        },
+        {
+          "segmentID": 13,
+          "sentence": "Laut Berichten aus Taiwan vor allem wegen des Preisdrucks aus China.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Согласно сообщениям из Тайваня, прежде всего из-за ценового давления со стороны Китая.",
+          "startTime": 86.2,
+          "endTime": 90.98,
+          "matrixPartID": "d01-m04"
+        },
+        {
+          "segmentID": 14,
+          "sentence": "Und fast gleichzeitig erklärte die Führung von Innoscience, für die Abscheidung von GaN auf 12 Zoll Scheiben habe noch kein Anlagenhersteller öffentlich eine Lösung angeboten.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И почти одновременно руководство Innoscience заявило, что для осаждения GaN на 12-дюймовых пластинах ещё ни один производитель оборудования публично не предложил решения.",
+          "startTime": 90.98,
+          "endTime": 101.03,
+          "matrixPartID": "d01-m04"
+        },
+        {
+          "segmentID": 15,
+          "sentence": "12 Zoll.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "12 дюймов.",
+          "startTime": 101.03,
+          "endTime": 103.12,
+          "matrixPartID": "d01-m05"
+        },
+        {
+          "segmentID": 16,
+          "sentence": "Das sind genau diese 300 mm.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это как раз те самые 300 мм.",
+          "startTime": 103.12,
+          "endTime": 106.36,
+          "matrixPartID": "d01-m05"
+        },
+        {
+          "segmentID": 17,
+          "sentence": "Ein Riese steigt aus, der Marktführer sieht die Werkzeuge noch nicht auf dem Markt und ein deutscher Konzern will genau das in Serie bauen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Один гигант выходит из игры, лидер рынка всё ещё не видит оборудования на рынке, а немецкий концерн хочет именно это поставить на поток.",
+          "startTime": 106.36,
+          "endTime": 115.27,
+          "matrixPartID": "d01-m05"
+        },
+        {
+          "segmentID": 18,
+          "sentence": "Bevor wir loslegen, eine ehrliche Ansage.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Прежде чем мы начнём, честно скажу.",
+          "startTime": 115.27,
+          "endTime": 118.97,
+          "matrixPartID": "d01-m05"
+        },
+        {
+          "segmentID": 19,
+          "sentence": "Die neue Fertigung läuft noch nicht.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Новое производство ещё не запущено.",
+          "startTime": 118.97,
+          "endTime": 121.8,
+          "matrixPartID": "d01-m05"
+        },
+        {
+          "segmentID": 20,
+          "sentence": "Der Start ist für Ende 2027 geplant.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Старт запланирован на конец 2027 года.",
+          "startTime": 121.8,
+          "endTime": 126.08,
+          "matrixPartID": "d01-m05"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 1.7,
+          "endTime": 126.08
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d01-m01",
+          "startTime": 1.7,
+          "endTime": 24.87,
+          "durationSeconds": 23.17,
+          "audioRanges": [
+            {
+              "startTime": 1.7,
+              "endTime": 24.87
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d01-m02",
+          "startTime": 24.87,
+          "endTime": 58.58,
+          "durationSeconds": 33.71,
+          "audioRanges": [
+            {
+              "startTime": 24.87,
+              "endTime": 58.58
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d01-m03",
+          "startTime": 58.58,
+          "endTime": 75.42,
+          "durationSeconds": 16.84,
+          "audioRanges": [
+            {
+              "startTime": 58.58,
+              "endTime": 75.42
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d01-m04",
+          "startTime": 75.42,
+          "endTime": 101.03,
+          "durationSeconds": 25.61,
+          "audioRanges": [
+            {
+              "startTime": 75.42,
+              "endTime": 101.03
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d01-m05",
+          "startTime": 101.03,
+          "endTime": 126.08,
+          "durationSeconds": 25.05,
+          "audioRanges": [
+            {
+              "startTime": 101.03,
+              "endTime": 126.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d02",
+      "dialogName": "Как работает компактная зарядка",
+      "dialogDescription": "Свойства и выгоды материала",
+      "startTime": 143.08,
+      "endTime": 271.07,
+      "sentences": [
+        {
+          "segmentID": 23,
+          "sentence": "Fangen wir bei dem Würfel in deiner Hand an.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Начнём с кубика у тебя в руке.",
+          "startTime": 143.08,
+          "endTime": 146.21,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 24,
+          "sentence": "Ein Ladegerät macht eigentlich nur eine Sache.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Зарядное устройство по сути делает только одну вещь.",
+          "startTime": 146.21,
+          "endTime": 150.29,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 25,
+          "sentence": "Es nimmt den Strom aus der Steckdose und formt ihn um, damit dein Handy ihn verträgt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Оно берёт ток из розетки и преобразует его так, чтобы смартфон мог его использовать.",
+          "startTime": 150.29,
+          "endTime": 155.95,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 26,
+          "sentence": "Dafür schaltet im Inneren ein winziger Schalter den Strom an und aus.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Для этого внутри крошечный переключатель включает и выключает ток.",
+          "startTime": 155.95,
+          "endTime": 160.67,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 27,
+          "sentence": "Und zwar nicht ein paar Mal, sondern zigtausend Mal pro Sekunde.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Причём не несколько раз, а десятки тысяч раз в секунду.",
+          "startTime": 160.67,
+          "endTime": 165.32,
+          "matrixPartID": "d02-m01"
+        },
+        {
+          "segmentID": 28,
+          "sentence": "Bei jedem Schalten geht ein kleiner Teil der Energie verloren.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "При каждом переключении теряется небольшая часть энергии.",
+          "startTime": 165.32,
+          "endTime": 169.97,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 29,
+          "sentence": "Er wird zu Wärme.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Она превращается в тепло.",
+          "startTime": 169.97,
+          "endTime": 172.05,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 30,
+          "sentence": "Und Wärme ist der Feind jedes Netzteils.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "А тепло — враг любого блока питания.",
+          "startTime": 172.05,
+          "endTime": 175.06,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 31,
+          "sentence": "Je mehr Wärme entsteht, desto mehr Platz braucht man für Kühlung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Чем больше выделяется тепла, тем больше места нужно для охлаждения.",
+          "startTime": 175.06,
+          "endTime": 179.81,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 32,
+          "sentence": "Und desto größer wird der Würfel.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И тем больше становится кубик.",
+          "startTime": 179.81,
+          "endTime": 182.79,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 33,
+          "sentence": "Jahrzehntelang bestanden diese Schalter aus Silizium, dem Stoff, aus dem fast alle Chips der Welt gemacht sind.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Десятилетиями эти переключатели делали из кремния — материала, из которого изготовлены почти все чипы в мире.",
+          "startTime": 182.79,
+          "endTime": 190.15,
+          "matrixPartID": "d02-m02"
+        },
+        {
+          "segmentID": 34,
+          "sentence": "Galliumnitrid hat einen entscheidenden Vorteil.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "У нитрида галлия есть решающее преимущество.",
+          "startTime": 190.15,
+          "endTime": 193.53,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 35,
+          "sentence": "Fachleute sagen, es hat eine breitere Bandlücke.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Специалисты говорят, что у него более широкая запрещённая зона.",
+          "startTime": 193.53,
+          "endTime": 196.69,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 36,
+          "sentence": "Übersetzt heißt das, das Material hält höhere Spannungen aus, schaltet schneller und verliert dabei weniger Energie als Wärme.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Иными словами, этот материал выдерживает более высокие напряжения, переключается быстрее и при этом теряет меньше энергии в виде тепла.",
+          "startTime": 196.69,
+          "endTime": 205.68,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 37,
+          "sentence": "Weniger Wärme bedeutet weniger Kühlteile.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Меньше тепла — значит меньше охлаждающих элементов.",
+          "startTime": 205.68,
+          "endTime": 209.42,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 38,
+          "sentence": "Und wer schneller schalten kann, kommt mit kleineren Spulen und Kondensatoren aus.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "А тот, кто может переключаться быстрее, обходится меньшими катушками и конденсаторами.",
+          "startTime": 209.42,
+          "endTime": 214.67,
+          "matrixPartID": "d02-m03"
+        },
+        {
+          "segmentID": 39,
+          "sentence": "Das ist das ganze Geheimnis hinter den kleinen Schnellladern.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "В этом и весь секрет маленьких быстрых зарядок.",
+          "startTime": 214.67,
+          "endTime": 218.57,
+          "matrixPartID": "d02-m04"
+        },
+        {
+          "segmentID": 40,
+          "sentence": "Damit das ehrlich bleibt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Чтобы быть точными.",
+          "startTime": 218.57,
+          "endTime": 221.35,
+          "matrixPartID": "d02-m04"
+        },
+        {
+          "segmentID": 41,
+          "sentence": "Nicht alles in einem GaN-Ladegerät ist aus Galliumnitrid.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Не всё в зарядном устройстве на нитриде галлия сделано из нитрида галлия.",
+          "startTime": 221.35,
+          "endTime": 225.06,
+          "matrixPartID": "d02-m04"
+        },
+        {
+          "segmentID": 42,
+          "sentence": "Viele Teile darin sind weiterhin ganz normales Silizium.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Многие его компоненты по-прежнему сделаны из обычного кремния.",
+          "startTime": 225.06,
+          "endTime": 229.62,
+          "matrixPartID": "d02-m04"
+        },
+        {
+          "segmentID": 43,
+          "sentence": "Und GaN-Chips sind bis heute teurer als Siliziumchips.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И чипы GaN по сей день дороже кремниевых чипов.",
+          "startTime": 229.62,
+          "endTime": 233.09,
+          "matrixPartID": "d02-m04"
+        },
+        {
+          "segmentID": 44,
+          "sentence": "Genau dieser Preisunterschied ist der Grund, warum GaN noch nicht überall steckt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно эта разница в цене и объясняет, почему нитрид галлия пока встречается не везде.",
+          "startTime": 233.09,
+          "endTime": 238.87,
+          "matrixPartID": "d02-m04"
+        },
+        {
+          "segmentID": 45,
+          "sentence": "Laut Infineon kann Galliumnitrid große Ströme bei hohen Frequenzen mit geringen Verlusten schalten.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Infineon, нитрид галлия может переключать большие токи на высоких частотах с малыми потерями.",
+          "startTime": 238.87,
+          "endTime": 245.38,
+          "matrixPartID": "d02-m05"
+        },
+        {
+          "segmentID": 46,
+          "sentence": "Bei Sperrspannungen bis zu 1700 Volt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "При блокирующих напряжениях до 1700 вольт.",
+          "startTime": 245.38,
+          "endTime": 249.99,
+          "matrixPartID": "d02-m05"
+        },
+        {
+          "segmentID": 47,
+          "sentence": "Das ist weit mehr, als ein Handy je braucht.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это намного больше, чем когда-либо нужно смартфону.",
+          "startTime": 249.99,
+          "endTime": 253.32,
+          "matrixPartID": "d02-m05"
+        },
+        {
+          "segmentID": 48,
+          "sentence": "Und damit wird klar, dass es hier nicht nur um Ladegeräte geht.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И тут становится ясно, что речь идёт не только о зарядных устройствах.",
+          "startTime": 253.32,
+          "endTime": 257.45,
+          "matrixPartID": "d02-m05"
+        },
+        {
+          "segmentID": 49,
+          "sentence": "Es geht um Rechenzentren, um Elektroautos, um Solaranlagen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Речь идёт о центрах обработки данных, об электромобилях, о солнечных электростанциях.",
+          "startTime": 257.45,
+          "endTime": 262.0,
+          "matrixPartID": "d02-m05"
+        },
+        {
+          "segmentID": 50,
+          "sentence": "Die Frage ist nur, wer kann diese Chips billig genug herstellen?",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Вопрос только в том, кто сможет производить эти чипы достаточно дёшево?",
+          "startTime": 262.0,
+          "endTime": 266.55,
+          "matrixPartID": "d02-m05"
+        },
+        {
+          "segmentID": 51,
+          "sentence": "Und genau da kommt die Größe einer runden Scheibe ins Spiel.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И вот здесь в игру вступает размер круглой пластины.",
+          "startTime": 266.55,
+          "endTime": 271.07,
+          "matrixPartID": "d02-m05"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 143.08,
+          "endTime": 271.07
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d02-m01",
+          "startTime": 143.08,
+          "endTime": 165.32,
+          "durationSeconds": 22.24,
+          "audioRanges": [
+            {
+              "startTime": 143.08,
+              "endTime": 165.32
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d02-m02",
+          "startTime": 165.32,
+          "endTime": 190.15,
+          "durationSeconds": 24.83,
+          "audioRanges": [
+            {
+              "startTime": 165.32,
+              "endTime": 190.15
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d02-m03",
+          "startTime": 190.15,
+          "endTime": 214.67,
+          "durationSeconds": 24.52,
+          "audioRanges": [
+            {
+              "startTime": 190.15,
+              "endTime": 214.67
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d02-m04",
+          "startTime": 214.67,
+          "endTime": 238.87,
+          "durationSeconds": 24.2,
+          "audioRanges": [
+            {
+              "startTime": 214.67,
+              "endTime": 238.87
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d02-m05",
+          "startTime": 238.87,
+          "endTime": 271.07,
+          "durationSeconds": 32.2,
+          "audioRanges": [
+            {
+              "startTime": 238.87,
+              "endTime": 271.07
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d03",
+      "dialogName": "Как диаметр пластины влияет на цену чипа",
+      "dialogDescription": "Переход к 300 мм пластинам",
+      "startTime": 272.77000000000004,
+      "endTime": 382.23,
+      "sentences": [
+        {
+          "segmentID": 52,
+          "sentence": "Chips wachsen nicht einzeln.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Чипы не выращивают поодиночке.",
+          "startTime": 272.77000000000004,
+          "endTime": 276.43,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 53,
+          "sentence": "Sie entstehen auf runden, hauchdünnen Scheiben, den sogenannten Wafern.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Они создаются на круглых, тончайших пластинах — так называемых ваферах.",
+          "startTime": 276.43,
+          "endTime": 281.5,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 54,
+          "sentence": "Auf einem Wafer werden hunderte oder tausende Chips gleichzeitig gefertigt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "На одном вафере одновременно изготавливаются сотни или тысячи чипов.",
+          "startTime": 281.5,
+          "endTime": 286.96,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 55,
+          "sentence": "Und erst am Ende wird die Scheibe in einzelne Plättchen zerschnitten.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И только в конце пластину разрезают на отдельные кристаллы.",
+          "startTime": 286.96,
+          "endTime": 291.52,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 56,
+          "sentence": "Stell dir eine Pizza vor, aus der du kleine Quadrate ausstichst.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Представь себе пиццу, из которой ты вырезаешь маленькие квадраты.",
+          "startTime": 291.52,
+          "endTime": 295.83,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 57,
+          "sentence": "Je größer die Pizza, desto mehr Quadrate bekommst du aus einem einzigen Backvorgang.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Чем больше пицца, тем больше квадратов ты получишь за одну выпечку.",
+          "startTime": 295.83,
+          "endTime": 300.84,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 58,
+          "sentence": "Bei Wafern ist es genauso.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "С ваферами то же самое.",
+          "startTime": 300.84,
+          "endTime": 303.73,
+          "matrixPartID": "d03-m01"
+        },
+        {
+          "segmentID": 59,
+          "sentence": "Galliumnitrid für Leistungschips wurde lange auf Scheiben mit 150 oder 200 mm Durchmesser verarbeitet.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Нитрид галлия для силовых чипов долгое время обрабатывали на пластинах диаметром 150 или 200 мм.",
+          "startTime": 303.73,
+          "endTime": 311.48,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 60,
+          "sentence": "Infineon geht jetzt auf 300 mm.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Теперь Infineon переходит на 300 мм.",
+          "startTime": 311.48,
+          "endTime": 315.23,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 61,
+          "sentence": "Nach Angaben von Infineon passen auf eine 300 mm Scheibe 2,3 mal so viele Chips wie auf eine 200 mm Scheibe.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Infineon, на пластине 300 мм помещается в 2,3 раза больше чипов, чем на пластине 200 мм.",
+          "startTime": 315.23,
+          "endTime": 324.13,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 62,
+          "sentence": "Mehr als doppelt so viele Chips pro Durchgang durch die Fabrik.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Более чем вдвое больше чипов за один проход через фабрику.",
+          "startTime": 324.13,
+          "endTime": 327.65,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 63,
+          "sentence": "Das senkt die Kosten pro Chip.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это снижает стоимость одного чипа.",
+          "startTime": 327.65,
+          "endTime": 330.88,
+          "matrixPartID": "d03-m02"
+        },
+        {
+          "segmentID": 64,
+          "sentence": "Und die Kosten sind bei GaN der wunde Punkt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно стоимость — слабое место нитрида галлия.",
+          "startTime": 330.88,
+          "endTime": 334.76,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 65,
+          "sentence": "Dazu kommt ein zweiter Trick.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "К этому добавляется ещё один приём.",
+          "startTime": 334.76,
+          "endTime": 337.25,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 66,
+          "sentence": "Die Verarbeitung von Galliumnitrid auf Silizium ähnelt der normalen Siliziumfertigung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Обработка нитрида галлия на кремнии похожа на обычное производство кремния.",
+          "startTime": 337.25,
+          "endTime": 342.69,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 67,
+          "sentence": "Deshalb kann Infineon nach Berichten des deutschen Fachportals ComputerBase vorhandene Anlagen relativ günstig umrüsten, statt eine komplett neue Fabrik auf der grünen Wiese zu bauen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Поэтому, как сообщает немецкий отраслевой портал ComputerBase, Infineon может относительно недорого переоборудовать уже имеющиеся линии, вместо того чтобы строить совершенно новый завод с нуля на пустом месте.",
+          "startTime": 343.35,
+          "endTime": 354.89,
+          "matrixPartID": "d03-m03"
+        },
+        {
+          "segmentID": 68,
+          "sentence": "Die Rechnung dahinter ist einfach.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Логика здесь проста.",
+          "startTime": 354.89,
+          "endTime": 357.41,
+          "matrixPartID": "d03-m04"
+        },
+        {
+          "segmentID": 69,
+          "sentence": "Wenn GaN fast so billig wird wie Silizium, dann gibt es kaum noch einen Grund, beim alten Material zu bleiben.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Если нитрид галлия станет почти таким же дешёвым, как кремний, то почти не останется причин оставаться на старом материале.",
+          "startTime": 357.41,
+          "endTime": 364.81,
+          "matrixPartID": "d03-m04"
+        },
+        {
+          "segmentID": 70,
+          "sentence": "ComputerBase schreibt, die Serienfertigung auf 300 mm solle den Kostennachteil von GaN zumindest deutlich verringern.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "ComputerBase пишет, что серийное производство на 300 мм должно как минимум заметно сократить ценовой недостаток нитрида галлия.",
+          "startTime": 364.81,
+          "endTime": 373.35,
+          "matrixPartID": "d03-m04"
+        },
+        {
+          "segmentID": 71,
+          "sentence": "Zumindest.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По крайней мере.",
+          "startTime": 373.35,
+          "endTime": 374.99,
+          "matrixPartID": "d03-m04"
+        },
+        {
+          "segmentID": 72,
+          "sentence": "Das ist das ehrliche Wort in diesem Satz.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это и есть честное слово в этой фразе.",
+          "startTime": 374.99,
+          "endTime": 377.9,
+          "matrixPartID": "d03-m04"
+        },
+        {
+          "segmentID": 73,
+          "sentence": "Ob die Rechnung aufgeht, zeigt sich erst, wenn die Fabrik läuft.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Оправдаются ли расчёты, станет ясно только когда завод заработает.",
+          "startTime": 377.9,
+          "endTime": 382.23,
+          "matrixPartID": "d03-m04"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 272.77000000000004,
+          "endTime": 382.23
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d03-m01",
+          "startTime": 272.77000000000004,
+          "endTime": 303.73,
+          "durationSeconds": 30.96,
+          "audioRanges": [
+            {
+              "startTime": 272.77000000000004,
+              "endTime": 303.73
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d03-m02",
+          "startTime": 303.73,
+          "endTime": 330.88,
+          "durationSeconds": 27.15,
+          "audioRanges": [
+            {
+              "startTime": 303.73,
+              "endTime": 330.88
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d03-m03",
+          "startTime": 330.88,
+          "endTime": 354.89,
+          "durationSeconds": 24.01,
+          "audioRanges": [
+            {
+              "startTime": 330.88,
+              "endTime": 354.89
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d03-m04",
+          "startTime": 354.89,
+          "endTime": 382.23,
+          "durationSeconds": 27.34,
+          "audioRanges": [
+            {
+              "startTime": 354.89,
+              "endTime": 382.23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d04",
+      "dialogName": "Пилотная линия Infineon в Филлахе",
+      "dialogDescription": "Пилот и планы в Австрии",
+      "startTime": 382.23,
+      "endTime": 489.77,
+      "sentences": [
+        {
+          "segmentID": 74,
+          "sentence": "Aber wo genau soll das passieren?",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Но где именно это должно произойти?",
+          "startTime": 382.23,
+          "endTime": 384.99,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 75,
+          "sentence": "Nicht in Deutschland, sondern ein paar hundert Kilometer weiter südlich, in Kärnten.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Не в Германии, а несколькими сотнями километров южнее, в Каринтии.",
+          "startTime": 384.99,
+          "endTime": 391.16,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 76,
+          "sentence": "Villach liegt im Süden Österreichs, nicht weit von der Grenze zu Italien und Slowenien.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Филлах находится на юге Австрии, недалеко от границы с Италией и Словенией.",
+          "startTime": 394.55,
+          "endTime": 400.66,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 77,
+          "sentence": "Für Infineon ist die Stadt kein Nebenschauplatz.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Для Infineon этот город — не второстепенная площадка.",
+          "startTime": 400.66,
+          "endTime": 404.06,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 78,
+          "sentence": "Laut dem Fachmagazin Heise ist Villach das weltweite Kompetenzzentrum des Konzerns für Leistungselektronik und neue Halbleitermaterialien.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным отраслевого издания Heise, Филлах — это мировой центр компетенций концерна по силовой электронике и новым полупроводниковым материалам.",
+          "startTime": 404.06,
+          "endTime": 412.88,
+          "matrixPartID": "d04-m01"
+        },
+        {
+          "segmentID": 79,
+          "sentence": "Am 11. September 2024 meldete Infineon von dort einen Durchbruch.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "11-го сентября 2024 года Infineon сообщил оттуда о прорыве.",
+          "startTime": 412.88,
+          "endTime": 419.36,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 81,
+          "sentence": "Auf einer Pilotlinie, eingebaut in die bestehende Fertigung für Siliziumscheiben mit 300 mm, war es gelungen, GaN-Leistungschips auf solchen großen Scheiben herzustellen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "На пилотной линии, встроенной в существующее производство кремниевых пластин диаметром 300 мм, удалось изготавливать силовые чипы на нитриде галлия на таких больших пластинах.",
+          "startTime": 419.36,
+          "endTime": 430.46,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 82,
+          "sentence": "Infineon nannte sich das erste Unternehmen der Welt, das diese Technik in einer bestehenden, skalierbaren Großserienumgebung beherrscht.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Infineon назвала себя первой в мире компанией, которая владеет этой технологией в существующей, масштабируемой среде массового производства.",
+          "startTime": 430.46,
+          "endTime": 438.75,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 83,
+          "sentence": "Auch das ist eine Aussage des Unternehmens selbst.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И это тоже заявление самой компании.",
+          "startTime": 438.75,
+          "endTime": 443.32,
+          "matrixPartID": "d04-m02"
+        },
+        {
+          "segmentID": 84,
+          "sentence": "Zwei Monate später, im November 2024, wollte Infineon die ersten dieser Scheiben auf der Elektronikmesse Elektronica in München öffentlich zeigen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Два месяца спустя, в ноябре 2024 года, Infineon намеревалась публично показать первые из этих пластин на выставке электроники Electronica в Мюнхене.",
+          "startTime": 443.32,
+          "endTime": 453.79,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 85,
+          "sentence": "Der Plan danach war klar.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "План на дальнейшее был ясен.",
+          "startTime": 453.79,
+          "endTime": 456.3,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 86,
+          "sentence": "Erste Muster für Kunden sollten im vierten Quartal 2025 kommen, so berichtete es der Marktforscher TrendForce unter Berufung auf Infineon.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Первые образцы для клиентов должны были появиться в четвёртом квартале 2025 года, как сообщил аналитик рынка TrendForce со ссылкой на Infineon.",
+          "startTime": 456.3,
+          "endTime": 465.27,
+          "matrixPartID": "d04-m03"
+        },
+        {
+          "segmentID": 87,
+          "sentence": "Von der Pilotlinie bis zur Ankündigung einer echten Serienfertigung vergingen also gut zwei Jahre.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Итак, от пилотной линии до объявления о настоящем серийном производстве прошло чуть больше двух лет.",
+          "startTime": 465.27,
+          "endTime": 472.72,
+          "matrixPartID": "d04-m04"
+        },
+        {
+          "segmentID": 88,
+          "sentence": "Das klingt lang, ist in der Chipindustrie aber eher schnell.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это звучит долго, но в чип-индустрии это скорее быстро.",
+          "startTime": 472.72,
+          "endTime": 477.77,
+          "matrixPartID": "d04-m04"
+        },
+        {
+          "segmentID": 89,
+          "sentence": "In Villach arbeiten laut Heise rund 4.800 Menschen für Infineon.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Heise, в Филлахе на Infineon работают около 4 800 человек.",
+          "startTime": 477.77,
+          "endTime": 482.91,
+          "matrixPartID": "d04-m04"
+        },
+        {
+          "segmentID": 90,
+          "sentence": "In ganz Österreich sind es etwa 5.800, darunter rund 2.500 in Forschung und Entwicklung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По всей Австрии — около 5 800, из них примерно 2 500 в исследованиях и разработках.",
+          "startTime": 482.91,
+          "endTime": 489.77,
+          "matrixPartID": "d04-m04"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 382.23,
+          "endTime": 489.77
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d04-m01",
+          "startTime": 382.23,
+          "endTime": 412.88,
+          "durationSeconds": 30.65,
+          "audioRanges": [
+            {
+              "startTime": 382.23,
+              "endTime": 412.88
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d04-m02",
+          "startTime": 412.88,
+          "endTime": 443.32,
+          "durationSeconds": 30.44,
+          "audioRanges": [
+            {
+              "startTime": 412.88,
+              "endTime": 443.32
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d04-m03",
+          "startTime": 443.32,
+          "endTime": 465.27,
+          "durationSeconds": 21.95,
+          "audioRanges": [
+            {
+              "startTime": 443.32,
+              "endTime": 465.27
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d04-m04",
+          "startTime": 465.27,
+          "endTime": 489.77,
+          "durationSeconds": 24.5,
+          "audioRanges": [
+            {
+              "startTime": 465.27,
+              "endTime": 489.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d05",
+      "dialogName": "Почему TSMC уходит с рынка GaN",
+      "dialogDescription": "Сокращение и причины",
+      "startTime": 489.77,
+      "endTime": 650.27,
+      "sentences": [
+        {
+          "segmentID": 91,
+          "sentence": "Und während in Kärnten die ersten großen Scheiben aus der Pilotlinie kamen, fiel auf der anderen Seite der Welt eine Entscheidung, mit der kaum jemand gerechnet hatte.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И пока в Каринтии с пилотной линии выходили первые крупные пластины, на другой стороне света было принято решение, которого почти никто не ожидал.",
+          "startTime": 489.77,
+          "endTime": 500.94,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 94,
+          "sentence": "Hsinchu, Taiwan.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Синьчжу, Тайвань.",
+          "startTime": 513.65,
+          "endTime": 516.22,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 95,
+          "sentence": "Hier sitzt TSMC, das Unternehmen, das die Chips für die größten Technikkonzerne der Welt fertigt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Здесь находится TSMC — компания, которая производит чипы для крупнейших технологических корпораций мира.",
+          "startTime": 516.22,
+          "endTime": 523.56,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 96,
+          "sentence": "Und in einer älteren Fabrik auf diesem Gelände, Fab 5, wird auch Galliumnitrid gefertigt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И на старом заводе на этой площадке, Fab 5, тоже производится нитрид галлия.",
+          "startTime": 523.56,
+          "endTime": 530.05,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 97,
+          "sentence": "Aber nicht mehr lange.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Но уже недолго.",
+          "startTime": 530.05,
+          "endTime": 531.87,
+          "matrixPartID": "d05-m01"
+        },
+        {
+          "segmentID": 98,
+          "sentence": "Nach Berichten taiwanischer Zeitungen, die TrendForce zusammengefasst hat, fiel die Entscheidung Mitte Juni 2025 an der Konzernspitze.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Согласно сообщениям тайваньских газет, которые обобщила TrendForce, решение было принято в середине июня 2025 года на уровне руководства концерна.",
+          "startTime": 531.87,
+          "endTime": 541.33,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 99,
+          "sentence": "TSMC steigt aus der Auftragsfertigung von GaN-Wafern aus, spätestens zum 31. Juli 2027.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "TSMC выходит из контрактного производства GaN-пластин, не позднее 31-го июля 2027 года.",
+          "startTime": 541.33,
+          "endTime": 550.35,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 101,
+          "sentence": "Auch die Entwicklung für GaN auf 200mm Scheiben werde eingestellt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Разработка GaN на 200-мм пластинах также будет прекращена.",
+          "startTime": 550.35,
+          "endTime": 554.57,
+          "matrixPartID": "d05-m02"
+        },
+        {
+          "segmentID": 102,
+          "sentence": "Die Begründung, wie sie die Zeitung Commercial Times wiedergab, wachsender Preisdruck durch Konkurrenten aus China.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Причина, как ее передала газета Commercial Times, — растущее ценовое давление со стороны конкурентов из Китая.",
+          "startTime": 554.57,
+          "endTime": 562.51,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 103,
+          "sentence": "Statt in einen Preiskrieg zu ziehen, habe TSMC lieber einen strategischen Rückzug gewählt, weil das GaN-Geschäft klein ist und wenig Gewinn bringt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Вместо того чтобы ввязываться в ценовую войну, TSMC предпочла стратегическое отступление, поскольку бизнес по GaN невелик и приносит мало прибыли.",
+          "startTime": 562.51,
+          "endTime": 571.99,
+          "matrixPartID": "d05-m03"
+        },
+        {
+          "segmentID": 104,
+          "sentence": "Wie klein, zeigen die Zahlen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Насколько он мал, показывают цифры.",
+          "startTime": 571.99,
+          "endTime": 574.97,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 105,
+          "sentence": "TSMC fertigte laut diesen Berichten 3.000 bis 4.000 GaN-Scheiben mit 150mm pro Monat.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Согласно этим сообщениям, TSMC производила 3 000–4 000 GaN-пластин диаметром 150 мм в месяц.",
+          "startTime": 574.97,
+          "endTime": 582.45,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 106,
+          "sentence": "Größter Kunde war der amerikanische Chip-Entwickler Navitas mit mehr als der Hälfte der Menge.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Крупнейшим заказчиком был американский разработчик чипов Navitas, на долю которого приходилось более половины объема.",
+          "startTime": 582.45,
+          "endTime": 589.48,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 107,
+          "sentence": "Für einen Konzern, der jedes Jahr Milliarden mit modernsten Prozessoren umsetzt, ist das ein Randgeschäft.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Для концерна, который ежегодно получает миллиарды на продаже самых современных процессоров, это побочный бизнес.",
+          "startTime": 589.48,
+          "endTime": 596.55,
+          "matrixPartID": "d05-m04"
+        },
+        {
+          "segmentID": 108,
+          "sentence": "Und hier muss man fair bleiben.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И здесь нужно быть справедливым.",
+          "startTime": 596.55,
+          "endTime": 598.78,
+          "matrixPartID": "d05-m05"
+        },
+        {
+          "segmentID": 109,
+          "sentence": "TSMC gibt nur diesen einen Bereich auf.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "TSMC отказывается только от этого одного направления.",
+          "startTime": 598.78,
+          "endTime": 602.66,
+          "matrixPartID": "d05-m05"
+        },
+        {
+          "segmentID": 110,
+          "sentence": "TSMC hört nicht auf, Chips zu bauen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "TSMC не прекращает производство чипов.",
+          "startTime": 602.66,
+          "endTime": 605.17,
+          "matrixPartID": "d05-m05"
+        },
+        {
+          "segmentID": 111,
+          "sentence": "Im Gegenteil.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Наоборот.",
+          "startTime": 605.17,
+          "endTime": 607.32,
+          "matrixPartID": "d05-m05"
+        },
+        {
+          "segmentID": 112,
+          "sentence": "Der Konzern betonte, seine Finanzziele blieben unberührt und erwartete für 2025 ein Umsatzwachstum in Dollar von 24 bis 26 Prozent.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Концерн подчеркнул, что его финансовые цели остаются без изменений, и ожидал на 2025 год роста выручки в долларах на 24–26 процентов.",
+          "startTime": 607.32,
+          "endTime": 618.55,
+          "matrixPartID": "d05-m05"
+        },
+        {
+          "segmentID": 113,
+          "sentence": "Was mit Fab 5 passiert, ist offiziell nicht bestätigt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Что произойдет с Fab 5, официально не подтверждено.",
+          "startTime": 620.09,
+          "endTime": 624.39,
+          "matrixPartID": "d05-m06"
+        },
+        {
+          "segmentID": 114,
+          "sentence": "Einige Berichte sprechen davon, dass dort künftig moderne Chip-Gehäuse entstehen sollen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Некоторые сообщения говорят о том, что там в будущем будут производиться современные корпуса для чипов.",
+          "startTime": 624.39,
+          "endTime": 630.14,
+          "matrixPartID": "d05-m06"
+        },
+        {
+          "segmentID": 115,
+          "sentence": "Navitas jedenfalls zieht seine Fertigung zu einem anderen taiwanischen Hersteller um.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Navitas, во всяком случае, переносит свое производство к другому тайваньскому производителю.",
+          "startTime": 630.14,
+          "endTime": 635.05,
+          "matrixPartID": "d05-m06"
+        },
+        {
+          "segmentID": 116,
+          "sentence": "Zu Powerchip.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "К Powerchip.",
+          "startTime": 635.05,
+          "endTime": 637.31,
+          "matrixPartID": "d05-m06"
+        },
+        {
+          "segmentID": 117,
+          "sentence": "Der Rückzug des Riesen ist also keine Niederlage im großen Spiel.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Так что отход гиганта — это не поражение в большой игре.",
+          "startTime": 637.31,
+          "endTime": 642.06,
+          "matrixPartID": "d05-m06"
+        },
+        {
+          "segmentID": 118,
+          "sentence": "Aber er hinterlässt eine Lücke.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Но он оставляет после себя пустоту.",
+          "startTime": 642.06,
+          "endTime": 644.64,
+          "matrixPartID": "d05-m06"
+        },
+        {
+          "segmentID": 119,
+          "sentence": "Und in diese Lücke drängt ein Konzern, der von ganz woanders kommt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И в эту пустоту устремляется концерн, который пришел совсем из другого места.",
+          "startTime": 644.64,
+          "endTime": 650.27,
+          "matrixPartID": "d05-m06"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 489.77,
+          "endTime": 500.94
+        },
+        {
+          "startTime": 513.65,
+          "endTime": 650.27
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d05-m01",
+          "startTime": 489.77,
+          "endTime": 531.87,
+          "durationSeconds": 29.39,
+          "audioRanges": [
+            {
+              "startTime": 489.77,
+              "endTime": 500.94
+            },
+            {
+              "startTime": 513.65,
+              "endTime": 531.87
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m02",
+          "startTime": 531.87,
+          "endTime": 554.57,
+          "durationSeconds": 22.7,
+          "audioRanges": [
+            {
+              "startTime": 531.87,
+              "endTime": 554.57
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m03",
+          "startTime": 554.57,
+          "endTime": 571.99,
+          "durationSeconds": 17.42,
+          "audioRanges": [
+            {
+              "startTime": 554.57,
+              "endTime": 571.99
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m04",
+          "startTime": 571.99,
+          "endTime": 596.55,
+          "durationSeconds": 24.56,
+          "audioRanges": [
+            {
+              "startTime": 571.99,
+              "endTime": 596.55
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m05",
+          "startTime": 596.55,
+          "endTime": 618.55,
+          "durationSeconds": 22.0,
+          "audioRanges": [
+            {
+              "startTime": 596.55,
+              "endTime": 618.55
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d05-m06",
+          "startTime": 618.55,
+          "endTime": 650.27,
+          "durationSeconds": 31.72,
+          "audioRanges": [
+            {
+              "startTime": 618.55,
+              "endTime": 650.27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d06",
+      "dialogName": "Как Innoscience стала лидером рынка",
+      "dialogDescription": "Рост, цены и лидерство",
+      "startTime": 651.97,
+      "endTime": 801.0,
+      "sentences": [
+        {
+          "segmentID": 120,
+          "sentence": "Suzhou, eine Industriestadt westlich von Shanghai.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Сучжоу, промышленный город к западу от Шанхая.",
+          "startTime": 651.97,
+          "endTime": 657.05,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 121,
+          "sentence": "Hier hat Innoscience seinen Sitz.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Здесь находится штаб-квартира Innoscience.",
+          "startTime": 657.05,
+          "endTime": 659.7,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 122,
+          "sentence": "Ein Unternehmen, das sich ganz auf Galliumnitrid spezialisiert hat.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Компания, которая полностью специализируется на нитриде галлия.",
+          "startTime": 659.7,
+          "endTime": 664.44,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 123,
+          "sentence": "Innoscience war nach eigenen Angaben das erste Unternehmen der Welt, das GaN auf Silizium im großen Stil auf 8 Zoll Scheiben fertigte.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По собственным данным, Innoscience была первой в мире компанией, которая наладила крупносерийное производство GaN на кремнии на 8-дюймовых пластинах.",
+          "startTime": 664.44,
+          "endTime": 673.43,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 124,
+          "sentence": "8 Zoll, das sind 200 Millimeter.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "8 дюймов — это 200 миллиметров.",
+          "startTime": 673.43,
+          "endTime": 676.32,
+          "matrixPartID": "d06-m01"
+        },
+        {
+          "segmentID": 125,
+          "sentence": "Ende 2024 lag die Kapazität laut TrendForce bei 13.000 Scheiben im Monat, mit einer Ausbeute von über 95 Prozent.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "К концу 2024 года, по данным TrendForce, мощность составляла 13 000 пластин в месяц при выходе более 95 процентов.",
+          "startTime": 677.61,
+          "endTime": 687.67,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 126,
+          "sentence": "Bis Ende 2025 sollten es 20.000 werden.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "К концу 2025 года должно было стать 20 000.",
+          "startTime": 687.67,
+          "endTime": 691.32,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 127,
+          "sentence": "Zum Vergleich, TSMC kam auf 3.000 bis 4.000 kleinere Scheiben.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Для сравнения, TSMC выпускала 3000–4000 более мелких пластин.",
+          "startTime": 691.32,
+          "endTime": 697.66,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 128,
+          "sentence": "Innoscience baut also nicht nur mehr, sondern auf größeren Scheiben.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Таким образом, Innoscience производит не только больше, но и на более крупных пластинах.",
+          "startTime": 697.66,
+          "endTime": 702.4,
+          "matrixPartID": "d06-m02"
+        },
+        {
+          "segmentID": 129,
+          "sentence": "Das Ergebnis sieht man in den Marktanteilen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Результат виден по долям рынка.",
+          "startTime": 702.4,
+          "endTime": 705.91,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 130,
+          "sentence": "Nach Zahlen von Yole hielt Innoscience im Jahr 2024 rund 30 Prozent des Weltmarkts für GaN-Leistungsbauteile.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Yole, в 2024 году Innoscience занимала около 30 процентов мирового рынка силовых компонентов на GaN.",
+          "startTime": 705.91,
+          "endTime": 713.61,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 131,
+          "sentence": "Dahinter Navitas mit 17 Prozent, Power Integrations mit gut 15, EPC mit gut 13.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Далее идут Navitas с 17 процентами, Power Integrations с чуть более 15, EPC с чуть более 13.",
+          "startTime": 713.61,
+          "endTime": 722.93,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 132,
+          "sentence": "Und Infineon?",
+          "person": "A",
+          "personName": null,
+          "translationRu": "А Infineon?",
+          "startTime": 722.93,
+          "endTime": 724.67,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 133,
+          "sentence": "Auf Platz 5 mit 11,2 Prozent.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "На 5-м месте с 11,2 процента.",
+          "startTime": 724.67,
+          "endTime": 728.53,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 134,
+          "sentence": "Der deutsche Konzern ist in diesem Rennen also nicht der Favorit, sondern der Verfolger.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Так что немецкий концерн в этой гонке не фаворит, а преследователь.",
+          "startTime": 728.53,
+          "endTime": 734.64,
+          "matrixPartID": "d06-m03"
+        },
+        {
+          "segmentID": 135,
+          "sentence": "Wie Innoscience so stark wurde, verrät ein Blick in die Bilanz.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Как Innoscience так усилилась, показывает взгляд на баланс.",
+          "startTime": 734.64,
+          "endTime": 738.36,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 136,
+          "sentence": "Der Umsatz 2024 lag bei 828 Millionen Yuan.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Выручка в 2024 году составила 828 миллионов юаней.",
+          "startTime": 738.36,
+          "endTime": 744.99,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 137,
+          "sentence": "Ein Plus von fast 40 Prozent.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Рост почти на 40 процентов.",
+          "startTime": 744.99,
+          "endTime": 748.12,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 138,
+          "sentence": "Die Bruttomarge aber war negativ.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Но валовая маржа была отрицательной.",
+          "startTime": 748.12,
+          "endTime": 751.21,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 139,
+          "sentence": "Minus 19,5 Prozent.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Минус 19,5 процента.",
+          "startTime": 751.21,
+          "endTime": 754.36,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 140,
+          "sentence": "Im Jahr davor sogar minus 61,6 Prozent.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "В предыдущем году — даже минус 61,6 процента.",
+          "startTime": 754.36,
+          "endTime": 758.95,
+          "matrixPartID": "d06-m04"
+        },
+        {
+          "segmentID": 141,
+          "sentence": "Einfach gesagt, Innoscience verkaufte seine Chips zu Preisen unter den Herstellungskosten.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Проще говоря, Innoscience продавала свои чипы по ценам ниже себестоимости.",
+          "startTime": 758.95,
+          "endTime": 764.33,
+          "matrixPartID": "d06-m05"
+        },
+        {
+          "segmentID": 142,
+          "sentence": "Schon im September 2024 berichtete das taiwanische Branchenblatt Digitimes, Innoscience habe die Preise deutlich gesenkt und andere Hersteller hätten darauf reagiert.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Еще в сентябре 2024 года тайваньское отраслевое издание Digitimes сообщало, что Innoscience заметно снизила цены, и другие производители отреагировали на это.",
+          "startTime": 764.33,
+          "endTime": 776.45,
+          "matrixPartID": "d06-m05"
+        },
+        {
+          "segmentID": 143,
+          "sentence": "Das ist genau die Art von Preisdruck, die laut den Berichten aus Taiwan TSMC zum Ausstieg bewogen hat.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно такое ценовое давление, согласно сообщениям из Тайваня, и побудило TSMC уйти с рынка.",
+          "startTime": 776.45,
+          "endTime": 784.81,
+          "matrixPartID": "d06-m06"
+        },
+        {
+          "segmentID": 144,
+          "sentence": "Die Führung von Innoscience sagt dazu, GaN passe wohl ohnehin nicht gut zum Modell der reinen Auftragsfertigung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Руководство Innoscience при этом говорит, что GaN, вероятно, в любом случае плохо подходит к модели чисто контрактного производства.",
+          "startTime": 784.81,
+          "endTime": 791.89,
+          "matrixPartID": "d06-m06"
+        },
+        {
+          "segmentID": 145,
+          "sentence": "Besser sei es, wenn ein Unternehmen Entwicklung und Fertigung unter einem Dach hat.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Лучше, если у компании разработка и производство находятся под одной крышей.",
+          "startTime": 791.89,
+          "endTime": 797.91,
+          "matrixPartID": "d06-m06"
+        },
+        {
+          "segmentID": 146,
+          "sentence": "Und genau so arbeitet auch Infineon.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И именно так работает Infineon.",
+          "startTime": 797.91,
+          "endTime": 801.0,
+          "matrixPartID": "d06-m06"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 651.97,
+          "endTime": 801.0
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d06-m01",
+          "startTime": 651.97,
+          "endTime": 676.32,
+          "durationSeconds": 24.35,
+          "audioRanges": [
+            {
+              "startTime": 651.97,
+              "endTime": 676.32
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m02",
+          "startTime": 676.32,
+          "endTime": 702.4,
+          "durationSeconds": 26.08,
+          "audioRanges": [
+            {
+              "startTime": 676.32,
+              "endTime": 702.4
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m03",
+          "startTime": 702.4,
+          "endTime": 734.64,
+          "durationSeconds": 32.24,
+          "audioRanges": [
+            {
+              "startTime": 702.4,
+              "endTime": 734.64
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m04",
+          "startTime": 734.64,
+          "endTime": 758.95,
+          "durationSeconds": 24.31,
+          "audioRanges": [
+            {
+              "startTime": 734.64,
+              "endTime": 758.95
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m05",
+          "startTime": 758.95,
+          "endTime": 776.45,
+          "durationSeconds": 17.5,
+          "audioRanges": [
+            {
+              "startTime": 758.95,
+              "endTime": 776.45
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d06-m06",
+          "startTime": 776.45,
+          "endTime": 801.0,
+          "durationSeconds": 24.55,
+          "audioRanges": [
+            {
+              "startTime": 776.45,
+              "endTime": 801.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d07",
+      "dialogName": "Инвестиции в производство в Австрии",
+      "dialogDescription": "Деньги, субсидии и заявления",
+      "startTime": 802.7,
+      "endTime": 914.2,
+      "sentences": [
+        {
+          "segmentID": 147,
+          "sentence": "Jetzt zum Geld.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Теперь к деньгам.",
+          "startTime": 802.7,
+          "endTime": 805.96,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 148,
+          "sentence": "Infineon will in Villach bis zum Jahr 2034 rund 1,1 Milliarden Euro investieren.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Infineon намерена к 2034 году инвестировать в Филлахе около 1,1 миллиарда евро.",
+          "startTime": 805.96,
+          "endTime": 813.53,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 149,
+          "sentence": "Das Geld fließt in bestehende Reinräume am Standort, nicht in einen Neubau von Grund auf.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Деньги пойдут на существующие чистые помещения предприятия, а не на строительство с нуля.",
+          "startTime": 813.53,
+          "endTime": 819.0,
+          "matrixPartID": "d07-m01"
+        },
+        {
+          "segmentID": 150,
+          "sentence": "Ein Teil kommt aus öffentlichen Kassen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Часть средств поступит из государственных источников.",
+          "startTime": 819.0,
+          "endTime": 822.62,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 151,
+          "sentence": "Im Rahmen des europäischen Chip-Gesetzes, des European Chips Act, hat die EU-Kommission staatliche Beihilfen von bis zu 319 Millionen Euro genehmigt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "В рамках европейского закона о чипах, European Chips Act, Еврокомиссия одобрила государственную помощь в размере до 319 миллионов евро.",
+          "startTime": 822.62,
+          "endTime": 833.72,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 152,
+          "sentence": "Die förmliche Zusage des österreichischen Wirtschaftsministeriums stand zum Zeitpunkt der Ankündigung aber noch aus.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Но официальное подтверждение со стороны австрийского министерства экономики на момент объявления еще отсутствовало.",
+          "startTime": 833.72,
+          "endTime": 840.68,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 153,
+          "sentence": "Auch das gehört zur ehrlichen Rechnung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И это тоже входит в честный расчет.",
+          "startTime": 840.68,
+          "endTime": 843.28,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 154,
+          "sentence": "Ein Teil der Finanzierung ist noch nicht endgültig unterschrieben.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Часть финансирования еще не подписана окончательно.",
+          "startTime": 843.28,
+          "endTime": 846.82,
+          "matrixPartID": "d07-m02"
+        },
+        {
+          "segmentID": 155,
+          "sentence": "Für Österreich ist das ein großer Moment.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Для Австрии это большой момент.",
+          "startTime": 846.82,
+          "endTime": 850.88,
+          "matrixPartID": "d07-m03"
+        },
+        {
+          "segmentID": 156,
+          "sentence": "Bundeskanzler Christian Stocker sprach laut Heise von einer der größten Einzelinvestitionen in der Geschichte der österreichischen Hightech-Industrie.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Канцлер федерального правительства Кристиан Штокер, по данным Heise, говорил об одной из крупнейших единичных инвестиций в истории австрийской высокотехнологичной индустрии.",
+          "startTime": 850.88,
+          "endTime": 859.89,
+          "matrixPartID": "d07-m03"
+        },
+        {
+          "segmentID": 157,
+          "sentence": "Wirtschaftsminister Wolfgang Hattmannsdorfer erinnerte an eine unbequeme Zahl.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Министр экономики Вольфганг Хаттманнсдорфер напомнил о неудобной цифре.",
+          "startTime": 859.89,
+          "endTime": 865.52,
+          "matrixPartID": "d07-m03"
+        },
+        {
+          "segmentID": 158,
+          "sentence": "Europa stellt derzeit nur etwa 10 Prozent der weltweiten Chips her.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "В настоящее время Европа производит лишь около 10 процентов мировых чипов.",
+          "startTime": 865.52,
+          "endTime": 870.8,
+          "matrixPartID": "d07-m03"
+        },
+        {
+          "segmentID": 159,
+          "sentence": "Genau deshalb gibt es das Chip-Gesetz, mit dem Europa bei Halbleitern unabhängiger werden will.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно поэтому и существует закон о чипах, с помощью которого Европа хочет стать более независимой в области полупроводников.",
+          "startTime": 870.8,
+          "endTime": 876.97,
+          "matrixPartID": "d07-m03"
+        },
+        {
+          "segmentID": 160,
+          "sentence": "Infineon-Chef Jochen Hanebeck erklärte, man werde das erste Unternehmen der Welt sein, das Leistungselektronik aus Galliumnitrid in die Massenfertigung bringt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Глава Infineon Йохен Ханебек заявил, что компания станет первой в мире, которая выведет силовую электронику на основе нитрида галлия в массовое производство.",
+          "startTime": 876.97,
+          "endTime": 888.18,
+          "matrixPartID": "d07-m04"
+        },
+        {
+          "segmentID": 161,
+          "sentence": "Ein großer Satz.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Смелое заявление.",
+          "startTime": 888.18,
+          "endTime": 890.16,
+          "matrixPartID": "d07-m04"
+        },
+        {
+          "segmentID": 162,
+          "sentence": "Ob es stimmt, wird man frühestens Ende 2027 überprüfen können, wenn die ersten Serienchips die Fabrik verlassen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Проверить, так ли это, можно будет не раньше конца 2027 года, когда первые серийные чипы покинут завод.",
+          "startTime": 890.16,
+          "endTime": 898.51,
+          "matrixPartID": "d07-m04"
+        },
+        {
+          "segmentID": 163,
+          "sentence": "Wie viele neue Arbeitsplätze entstehen, hat Infineon nicht beziffert.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Сколько новых рабочих мест будет создано, Infineon не уточнила.",
+          "startTime": 898.51,
+          "endTime": 902.99,
+          "matrixPartID": "d07-m05"
+        },
+        {
+          "segmentID": 164,
+          "sentence": "Auch eine Kapazität in Scheiben pro Monat wurde nicht genannt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Не была названа и мощность в пластинах в месяц.",
+          "startTime": 902.99,
+          "endTime": 908.15,
+          "matrixPartID": "d07-m05"
+        },
+        {
+          "segmentID": 165,
+          "sentence": "Wir wissen also, wie viel Geld fließt, aber noch nicht, wie viele Chips am Ende herauskommen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Итак, мы знаем, сколько денег будет вложено, но пока не знаем, сколько чипов в итоге получится.",
+          "startTime": 908.15,
+          "endTime": 914.2,
+          "matrixPartID": "d07-m05"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 802.7,
+          "endTime": 914.2
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d07-m01",
+          "startTime": 802.7,
+          "endTime": 819.0,
+          "durationSeconds": 16.3,
+          "audioRanges": [
+            {
+              "startTime": 802.7,
+              "endTime": 819.0
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d07-m02",
+          "startTime": 819.0,
+          "endTime": 846.82,
+          "durationSeconds": 27.82,
+          "audioRanges": [
+            {
+              "startTime": 819.0,
+              "endTime": 846.82
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d07-m03",
+          "startTime": 846.82,
+          "endTime": 876.97,
+          "durationSeconds": 30.15,
+          "audioRanges": [
+            {
+              "startTime": 846.82,
+              "endTime": 876.97
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d07-m04",
+          "startTime": 876.97,
+          "endTime": 898.51,
+          "durationSeconds": 21.54,
+          "audioRanges": [
+            {
+              "startTime": 876.97,
+              "endTime": 898.51
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d07-m05",
+          "startTime": 898.51,
+          "endTime": 914.2,
+          "durationSeconds": 15.69,
+          "audioRanges": [
+            {
+              "startTime": 898.51,
+              "endTime": 914.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d08",
+      "dialogName": "Зачем Infineon купила GaN Systems",
+      "dialogDescription": "Канадская база и патенты",
+      "startTime": 923.12,
+      "endTime": 1051.04,
+      "sentences": [
+        {
+          "segmentID": 167,
+          "sentence": "Denn die eigentliche Geschichte hinter dieser Wette begann schon drei Jahre früher, und zwar in Kanada.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Потому что настоящая история, стоящая за этой ставкой, началась уже тремя годами раньше, а именно в Канаде.",
+          "startTime": 923.12,
+          "endTime": 929.4,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 168,
+          "sentence": "Ottawa, die Hauptstadt Kanadas.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Оттава, столица Канады.",
+          "startTime": 932.61,
+          "endTime": 936.39,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 169,
+          "sentence": "Dort saß ein Unternehmen namens GaN Systems, spezialisiert auf Leistungschips aus Galliumnitrid und auf das Wissen, wie man sie in Geräte einbaut.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Там располагалась компания под названием GaN Systems, специализировавшаяся на силовых чипах из нитрида галлия и на знаниях о том, как встраивать их в устройства.",
+          "startTime": 936.39,
+          "endTime": 945.86,
+          "matrixPartID": "d08-m01"
+        },
+        {
+          "segmentID": 170,
+          "sentence": "Im März 2023 kündigte Infineon an, GaN Systems für 830 Millionen US-Dollar zu übernehmen, komplett in bar und aus eigenen Mitteln.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "В марте 2023 года Infineon объявила о покупке GaN Systems за 830 миллионов долларов США, полностью за наличные и за счет собственных средств.",
+          "startTime": 945.86,
+          "endTime": 957.01,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 171,
+          "sentence": "Am 24. Oktober 2023 war der Kauf abgeschlossen, alle Genehmigungen der Behörden lagen vor.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "24-го октября 2023 года сделка была завершена, все разрешения от государственных органов были получены.",
+          "startTime": 957.01,
+          "endTime": 965.06,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 173,
+          "sentence": "Nach eigenen Angaben verfügte Infineon danach über rund 450 GaN-Fachleute und mehr als 350 Patentfamilien rund um Galliumnitrid.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По собственным данным, после этого Infineon располагала примерно 450 специалистами по GaN и более чем 350 патентными семействами, связанными с нитридом галлия.",
+          "startTime": 965.06,
+          "endTime": 975.8,
+          "matrixPartID": "d08-m02"
+        },
+        {
+          "segmentID": 174,
+          "sentence": "Jochen Hanebeck sagte damals, die Übernahme beschleunige die GaN-Pläne des Konzerns erheblich.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Тогда Йохен Ханебек сказал, что это поглощение значительно ускорит планы концерна по GaN.",
+          "startTime": 975.8,
+          "endTime": 982.72,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 175,
+          "sentence": "Im Rückblick sieht man, was gemeint war.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Оглядываясь назад, видно, что именно имелось в виду.",
+          "startTime": 982.72,
+          "endTime": 984.92,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 176,
+          "sentence": "Die Kanadier brachten Produkte, Kunden und Anwendungswissen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Канадцы принесли продукты, клиентов и прикладные знания.",
+          "startTime": 984.92,
+          "endTime": 989.98,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 177,
+          "sentence": "Villach brachte die Fabrik und die Erfahrung mit großen Silizium-Scheiben.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Виллах принес фабрику и опыт работы с большими кремниевыми пластинами.",
+          "startTime": 989.98,
+          "endTime": 994.91,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 178,
+          "sentence": "Weniger als ein Jahr nach dem Kauf kamen in Villach die ersten GaN-Scheiben mit 300 Millimetern aus der Pilotlinie.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Менее чем через год после покупки в Виллахе с пилотной линии вышли первые GaN-пластины диаметром 300 миллиметров.",
+          "startTime": 994.91,
+          "endTime": 1002.87,
+          "matrixPartID": "d08-m03"
+        },
+        {
+          "segmentID": 179,
+          "sentence": "Der Name aus Kanada ist dabei nicht verschwunden.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "При этом название из Канады никуда не исчезло.",
+          "startTime": 1002.87,
+          "endTime": 1006.26,
+          "matrixPartID": "d08-m04"
+        },
+        {
+          "segmentID": 180,
+          "sentence": "Bei Infineon gibt es heute einen eigenen Geschäftsbereich, der weiter GaN Systems heißt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "У Infineon сегодня есть собственное бизнес-подразделение, которое по-прежнему называется GaN Systems.",
+          "startTime": 1006.26,
+          "endTime": 1012.36,
+          "matrixPartID": "d08-m04"
+        },
+        {
+          "segmentID": 181,
+          "sentence": "Geleitet wird er von Johannes Schoiswohl, Senior Vice President bei Infineon.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Им руководит Йоханнес Шойсволь, старший вице-президент Infineon.",
+          "startTime": 1012.36,
+          "endTime": 1017.52,
+          "matrixPartID": "d08-m04"
+        },
+        {
+          "segmentID": 182,
+          "sentence": "Aus einem Zukauf ist also ein fester Teil des Konzerns geworden, mit Forschern in Nordamerika und einer Fabrik in den Alpen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Таким образом, из приобретения эта компания стала неотъемлемой частью концерна — с исследователями в Северной Америке и фабрикой в Альпах.",
+          "startTime": 1017.52,
+          "endTime": 1026.06,
+          "matrixPartID": "d08-m04"
+        },
+        {
+          "segmentID": 183,
+          "sentence": "Patente sind in diesem Geschäft keine Nebensache.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Патенты в этом бизнесе — вовсе не второстепенный вопрос.",
+          "startTime": 1027.16,
+          "endTime": 1030.92,
+          "matrixPartID": "d08-m05"
+        },
+        {
+          "segmentID": 184,
+          "sentence": "Wer ein neues Material beherrschen will, muss nicht nur bauen können, sondern auch beweisen, dass niemand anderes die eigenen Ideen kopiert.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Кто хочет освоить новый материал, должен не только уметь производить его, но и доказывать, что никто другой не копирует его идеи.",
+          "startTime": 1030.92,
+          "endTime": 1038.42,
+          "matrixPartID": "d08-m05"
+        },
+        {
+          "segmentID": 185,
+          "sentence": "Laut Infineon besitzt der Konzern inzwischen rund 450 GaN-Patentfamilien.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Infineon, концерн теперь владеет примерно 450 патентными семействами по GaN.",
+          "startTime": 1038.42,
+          "endTime": 1045.59,
+          "matrixPartID": "d08-m05"
+        },
+        {
+          "segmentID": 186,
+          "sentence": "Und mit genau diesen Patenten ist Infineon gegen Innoscience vor Gericht gezogen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно с этими патентами Infineon и обратилась в суд против Innoscience.",
+          "startTime": 1045.59,
+          "endTime": 1051.04,
+          "matrixPartID": "d08-m05"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 923.12,
+          "endTime": 1051.04
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d08-m01",
+          "startTime": 923.12,
+          "endTime": 945.86,
+          "durationSeconds": 22.74,
+          "audioRanges": [
+            {
+              "startTime": 923.12,
+              "endTime": 945.86
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d08-m02",
+          "startTime": 945.86,
+          "endTime": 975.8,
+          "durationSeconds": 29.94,
+          "audioRanges": [
+            {
+              "startTime": 945.86,
+              "endTime": 975.8
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d08-m03",
+          "startTime": 975.8,
+          "endTime": 1002.87,
+          "durationSeconds": 27.07,
+          "audioRanges": [
+            {
+              "startTime": 975.8,
+              "endTime": 1002.87
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d08-m04",
+          "startTime": 1002.87,
+          "endTime": 1026.06,
+          "durationSeconds": 23.19,
+          "audioRanges": [
+            {
+              "startTime": 1002.87,
+              "endTime": 1026.06
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d08-m05",
+          "startTime": 1026.06,
+          "endTime": 1051.04,
+          "durationSeconds": 24.98,
+          "audioRanges": [
+            {
+              "startTime": 1026.06,
+              "endTime": 1051.04
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d09",
+      "dialogName": "Патентные споры в США и Германии",
+      "dialogDescription": "Суды в США и Германии",
+      "startTime": 1051.04,
+      "endTime": 1221.77,
+      "sentences": [
+        {
+          "segmentID": 187,
+          "sentence": "Der Kampf um Galliumnitrid wird also nicht nur in Reinräumen geführt, sondern auch in Gerichtssälen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Борьба за нитрид галлия ведётся, таким образом, не только в чистых помещениях, но и в залах суда.",
+          "startTime": 1051.04,
+          "endTime": 1057.71,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 188,
+          "sentence": "Und zwar auf zwei Kontinenten gleichzeitig.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Причём одновременно на двух континентах.",
+          "startTime": 1057.71,
+          "endTime": 1061.42,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 189,
+          "sentence": "Hier wird es kompliziert, denn beide Seiten erzählen ihre eigene Version.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Здесь всё усложняется, потому что обе стороны излагают свою версию событий.",
+          "startTime": 1061.42,
+          "endTime": 1066.2,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 190,
+          "sentence": "Erster Schauplatz. Washington.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Первая арена. Вашингтон.",
+          "startTime": 1069.01,
+          "endTime": 1073.24,
+          "matrixPartID": "d09-m01"
+        },
+        {
+          "segmentID": 191,
+          "sentence": "Die Internationale Handelskommission der USA, kurz ITC, entscheidet darüber, ob Produkte wegen Patentverletzungen nicht mehr in die Vereinigten Staaten eingeführt werden dürfen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Международная торговая комиссия США, сокращённо ITC, решает, можно ли запретить ввоз продукции в Соединённые Штаты из-за нарушения патентов.",
+          "startTime": 1073.24,
+          "endTime": 1085.06,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 192,
+          "sentence": "Am 7. Mai 2026 traf die Kommission ihre endgültige Entscheidung im Streit zwischen Infineon und Innoscience.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "7 мая 2026 года комиссия вынесла окончательное решение в споре между Infineon и Innoscience.",
+          "startTime": 1085.06,
+          "endTime": 1093.08,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 194,
+          "sentence": "Laut Infineon stellte sie fest, dass Innoscience ein GaN-Patent von Infineon verletzt und ordnete Einfuhr- und Verkaufsverbote an.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По словам Infineon, она установила, что Innoscience нарушила патент Infineon на нитрид галлия и вынесла постановление о запрете импорта и продажи.",
+          "startTime": 1093.08,
+          "endTime": 1102.8,
+          "matrixPartID": "d09-m02"
+        },
+        {
+          "segmentID": 195,
+          "sentence": "Nach Ablauf der 60-tägigen Prüffrist durch den US-Präsidenten blieb die Entscheidung bestehen, so Infineon im Juli 2026.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "После истечения 60-дневного срока рассмотрения президентом США решение осталось в силе, заявила Infineon в июле 2026 года.",
+          "startTime": 1102.8,
+          "endTime": 1110.52,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 196,
+          "sentence": "Johannes Schoiswohl sagte dazu, die Entscheidung zeige einmal mehr, wie belastbar das geistige Eigentum von Infineon sei.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Йоханнес Шойсволь сказал по этому поводу, что решение в очередной раз показывает, насколько прочной является интеллектуальная собственность Infineon.",
+          "startTime": 1112.02,
+          "endTime": 1119.64,
+          "matrixPartID": "d09-m03"
+        },
+        {
+          "segmentID": 197,
+          "sentence": "Die Anwälte von Innoscience sehen das ganz anders.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Юристы Innoscience смотрят на это совершенно иначе.",
+          "startTime": 1119.64,
+          "endTime": 1124.73,
+          "matrixPartID": "d09-m04"
+        },
+        {
+          "segmentID": 198,
+          "sentence": "Die Kanzlei Finnegan, die Innoscience vertritt, erklärte, die Kommission habe bestätigt, dass die überarbeiteten Produkte von Innoscience, also genau die, die heute verkauft werden, nicht unter das Patent fallen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Юридическая фирма Finnegan, представляющая Innoscience, заявила, что комиссия подтвердила: переработанные продукты Innoscience, то есть именно те, которые продаются сегодня, не подпадают под действие патента.",
+          "startTime": 1124.73,
+          "endTime": 1139.08,
+          "matrixPartID": "d09-m04"
+        },
+        {
+          "segmentID": 199,
+          "sentence": "Außerdem seien mehrere Ansprüche aus dem Patent für ungültig erklärt worden.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Кроме того, несколько пунктов патента были признаны недействительными.",
+          "startTime": 1139.08,
+          "endTime": 1144.55,
+          "matrixPartID": "d09-m04"
+        },
+        {
+          "segmentID": 200,
+          "sentence": "Beide Seiten reklamieren also einen Sieg für sich.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Таким образом, обе стороны объявляют себя победителями.",
+          "startTime": 1144.55,
+          "endTime": 1147.53,
+          "matrixPartID": "d09-m04"
+        },
+        {
+          "segmentID": 201,
+          "sentence": "Wie groß das Verbot in der Praxis wirklich ist, hängt davon ab, welche Produkte genau betroffen sind.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Насколько широк этот запрет на практике, зависит от того, какие именно продукты затронуты.",
+          "startTime": 1147.53,
+          "endTime": 1155.3,
+          "matrixPartID": "d09-m05"
+        },
+        {
+          "segmentID": 202,
+          "sentence": "Nach Angaben von Infineon hat das Landgericht München I in Entscheidungen vom August 2025, vom Juni 2026 und von Anfang Juli 2026 festgestellt, dass Innoscience drei Patente und ein Gebrauchsmuster von Infineon verletzt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Infineon, Земельный суд Мюнхена I в решениях от августа 2025 года, июня 2026 года и начала июля 2026 года установил, что Innoscience нарушила три патента и одну полезную модель Infineon.",
+          "startTime": 1158.07,
+          "endTime": 1177.07,
+          "matrixPartID": "d09-m05"
+        },
+        {
+          "segmentID": 203,
+          "sentence": "Damit dürfe Innoscience die betroffenen Produkte in Deutschland weder einführen noch verkaufen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Тем самым Innoscience не вправе ни ввозить, ни продавать затронутую продукцию в Германии.",
+          "startTime": 1177.07,
+          "endTime": 1184.07,
+          "matrixPartID": "d09-m06"
+        },
+        {
+          "segmentID": 204,
+          "sentence": "Wichtig!",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Важно!",
+          "startTime": 1184.07,
+          "endTime": 1185.87,
+          "matrixPartID": "d09-m06"
+        },
+        {
+          "segmentID": 205,
+          "sentence": "Diese Darstellung stammt von Infineon.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это изложение исходит от Infineon.",
+          "startTime": 1185.87,
+          "endTime": 1188.89,
+          "matrixPartID": "d09-m06"
+        },
+        {
+          "segmentID": 206,
+          "sentence": "Innoscience erklärte dagegen, betroffen seien nur ältere, nicht mehr verkaufte Produkte.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Innoscience, напротив, заявила, что речь идёт только о более старых, уже не продающихся продуктах.",
+          "startTime": 1188.89,
+          "endTime": 1194.88,
+          "matrixPartID": "d09-m06"
+        },
+        {
+          "segmentID": 207,
+          "sentence": "Die aktuellen Chips dürfe man in Deutschland weiterverkaufen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Актуальные чипы можно по-прежнему продавать в Германии.",
+          "startTime": 1194.88,
+          "endTime": 1198.49,
+          "matrixPartID": "d09-m06"
+        },
+        {
+          "segmentID": 208,
+          "sentence": "Im Dezember 2026 hat das Bundespatentgericht laut Innoscience zentrale Ansprüche eines dieser Patente gekippt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По словам Innoscience, в декабре 2026 года Федеральный патентный суд отменил ключевые пункты одного из этих патентов.",
+          "startTime": 1198.49,
+          "endTime": 1207.8,
+          "matrixPartID": "d09-m07"
+        },
+        {
+          "segmentID": 209,
+          "sentence": "Infineon sieht das Patent dagegen als bestätigt an.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Infineon, напротив, считает, что патент подтверждён.",
+          "startTime": 1207.8,
+          "endTime": 1211.81,
+          "matrixPartID": "d09-m07"
+        },
+        {
+          "segmentID": 210,
+          "sentence": "Und ein Münchner Urteil liegt bereits in der Berufung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И одно из мюнхенских решений уже находится в апелляции.",
+          "startTime": 1211.81,
+          "endTime": 1215.34,
+          "matrixPartID": "d09-m07"
+        },
+        {
+          "segmentID": 211,
+          "sentence": "Man sieht, wer Patente hat, kann einem billigeren Konkurrenten Märkte verschließen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Как видим, тот, у кого есть патенты, может закрыть рынки более дешёвому конкуренту.",
+          "startTime": 1215.34,
+          "endTime": 1221.77,
+          "matrixPartID": "d09-m07"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 1051.04,
+          "endTime": 1221.77
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d09-m01",
+          "startTime": 1051.04,
+          "endTime": 1073.24,
+          "durationSeconds": 22.2,
+          "audioRanges": [
+            {
+              "startTime": 1051.04,
+              "endTime": 1073.24
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m02",
+          "startTime": 1073.24,
+          "endTime": 1102.8,
+          "durationSeconds": 29.56,
+          "audioRanges": [
+            {
+              "startTime": 1073.24,
+              "endTime": 1102.8
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m03",
+          "startTime": 1102.8,
+          "endTime": 1119.64,
+          "durationSeconds": 16.84,
+          "audioRanges": [
+            {
+              "startTime": 1102.8,
+              "endTime": 1119.64
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m04",
+          "startTime": 1119.64,
+          "endTime": 1147.53,
+          "durationSeconds": 27.89,
+          "audioRanges": [
+            {
+              "startTime": 1119.64,
+              "endTime": 1147.53
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m05",
+          "startTime": 1147.53,
+          "endTime": 1177.07,
+          "durationSeconds": 29.54,
+          "audioRanges": [
+            {
+              "startTime": 1147.53,
+              "endTime": 1177.07
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m06",
+          "startTime": 1177.07,
+          "endTime": 1198.49,
+          "durationSeconds": 21.42,
+          "audioRanges": [
+            {
+              "startTime": 1177.07,
+              "endTime": 1198.49
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d09-m07",
+          "startTime": 1198.49,
+          "endTime": 1221.77,
+          "durationSeconds": 23.28,
+          "audioRanges": [
+            {
+              "startTime": 1198.49,
+              "endTime": 1221.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "podcast": true,
+      "dialogShortID": "d10",
+      "dialogName": "Где применяют GaN и как растёт спрос",
+      "dialogDescription": "Применения и прогнозы",
+      "startTime": 1223.4699999999998,
+      "endTime": 1331.51,
+      "sentences": [
+        {
+          "segmentID": 212,
+          "sentence": "Aber warum lohnt sich dieser ganze Aufwand überhaupt?",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Но зачем вообще стоит все это усилие?",
+          "startTime": 1223.4699999999998,
+          "endTime": 1227.89,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 213,
+          "sentence": "Weil Galliumnitrid in immer mehr Geräte wandert, die du jeden Tag benutzt.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Потому что нитрид галлия все чаще внедряется в устройства, которыми ты пользуешься каждый день.",
+          "startTime": 1227.89,
+          "endTime": 1233.88,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 214,
+          "sentence": "Oft ohne es zu merken.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Часто даже не замечая этого.",
+          "startTime": 1233.88,
+          "endTime": 1236.43,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 215,
+          "sentence": "Laut Heise und ComputerBase steckt GaN schon heute in Ladegeräten, Netzteilen und Motorsteuerungen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "По данным Heise и ComputerBase, GaN уже сегодня используется в зарядных устройствах, блоках питания и системах управления двигателями.",
+          "startTime": 1236.43,
+          "endTime": 1243.1,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 216,
+          "sentence": "Stark wachsende Nachfrage gibt es bei der Stromversorgung von Systemen für künstliche Intelligenz und bei Wechselrichtern für Solaranlagen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Особенно быстро растет спрос в области питания систем искусственного интеллекта и инверторов для солнечных установок.",
+          "startTime": 1243.1,
+          "endTime": 1251.83,
+          "matrixPartID": "d10-m01"
+        },
+        {
+          "segmentID": 217,
+          "sentence": "Ein Rechenzentrum für KI verbraucht enorme Mengen Strom.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Центр обработки данных для ИИ потребляет огромные объемы электроэнергии.",
+          "startTime": 1251.83,
+          "endTime": 1255.96,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 218,
+          "sentence": "Und jedes Prozent, das bei der Umwandlung nicht als Wärme verpufft, spart Geld und Kühlung.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "И каждый процент, который при преобразовании не рассеивается в виде тепла, экономит деньги и охлаждение.",
+          "startTime": 1255.96,
+          "endTime": 1262.76,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 219,
+          "sentence": "Bei Elektroautos nennt Heise leichtere Batterien, mehr Reichweite und schnelleres Laden als mögliche Vorteile.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Для электромобилей Heise называет более легкие батареи, больший запас хода и более быструю зарядку как возможные преимущества.",
+          "startTime": 1262.76,
+          "endTime": 1270.5,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 220,
+          "sentence": "Dazu kommen Robotik und die Energienetze.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "К этому добавляются робототехника и энергосети.",
+          "startTime": 1270.5,
+          "endTime": 1273.84,
+          "matrixPartID": "d10-m02"
+        },
+        {
+          "segmentID": 221,
+          "sentence": "Je effizienter die Elektronik, desto weniger Energie geht unterwegs verloren und desto weniger Treibhausgase entstehen.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Чем эффективнее электроника, тем меньше энергии теряется по пути и тем меньше образуется парниковых газов.",
+          "startTime": 1273.84,
+          "endTime": 1281.8,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 222,
+          "sentence": "Das ist der Grund, warum die Prognosen so optimistisch sind.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Вот почему прогнозы столь оптимистичны.",
+          "startTime": 1281.8,
+          "endTime": 1285.61,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 223,
+          "sentence": "Der Marktforscher Yole erwartet, dass der Weltmarkt für GaN-Leistungshalbleiter bis 2031 auf etwa 3,5 Milliarden Dollar wächst.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Аналитическая компания Yole ожидает, что мировой рынок силовых полупроводников на GaN к 2031 году вырастет примерно до 3,5 миллиарда долларов.",
+          "startTime": 1285.61,
+          "endTime": 1296.52,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 224,
+          "sentence": "Das wäre ein jährliches Wachstum von rund 35 Prozent ab 2025.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Это означало бы ежегодный рост примерно на 35 процентов, начиная с 2025 года.",
+          "startTime": 1296.52,
+          "endTime": 1302.54,
+          "matrixPartID": "d10-m03"
+        },
+        {
+          "segmentID": 225,
+          "sentence": "3,5 Milliarden klingt viel, ist aber im Vergleich zum gesamten Chipmarkt immer noch klein.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "3,5 миллиарда звучит много, но по сравнению со всем рынком чипов это все еще немного.",
+          "startTime": 1302.54,
+          "endTime": 1310.12,
+          "matrixPartID": "d10-m04"
+        },
+        {
+          "segmentID": 226,
+          "sentence": "Und genau deshalb ist der Kampf so hart.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "Именно поэтому борьба такая жесткая.",
+          "startTime": 1310.12,
+          "endTime": 1312.87,
+          "matrixPartID": "d10-m04"
+        },
+        {
+          "segmentID": 227,
+          "sentence": "Wer jetzt die günstigste Fertigung hat, dem könnte später ein großer Teil dieses Kuchens gehören.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "У кого сейчас самое дешевое производство, тому позже может достаться большая часть этого пирога.",
+          "startTime": 1312.87,
+          "endTime": 1320.35,
+          "matrixPartID": "d10-m04"
+        },
+        {
+          "segmentID": 228,
+          "sentence": "Für dich bedeutet das ganz praktisch kleinere Ladegeräte, Laptops mit handlicheren Netzteilen, vielleicht irgendwann auch Wallboxen und Solaranlagen, die weniger Strom verschwenden.",
+          "person": "A",
+          "personName": null,
+          "translationRu": "На практике для тебя это означает более компактные зарядные устройства, ноутбуки с более удобными блоками питания, а возможно, когда-нибудь и настенные зарядные станции, и солнечные установки, которые будут меньше расходовать электроэнергию.",
+          "startTime": 1320.35,
+          "endTime": 1331.51,
+          "matrixPartID": "d10-m04"
+        }
+      ],
+      "audioRanges": [
+        {
+          "startTime": 1223.4699999999998,
+          "endTime": 1331.51
+        }
+      ],
+      "matrixParts": [
+        {
+          "matrixPartID": "d10-m01",
+          "startTime": 1223.4699999999998,
+          "endTime": 1251.83,
+          "durationSeconds": 28.36,
+          "audioRanges": [
+            {
+              "startTime": 1223.4699999999998,
+              "endTime": 1251.83
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d10-m02",
+          "startTime": 1251.83,
+          "endTime": 1273.84,
+          "durationSeconds": 22.01,
+          "audioRanges": [
+            {
+              "startTime": 1251.83,
+              "endTime": 1273.84
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d10-m03",
+          "startTime": 1273.84,
+          "endTime": 1302.54,
+          "durationSeconds": 28.7,
+          "audioRanges": [
+            {
+              "startTime": 1273.84,
+              "endTime": 1302.54
+            }
+          ]
+        },
+        {
+          "matrixPartID": "d10-m04",
+          "startTime": 1302.54,
+          "endTime": 1331.51,
+          "durationSeconds": 28.97,
+          "audioRanges": [
+            {
+              "startTime": 1302.54,
+              "endTime": 1331.51
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "speechRanges": [
+    {
+      "startTime": 1.7,
+      "endTime": 5.23
+    },
+    {
+      "startTime": 5.23,
+      "endTime": 9.04
+    },
+    {
+      "startTime": 9.04,
+      "endTime": 16.74
+    },
+    {
+      "startTime": 16.74,
+      "endTime": 22.09
+    },
+    {
+      "startTime": 22.09,
+      "endTime": 24.87
+    },
+    {
+      "startTime": 24.87,
+      "endTime": 33.45
+    },
+    {
+      "startTime": 33.45,
+      "endTime": 40.98
+    },
+    {
+      "startTime": 40.98,
+      "endTime": 52.94
+    },
+    {
+      "startTime": 52.94,
+      "endTime": 58.58
+    },
+    {
+      "startTime": 58.58,
+      "endTime": 60.18
+    },
+    {
+      "startTime": 60.18,
+      "endTime": 73.15
+    },
+    {
+      "startTime": 73.15,
+      "endTime": 75.42
+    },
+    {
+      "startTime": 75.42,
+      "endTime": 84.94
+    },
+    {
+      "startTime": 86.2,
+      "endTime": 90.98
+    },
+    {
+      "startTime": 90.98,
+      "endTime": 101.03
+    },
+    {
+      "startTime": 101.03,
+      "endTime": 103.12
+    },
+    {
+      "startTime": 103.12,
+      "endTime": 106.36
+    },
+    {
+      "startTime": 106.36,
+      "endTime": 115.27
+    },
+    {
+      "startTime": 115.27,
+      "endTime": 118.97
+    },
+    {
+      "startTime": 118.97,
+      "endTime": 121.8
+    },
+    {
+      "startTime": 121.8,
+      "endTime": 126.08
+    },
+    {
+      "startTime": 126.08,
+      "endTime": 135.23
+    },
+    {
+      "startTime": 135.23,
+      "endTime": 140.24
+    },
+    {
+      "startTime": 143.08,
+      "endTime": 146.21
+    },
+    {
+      "startTime": 146.21,
+      "endTime": 150.29
+    },
+    {
+      "startTime": 150.29,
+      "endTime": 155.95
+    },
+    {
+      "startTime": 155.95,
+      "endTime": 160.67
+    },
+    {
+      "startTime": 160.67,
+      "endTime": 165.32
+    },
+    {
+      "startTime": 165.32,
+      "endTime": 169.97
+    },
+    {
+      "startTime": 169.97,
+      "endTime": 172.05
+    },
+    {
+      "startTime": 172.05,
+      "endTime": 175.06
+    },
+    {
+      "startTime": 175.06,
+      "endTime": 179.81
+    },
+    {
+      "startTime": 179.81,
+      "endTime": 182.79
+    },
+    {
+      "startTime": 182.79,
+      "endTime": 190.15
+    },
+    {
+      "startTime": 190.15,
+      "endTime": 193.53
+    },
+    {
+      "startTime": 193.53,
+      "endTime": 196.69
+    },
+    {
+      "startTime": 196.69,
+      "endTime": 205.68
+    },
+    {
+      "startTime": 205.68,
+      "endTime": 209.42
+    },
+    {
+      "startTime": 209.42,
+      "endTime": 214.67
+    },
+    {
+      "startTime": 214.67,
+      "endTime": 218.57
+    },
+    {
+      "startTime": 218.57,
+      "endTime": 221.35
+    },
+    {
+      "startTime": 221.35,
+      "endTime": 225.06
+    },
+    {
+      "startTime": 225.06,
+      "endTime": 229.62
+    },
+    {
+      "startTime": 229.62,
+      "endTime": 233.09
+    },
+    {
+      "startTime": 233.09,
+      "endTime": 238.87
+    },
+    {
+      "startTime": 238.87,
+      "endTime": 245.38
+    },
+    {
+      "startTime": 245.38,
+      "endTime": 249.99
+    },
+    {
+      "startTime": 249.99,
+      "endTime": 253.32
+    },
+    {
+      "startTime": 253.32,
+      "endTime": 257.45
+    },
+    {
+      "startTime": 257.45,
+      "endTime": 262.0
+    },
+    {
+      "startTime": 262.0,
+      "endTime": 266.55
+    },
+    {
+      "startTime": 266.55,
+      "endTime": 271.07
+    },
+    {
+      "startTime": 272.77000000000004,
+      "endTime": 276.43
+    },
+    {
+      "startTime": 276.43,
+      "endTime": 281.5
+    },
+    {
+      "startTime": 281.5,
+      "endTime": 286.96
+    },
+    {
+      "startTime": 286.96,
+      "endTime": 291.52
+    },
+    {
+      "startTime": 291.52,
+      "endTime": 295.83
+    },
+    {
+      "startTime": 295.83,
+      "endTime": 300.84
+    },
+    {
+      "startTime": 300.84,
+      "endTime": 303.73
+    },
+    {
+      "startTime": 303.73,
+      "endTime": 311.48
+    },
+    {
+      "startTime": 311.48,
+      "endTime": 315.23
+    },
+    {
+      "startTime": 315.23,
+      "endTime": 324.13
+    },
+    {
+      "startTime": 324.13,
+      "endTime": 327.65
+    },
+    {
+      "startTime": 327.65,
+      "endTime": 330.88
+    },
+    {
+      "startTime": 330.88,
+      "endTime": 334.76
+    },
+    {
+      "startTime": 334.76,
+      "endTime": 337.25
+    },
+    {
+      "startTime": 337.25,
+      "endTime": 342.69
+    },
+    {
+      "startTime": 343.35,
+      "endTime": 354.89
+    },
+    {
+      "startTime": 354.89,
+      "endTime": 357.41
+    },
+    {
+      "startTime": 357.41,
+      "endTime": 364.81
+    },
+    {
+      "startTime": 364.81,
+      "endTime": 373.35
+    },
+    {
+      "startTime": 373.35,
+      "endTime": 374.99
+    },
+    {
+      "startTime": 374.99,
+      "endTime": 377.9
+    },
+    {
+      "startTime": 377.9,
+      "endTime": 382.23
+    },
+    {
+      "startTime": 382.23,
+      "endTime": 384.99
+    },
+    {
+      "startTime": 384.99,
+      "endTime": 391.16
+    },
+    {
+      "startTime": 394.55,
+      "endTime": 400.66
+    },
+    {
+      "startTime": 400.66,
+      "endTime": 404.06
+    },
+    {
+      "startTime": 404.06,
+      "endTime": 412.88
+    },
+    {
+      "startTime": 412.88,
+      "endTime": 414.28
+    },
+    {
+      "startTime": 414.28,
+      "endTime": 419.36
+    },
+    {
+      "startTime": 419.36,
+      "endTime": 430.46
+    },
+    {
+      "startTime": 430.46,
+      "endTime": 438.75
+    },
+    {
+      "startTime": 438.75,
+      "endTime": 443.32
+    },
+    {
+      "startTime": 443.32,
+      "endTime": 453.79
+    },
+    {
+      "startTime": 453.79,
+      "endTime": 456.3
+    },
+    {
+      "startTime": 456.3,
+      "endTime": 465.27
+    },
+    {
+      "startTime": 465.27,
+      "endTime": 472.72
+    },
+    {
+      "startTime": 472.72,
+      "endTime": 477.77
+    },
+    {
+      "startTime": 477.77,
+      "endTime": 482.91
+    },
+    {
+      "startTime": 482.91,
+      "endTime": 489.77
+    },
+    {
+      "startTime": 489.77,
+      "endTime": 500.94
+    },
+    {
+      "startTime": 500.94,
+      "endTime": 507.44
+    },
+    {
+      "startTime": 507.44,
+      "endTime": 510.27
+    },
+    {
+      "startTime": 513.65,
+      "endTime": 516.22
+    },
+    {
+      "startTime": 516.22,
+      "endTime": 523.56
+    },
+    {
+      "startTime": 523.56,
+      "endTime": 530.05
+    },
+    {
+      "startTime": 530.05,
+      "endTime": 531.87
+    },
+    {
+      "startTime": 531.87,
+      "endTime": 541.33
+    },
+    {
+      "startTime": 541.33,
+      "endTime": 547.68
+    },
+    {
+      "startTime": 547.68,
+      "endTime": 550.35
+    },
+    {
+      "startTime": 550.35,
+      "endTime": 554.57
+    },
+    {
+      "startTime": 554.57,
+      "endTime": 562.51
+    },
+    {
+      "startTime": 562.51,
+      "endTime": 571.99
+    },
+    {
+      "startTime": 571.99,
+      "endTime": 574.97
+    },
+    {
+      "startTime": 574.97,
+      "endTime": 582.45
+    },
+    {
+      "startTime": 582.45,
+      "endTime": 589.48
+    },
+    {
+      "startTime": 589.48,
+      "endTime": 596.55
+    },
+    {
+      "startTime": 596.55,
+      "endTime": 598.78
+    },
+    {
+      "startTime": 598.78,
+      "endTime": 602.66
+    },
+    {
+      "startTime": 602.66,
+      "endTime": 605.17
+    },
+    {
+      "startTime": 605.17,
+      "endTime": 607.32
+    },
+    {
+      "startTime": 607.32,
+      "endTime": 618.55
+    },
+    {
+      "startTime": 620.09,
+      "endTime": 624.39
+    },
+    {
+      "startTime": 624.39,
+      "endTime": 630.14
+    },
+    {
+      "startTime": 630.14,
+      "endTime": 635.05
+    },
+    {
+      "startTime": 635.05,
+      "endTime": 637.31
+    },
+    {
+      "startTime": 637.31,
+      "endTime": 642.06
+    },
+    {
+      "startTime": 642.06,
+      "endTime": 644.64
+    },
+    {
+      "startTime": 644.64,
+      "endTime": 650.27
+    },
+    {
+      "startTime": 651.97,
+      "endTime": 657.05
+    },
+    {
+      "startTime": 657.05,
+      "endTime": 659.7
+    },
+    {
+      "startTime": 659.7,
+      "endTime": 664.44
+    },
+    {
+      "startTime": 664.44,
+      "endTime": 673.43
+    },
+    {
+      "startTime": 673.43,
+      "endTime": 676.32
+    },
+    {
+      "startTime": 677.61,
+      "endTime": 687.67
+    },
+    {
+      "startTime": 687.67,
+      "endTime": 691.32
+    },
+    {
+      "startTime": 691.32,
+      "endTime": 697.66
+    },
+    {
+      "startTime": 697.66,
+      "endTime": 702.4
+    },
+    {
+      "startTime": 702.4,
+      "endTime": 705.91
+    },
+    {
+      "startTime": 705.91,
+      "endTime": 713.61
+    },
+    {
+      "startTime": 713.61,
+      "endTime": 722.93
+    },
+    {
+      "startTime": 722.93,
+      "endTime": 724.67
+    },
+    {
+      "startTime": 724.67,
+      "endTime": 728.53
+    },
+    {
+      "startTime": 728.53,
+      "endTime": 734.64
+    },
+    {
+      "startTime": 734.64,
+      "endTime": 738.36
+    },
+    {
+      "startTime": 738.36,
+      "endTime": 744.99
+    },
+    {
+      "startTime": 744.99,
+      "endTime": 748.12
+    },
+    {
+      "startTime": 748.12,
+      "endTime": 751.21
+    },
+    {
+      "startTime": 751.21,
+      "endTime": 754.36
+    },
+    {
+      "startTime": 754.36,
+      "endTime": 758.95
+    },
+    {
+      "startTime": 758.95,
+      "endTime": 764.33
+    },
+    {
+      "startTime": 764.33,
+      "endTime": 776.45
+    },
+    {
+      "startTime": 776.45,
+      "endTime": 784.81
+    },
+    {
+      "startTime": 784.81,
+      "endTime": 791.89
+    },
+    {
+      "startTime": 791.89,
+      "endTime": 797.91
+    },
+    {
+      "startTime": 797.91,
+      "endTime": 801.0
+    },
+    {
+      "startTime": 802.7,
+      "endTime": 805.96
+    },
+    {
+      "startTime": 805.96,
+      "endTime": 813.53
+    },
+    {
+      "startTime": 813.53,
+      "endTime": 819.0
+    },
+    {
+      "startTime": 819.0,
+      "endTime": 822.62
+    },
+    {
+      "startTime": 822.62,
+      "endTime": 833.72
+    },
+    {
+      "startTime": 833.72,
+      "endTime": 840.68
+    },
+    {
+      "startTime": 840.68,
+      "endTime": 843.28
+    },
+    {
+      "startTime": 843.28,
+      "endTime": 846.82
+    },
+    {
+      "startTime": 846.82,
+      "endTime": 850.88
+    },
+    {
+      "startTime": 850.88,
+      "endTime": 859.89
+    },
+    {
+      "startTime": 859.89,
+      "endTime": 865.52
+    },
+    {
+      "startTime": 865.52,
+      "endTime": 870.8
+    },
+    {
+      "startTime": 870.8,
+      "endTime": 876.97
+    },
+    {
+      "startTime": 876.97,
+      "endTime": 888.18
+    },
+    {
+      "startTime": 888.18,
+      "endTime": 890.16
+    },
+    {
+      "startTime": 890.16,
+      "endTime": 898.51
+    },
+    {
+      "startTime": 898.51,
+      "endTime": 902.99
+    },
+    {
+      "startTime": 902.99,
+      "endTime": 908.15
+    },
+    {
+      "startTime": 908.15,
+      "endTime": 914.2
+    },
+    {
+      "startTime": 914.2,
+      "endTime": 923.12
+    },
+    {
+      "startTime": 923.12,
+      "endTime": 929.4
+    },
+    {
+      "startTime": 932.61,
+      "endTime": 936.39
+    },
+    {
+      "startTime": 936.39,
+      "endTime": 945.86
+    },
+    {
+      "startTime": 945.86,
+      "endTime": 957.01
+    },
+    {
+      "startTime": 957.01,
+      "endTime": 958.81
+    },
+    {
+      "startTime": 958.81,
+      "endTime": 965.06
+    },
+    {
+      "startTime": 965.06,
+      "endTime": 975.8
+    },
+    {
+      "startTime": 975.8,
+      "endTime": 982.72
+    },
+    {
+      "startTime": 982.72,
+      "endTime": 984.92
+    },
+    {
+      "startTime": 984.92,
+      "endTime": 989.98
+    },
+    {
+      "startTime": 989.98,
+      "endTime": 994.91
+    },
+    {
+      "startTime": 994.91,
+      "endTime": 1002.87
+    },
+    {
+      "startTime": 1002.87,
+      "endTime": 1006.26
+    },
+    {
+      "startTime": 1006.26,
+      "endTime": 1012.36
+    },
+    {
+      "startTime": 1012.36,
+      "endTime": 1017.52
+    },
+    {
+      "startTime": 1017.52,
+      "endTime": 1026.06
+    },
+    {
+      "startTime": 1027.16,
+      "endTime": 1030.92
+    },
+    {
+      "startTime": 1030.92,
+      "endTime": 1038.42
+    },
+    {
+      "startTime": 1038.42,
+      "endTime": 1045.59
+    },
+    {
+      "startTime": 1045.59,
+      "endTime": 1051.04
+    },
+    {
+      "startTime": 1051.04,
+      "endTime": 1057.71
+    },
+    {
+      "startTime": 1057.71,
+      "endTime": 1061.42
+    },
+    {
+      "startTime": 1061.42,
+      "endTime": 1066.2
+    },
+    {
+      "startTime": 1069.01,
+      "endTime": 1073.24
+    },
+    {
+      "startTime": 1073.24,
+      "endTime": 1085.06
+    },
+    {
+      "startTime": 1085.06,
+      "endTime": 1085.78
+    },
+    {
+      "startTime": 1085.78,
+      "endTime": 1093.08
+    },
+    {
+      "startTime": 1093.08,
+      "endTime": 1102.8
+    },
+    {
+      "startTime": 1102.8,
+      "endTime": 1110.52
+    },
+    {
+      "startTime": 1112.02,
+      "endTime": 1119.64
+    },
+    {
+      "startTime": 1119.64,
+      "endTime": 1124.73
+    },
+    {
+      "startTime": 1124.73,
+      "endTime": 1139.08
+    },
+    {
+      "startTime": 1139.08,
+      "endTime": 1144.55
+    },
+    {
+      "startTime": 1144.55,
+      "endTime": 1147.53
+    },
+    {
+      "startTime": 1147.53,
+      "endTime": 1155.3
+    },
+    {
+      "startTime": 1158.07,
+      "endTime": 1177.07
+    },
+    {
+      "startTime": 1177.07,
+      "endTime": 1184.07
+    },
+    {
+      "startTime": 1184.07,
+      "endTime": 1185.87
+    },
+    {
+      "startTime": 1185.87,
+      "endTime": 1188.89
+    },
+    {
+      "startTime": 1188.89,
+      "endTime": 1194.88
+    },
+    {
+      "startTime": 1194.88,
+      "endTime": 1198.49
+    },
+    {
+      "startTime": 1198.49,
+      "endTime": 1207.8
+    },
+    {
+      "startTime": 1207.8,
+      "endTime": 1211.81
+    },
+    {
+      "startTime": 1211.81,
+      "endTime": 1215.34
+    },
+    {
+      "startTime": 1215.34,
+      "endTime": 1221.77
+    },
+    {
+      "startTime": 1223.4699999999998,
+      "endTime": 1227.89
+    },
+    {
+      "startTime": 1227.89,
+      "endTime": 1233.88
+    },
+    {
+      "startTime": 1233.88,
+      "endTime": 1236.43
+    },
+    {
+      "startTime": 1236.43,
+      "endTime": 1243.1
+    },
+    {
+      "startTime": 1243.1,
+      "endTime": 1251.83
+    },
+    {
+      "startTime": 1251.83,
+      "endTime": 1255.96
+    },
+    {
+      "startTime": 1255.96,
+      "endTime": 1262.76
+    },
+    {
+      "startTime": 1262.76,
+      "endTime": 1270.5
+    },
+    {
+      "startTime": 1270.5,
+      "endTime": 1273.84
+    },
+    {
+      "startTime": 1273.84,
+      "endTime": 1281.8
+    },
+    {
+      "startTime": 1281.8,
+      "endTime": 1285.61
+    },
+    {
+      "startTime": 1285.61,
+      "endTime": 1296.52
+    },
+    {
+      "startTime": 1296.52,
+      "endTime": 1302.54
+    },
+    {
+      "startTime": 1302.54,
+      "endTime": 1310.12
+    },
+    {
+      "startTime": 1310.12,
+      "endTime": 1312.87
+    },
+    {
+      "startTime": 1312.87,
+      "endTime": 1320.35
+    },
+    {
+      "startTime": 1320.35,
+      "endTime": 1331.51
+    },
+    {
+      "startTime": 1331.51,
+      "endTime": 1334.92
+    },
+    {
+      "startTime": 1334.92,
+      "endTime": 1336.72
+    },
+    {
+      "startTime": 1336.72,
+      "endTime": 1339.63
+    },
+    {
+      "startTime": 1339.63,
+      "endTime": 1345.72998046875
+    }
+  ],
+  "sourceMp3": "../../../source_mp3/Technical/Silizium-Chips.mp3"
+}
